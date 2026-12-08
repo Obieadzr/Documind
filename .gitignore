@@ -1,42 +1,71 @@
+# =========================
+# Dataset files
+# =========================
+
+Data/Raw/
+Data/Processed/
+
+
+# =========================
 # Python
+# =========================
+
 __pycache__/
 *.py[cod]
-.ipynb_checkpoints/
+*.pyd
+*.egg-info/
 
 # Virtual environments
-venv/
 .venv/
+venv/
 env/
 
-# IDE
-.vscode/
+# =========================
+# Jupyter
+# =========================
 
-# Raw dataset
-Data/Raw/
+.ipynb_checkpoints/
 
-# Processed datasets
-Data/Processed/Images/
-Data/Processed/Annotations/
+# =========================
+# Model artifacts
+# =========================
 
-# Generated metadata
-Data/Processed/*.csv
-
-# Model checkpoints
-*.pth
 *.pt
+*.pth
 *.ckpt
+*.onnx
 *.h5
 *.keras
-*.safetensors
+checkpoints/
+models/
+runs/
+wandb/
+mlruns/
 
-# Logs
-logs/
-*.log
+# =========================
+# Environment and secrets
+# =========================
 
-# Environment variables
 .env
 .env.*
+!.env.example
 
-# OS files
+# =========================
+# IDE and OS
+# =========================
+
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
+
+# =========================
+# Logs and temporary files
+# =========================
+
+*.log
+*.tmp
+*.temp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
