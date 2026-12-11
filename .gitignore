@@ -1,3 +1,4 @@
+
 # =========================
 # Dataset files
 # =========================
@@ -20,11 +21,13 @@ __pycache__/
 venv/
 env/
 
+
 # =========================
 # Jupyter
 # =========================
 
 .ipynb_checkpoints/
+
 
 # =========================
 # Model artifacts
@@ -36,11 +39,22 @@ env/
 *.onnx
 *.h5
 *.keras
+*.safetensors
+pytorch_model.bin
+*.bin
+
+# Checkpoints and experiment tracking
 checkpoints/
+Models/checkpoints/
 models/
 runs/
 wandb/
 mlruns/
+
+# Hugging Face cache
+.cache/
+hub/
+
 
 # =========================
 # Environment and secrets
@@ -50,6 +64,7 @@ mlruns/
 .env.*
 !.env.example
 
+
 # =========================
 # IDE and OS
 # =========================
@@ -58,6 +73,7 @@ mlruns/
 .idea/
 .DS_Store
 Thumbs.db
+
 
 # =========================
 # Logs and temporary files
