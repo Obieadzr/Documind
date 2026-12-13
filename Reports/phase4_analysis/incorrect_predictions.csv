@@ -1,0 +1,1873 @@
+question_id,prediction,references,exact_match,token_f1,anls
+39079,"WASHINGTON, D. C.","['1128 SIXTEENTH ST., N. W., WASHINGTON, D. C. 20036', '1128 sixteenth st., N. W., washington, D. C. 20036']",0.0,0.5,0.0
+57373,2,['3'],0.0,0.0,0.0
+49120,Sample # REQUEST FORM,"['sample #', 'Sample #']",0.0,0.6666666666666666,0.0
+16358,21 of age.,['21'],0.0,0.5,0.0
+57213,ITC Limited REPORT AND ACCOUNTS 2013 ITC's Brands: Delighting Millions of Households Foods,"['ITC LIMITED', 'ITC Limited']",0.0,0.2666666666666667,0.0
+57214,Delighting,"['delighting millions of households', 'Delighting Millions of Households']",0.0,0.4,0.0
+65421,MILK,"['GRAIN PRODUCTS', 'Grain products']",0.0,0.0,0.0
+57240,RDS,"['gpi', 'GPI']",0.0,0.0,0.0
+57242,ITC,['ITC Limited'],0.0,0.6666666666666666,0.0
+62919,"Howard C. Harder James W. Mckee, Jr.",['Howard C. Harder'],0.0,0.6,0.0
+62920,"Howard C. Harder James W. Mckee, Jr.",['Howard C. Harder'],0.0,0.6,0.0
+62922,"Howard C. Harder James W. Mckee, Jr.",['Howard C. Harder'],0.0,0.6,0.0
+62923,"Howard C. Harder James W. Mckee, Jr.",['Howard C. Harder'],0.0,0.6,0.0
+64255,#2:,['2'],0.0,0.0,0.0
+5594,How long do you keep it in your mouth? It has a tobacco taste.,['It has a tobacco taste'],0.0,0.4210526315789473,0.0
+56073,Says You Are 51359 5453 A Greater Hazard,"['rotten', 'Rotten']",0.0,0.0,0.0
+47509,"Professor of Pediatrics and Microbiology,","['Dr. Greene', 'Harry greene']",0.0,0.0,0.0
+47480,FIRST AMERICAN NATIONAL BANK,['Credit'],0.0,0.0,0.0
+47487,DR. OR MRS. WILLIAM J. DARBY,['Check'],0.0,0.0,0.0
+25721,"WENDELL G. SCOTT, M. D. WAYNE A. SIMRIL, M. D. HORACE W. SCOTT, M. D. DAVID E. PERKINS, M. D. ARTHUR A. PORPORIS, M. D. February 21 , 1972 ALLAN H. MCCOWN, M. D. JOHN F. SULZBACH, M. D. Dr. M. Kenton King Office of the Dean Washington University School of Medicine 660 South Euclid St. Louis, Missouri 63110 Dear Ken: Over the weekend I had the opportunity to work up a Preliminary and Suggested Constitution for the Cancer Center of Washington University School of Medicine and Allied Hospitals. I have taken freely from constitutions of several other cancer centers, and have included only those portions which seem to be relevant to our situation. I have done this only in an attempt to stimulate our thinking and to enable us to move ahead with our plans for our Center. Please feel free to make use of this in any way you see fit, or throw it away. Kindest regards. Sincerely yours, Wendell G. Scott, M. D.","['Wendell G. Scott, M. D.', 'Wendell G. Scott']",0.0,0.0584795321637426,0.0
+63877,1 glass milk,"['1 GLASS MILK, HARD BOILED EGG, OR PIECE OF CHEESE', '1 glass milk, hard boiled egg, or piece of cheese']",0.0,0.3076923076923076,0.0
+47505,"Professor of Pediatrics and Microbiology,","['Dr. Ogra', 'Peeray L. Ogra']",0.0,0.0,0.0
+47883,Intermission,"['689. deploying rust resistance. parlevliet, j.e. (netherlands)', '689. Deploying Rust Resistance. Parlevliet, J.E. (Netherlands)', '0915 689. deploying rust resistance. parlevliet, j.e. (netherlands)']",0.0,0.0,0.0
+57247,"luxury hotel complex in Chennai,",['ITC Grand Chola'],0.0,0.0,0.0
+57248,Elemental Chlorine Free,"['Ozone bleaching', ""'Ozone bleaching'technology"", ""'Ozone bleaching'"", '""Ozone bleaching"" technology']",0.0,0.0,0.0
+24487,CLASSIFICATION TARGET STATUS / ACTION,"['CLASSIFICATION', 'classification']",0.0,0.3333333333333333,0.0
+24488,CLASSIFICATION TARGET STATUS / ACTION,"['PROJECT', 'project']",0.0,0.0,0.0
+24491,EXHIBIT,"['PROJECT ASSIGNMENT FORM', 'Project Assignment form']",0.0,0.0,0.0
+57257,MCDONALD'S,"['taco bell', 'Taco Bell']",0.0,0.0,0.0
+57274,"built on a meticulous understanding of consumer needs,","['CLASSMATE', 'Classmate']",0.0,0.0,0.0
+49274,WILLIAM R. SEWELL,"['esequiel granado', 'Esequiel Granado']",0.0,0.0,0.0
+57415,John Players,['Wills Lifestyle and John Players'],0.0,0.5714285714285715,0.0
+304,NMD3,['TVB'],0.0,0.0,0.0
+65338,51_ _MD,"['MD PHD', 'PHD', 'MD']",0.0,0.0,0.0
+15117,'Sunfeast FMCG market. Segment Results reflect the gestation Yippee!',"[""'Sunfeast Yippee!'"", ""'Sunfeast Yippee'"", 'Sunfeast Yippee']",0.0,0.3636363636363636,0.0
+49279,"NAMES IN THE NEWS, Continued","['available', 'Available']",0.0,0.0,0.0
+49285,"NAMES IN THE NEWS, Continued","['wanted', 'Wanted']",0.0,0.0,0.0
+49292,Independent Ice,"['independent ice and cold storage co.', 'Independent Ice and Cold Storage Co.']",0.0,0.5,0.0
+57515,CANDYMAN,['mint-o'],0.0,0.0,0.0
+57519,BINGO! A BINGO!,"['bingo', 'Bingo!']",0.0,0.5,0.0
+56084,SMOKING IS Obesity EVIL AND Criminals,"['alcoholics', 'Alcoholics']",0.0,0.0,0.0
+32874,41.0,['5'],0.0,0.0,0.0
+32875,"33.0 36, 0 26 83 C. R. 33.0",['33.0'],0.0,0.2222222222222222,0.0
+57449,ITC,['ITC Limited'],0.0,0.6666666666666666,0.0
+32881,96,"['BASAL DIET', 'basal diet']",0.0,0.0,0.0
+32882,96,['103'],0.0,0.0,0.0
+57454,REPORT,"['report and accounts', 'Report and Accounts', 'report and accounts 2013']",0.0,0.5,0.0
+57205,50.98,['100'],0.0,0.0,0.0
+56086,Obesity EVIL AND Criminals TAXABLE . . . AIDS,"['drug abusers', 'Drug abusers']",0.0,0.0,0.0
+57198,1564,"['21,130 TJ', '21,130']",0.0,0.0,0.0
+57202,UK,['India'],0.0,0.0,0.0
+307,1.0,"['6', '6 months']",0.0,0.0,0.0
+317,KOOL KS Monitor Results,"['KOOL KS', 'Kool KS']",0.0,0.6666666666666666,0.0
+320,1R4F,"['1R4F REFERENCE RESULTS', '1R4F reference']",0.0,0.6666666666666666,0.0
+57543,Personal Care Products,"['essenza di wills', 'Essenza Di Wills']",0.0,0.0,0.0
+49369,1969 THE NATURAL ENVIRONMENT RESEARCH COUNCIL PUBLICATIONS SERIES C No4 1971,['1971'],0.0,0.1666666666666666,0.0
+57562,ITC,"['itc limited', 'ITC Limited']",0.0,0.6666666666666666,0.0
+49373,fish ? THE SEA BIRD WRECK,"['bird', 'Bird']",0.0,0.2857142857142857,0.0
+223,Unsettled Science,"['SARGASSO SEA TEMPERATURE', 'Sargasso sea temperature']",0.0,0.0,0.0
+57566,Cel,"['vivel', 'Vivel']",0.0,0.0,0.0
+49381,1971,"['series c no4', 'Series C No4']",0.0,0.0,0.0
+49402,"""Opening Remarks""","['questions and answers', 'Questions and Answers']",0.0,0.0,0.0
+49432,Protein Section,"['laboratory research division', 'LABORATORY RESEARCH DIVISION']",0.0,0.0,0.0
+49437,Growth and Respiration Small Animal Section,"['research department', 'Research Department']",0.0,0.0,0.0
+49534,WEEKS OF CONSUMPTION,"['diet consumed [mls]', 'Diet consumed [MLS]', 'Diet consumed']",0.0,0.0,0.0
+49536,WEEKS OF CONSUMPTION,"['Control [C], Thiamine deficient [TD], Ethanol-fed [ET], AND [TD+ ET] groups', 'Control [C], Thiamine deficient [TD], Ethanol-fed [ET], AND [TD+ ET]']",0.0,0.0,0.0
+24500,China,"['Hongkong', 'HongKong']",0.0,0.0,0.0
+49546,"CONTROL [C], THIAMINE DEFICIENT [TD], ETHANOL-FED [ET], AND [TD + ET] GROUPS:","['thiamine deficient [td]', 'td', 'TD', 'Thiamine deficient [TD]', 'Thiamine deficient']",0.0,0.2857142857142857,0.0
+49550,"CONTROL [C], THIAMINE DEFICIENT [TD], ETHANOL-FED [ET], AND [TD + ET] GROUPS:","['c', 'C', 'consumed by control [c]', 'Control [C]', 'Control']",0.0,0.1538461538461538,0.0
+49555,WEEKS OF CONSUMPTION,"['c', 'C', 'consumed by control [c]', 'Control [C]', 'Control']",0.0,0.0,0.0
+407,MAJOR STRATEGIC RESEARCH PROGRAMS,['Nicotine RSM Study'],0.0,0.0,0.0
+49560,"CONTROL [C], THIAMINE DEFICIENT [TD], ETHANOL-FED [ET], AND [TD + ET] GROUPS:","['et', 'ethanol-fed[et]']",0.0,0.0,0.0
+409,Nicotine RSM Study,"['DESCRIPTION', 'Description']",0.0,0.0,0.0
+57765,Sustainability Updates,"['For all our tomorrows', 'For All Our Tomorrows']",0.0,0.0,0.0
+49579,SOCIAL SOCIETY Phi Delta Theta CIVIC SOCIETY,"['education', 'Education']",0.0,0.0,0.0
+57782,(RHS),['Dec-08'],0.0,0.0,0.0
+57162,"1995-96, Sales Tax Laws 2001-02,2006-07 Tribunal 53.35 24.84 1998-99 to 1999-00, Upto 2005-06 to 2007-08","['high court', 'High Court']",0.0,0.0,0.0
+57167,GREEN CLAIM FORM,"['green', 'Green']",0.0,0.5,0.0
+65364,3.3,['4'],0.0,0.0,0.0
+57184,244.00,['6.07'],0.0,0.0,0.0
+63866,1 slice roast 1 hard boiled egg 1 cup puffed wheat 3/4 cup cream - 20% carrot and celery sticks 1 glass milk 1 apple 1 glass milk,"['1 APPLE', '1 apple', 'Apple']",0.0,0.1333333333333333,0.0
+63692,Visit,['% Change from Baseline'],0.0,0.0,0.0
+63699,TRAVEL SCHEDULE,['TR'],0.0,0.0,0.0
+63701,11,['8'],0.0,0.0,0.0
+63702,2-4.),['4'],0.0,0.0,0.0
+6357,336-741-5334,['(732) 417-9076'],0.0,0.0,0.0
+63708,3 -,"['3', '-3-']",0.0,0.6666666666666666,0.0
+461,SOLVIC spotting determinations.,"['SOLVIC spotting', 'SOLVIC']",0.0,0.8,0.0
+57820,Priority |Article title Stage Journal Timing Status,['Authors'],0.0,0.0,0.0
+57821,Priority,['Status'],0.0,0.0,0.0
+57836,"'Speculation Loss""","['North east', 'North East']",0.0,0.0,0.0
+57882,Marilyn S. Arnott,"['guy r. newell', 'Guy R. Newell']",0.0,0.0,0.0
+57885,Robert A. Good,"['marilyn s. arnott', 'Marilyn S. Arnott']",0.0,0.0,0.0
+57887,Trimegestone (1mg),['1mg'],0.0,0.0,0.0
+57889,CURRENT STATUS / COMMENTS,"['project', 'Project']",0.0,0.0,0.0
+376,"""zero span"" technique.","['Zero Span', 'zero span']",0.0,0.0,0.0
+58007,DWRITE 066196,"['achieving clarity, renewing confidence', 'Achieving Clarity, Renewing Confidence']",0.0,0.0,0.0
+56087,SMOKING,"['criminals', 'Criminals']",0.0,0.0,0.0
+5494,LOGISTICS DEPARTMENT,['LOGISTICS'],0.0,0.6666666666666666,0.0
+58024,...... 12,['12'],0.0,0.6666666666666666,0.0
+57786,"S. H. Khan Independent Director The ITC Board is a balanced Board, comprising Executive [including 4 and Non-Executive Directors. The Non-Executive as Chairman] Directors include independent professionals. Executive Directors, including the Chairman, do not generally o. B Mathur Independent Director exceed one-third of the total strength of the Board. including 3 as Chairman] The Governance Policy requires that the Non-Executive Directors, including Independent Directors, be drawn P. B. Ramanujam",['N. Anand'],0.0,0.0,0.0
+57790,2,['4'],0.0,0.0,0.0
+57798,112.70,['100.99'],0.0,0.0,0.0
+57801,422.96,['Conversion of Loan to Equity'],0.0,0.0,0.0
+49617,"February 22, 1971","['march, 1971', 'March, 1971']",0.0,0.4,0.0
+63839,68%,"['114%', '114']",0.0,0.0,0.0
+63841,68%,['Bakeries'],0.0,0.0,0.0
+31079,ROBERT E SHANK,"['american express', 'American Express']",0.0,0.0,0.0
+63856,Blue,['A.H.'],0.0,0.0,0.0
+63857,White,"['TX 1400 WHITE', 'TX 1400 White']",0.0,0.5,0.0
+5518,provide kids with an objective and unbiased environmental education!,"['Center For Environmental Education Research', 'Center for Environmental Education Research .']",0.0,0.1428571428571428,0.0
+63863,237.5,"['1 quart', '1']",0.0,0.0,0.0
+46497,Trimegestone - Publication and Abstract Tracking Report,"['US Upcoming Meetings and Deadlines', 'III. US Upcoming Meetings and Deadlines']",0.0,0.1666666666666666,0.0
+58107,Lucky Strike,['none'],0.0,0.0,0.0
+54526,16,['43'],0.0,0.0,0.0
+60401,AMSTAR,"['SALTMAN', 'Saltman']",0.0,0.0,0.0
+869,three,['more than three'],0.0,0.5,0.0
+887,90,['More than 90 countries'],0.0,0.4,0.0
+888,NORTH AMERICA,['Coca-Cola does not contain Saccharin'],0.0,0.0,0.0
+57085,N 10060.86,['2'],0.0,0.0,0.0
+32550,"scholarship support of Sheryl Cross, who will become our second staff pediatric nurse practitioner.",['scholarship support of Sheryl Cross'],0.0,0.4210526315789473,0.0
+555,Virginia,"['U.S.A.', 'U.S.A']",0.0,0.0,0.0
+57955,"randomized, double-blind, placebo-controlled trials* (continued)","['table', 'Table']",0.0,0.0,0.0
+613,The Coca-cola Company 42.28 Dr. Pepper Co.,['Cott Corp.'],0.0,0.0,0.0
+57964,Estrogens plus progestogen,"['transdermal', 'Transdermal']",0.0,0.0,0.0
+57985,Estrogens plus progestogen,"['Estradiol valerate/NETA', 'Estradiol Valerate/NETA', 'Estradiol valerate/NETA {Al Azzawi, Wahab, et al. 1999 12815/id}']",0.0,0.0,0.0
+57986,Hot Flushes vs Treatment Placebo Adverse Effects Estrogens plus progestogen,['Yes'],0.0,0.0,0.0
+57987,EWbFOXEE CODA,"['Notice to Employee', 'Notice to employee', 'Notice']",0.0,0.0,0.0
+57141,4850 Million (3201 lac meters) Rods (As certified by the management) : b) Class of goods manufactured : Acetate Cigarette Filter Rods,['147'],0.0,0.0,0.0
+57145,3.,['6'],0.0,0.0,0.0
+65333,WASHINGTON UNIVERSITY,['CHAPLIN HUGH'],0.0,0.0,0.0
+65334,51_ _MD,['51'],0.0,0.0,0.0
+58269,"2,23,82,476","['60,95,625']",0.0,0.0,0.0
+57428,Royal Special Filter,"['Scissors Menthol Fresh', 'Menthol Fresh']",0.0,0.0,0.0
+65314,"$1, 906, 000 8 $1,897,000 1750. 23 1500 36 1250 1000 750 $709, 000 45 73 27 500 76","['$1,906,000']",0.0,0.0,0.0
+60431,HMC,['Ariz. State U.'],0.0,0.0,0.0
+58289,18,['63'],0.0,0.0,0.0
+63810,1812,['Black'],0.0,0.0,0.0
+63811,77.6,['Black'],0.0,0.0,0.0
+63812,77.6 88.8 64.4,['Spanish American'],0.0,0.0,0.0
+58294,N=103,['100'],0.0,0.0,0.0
+58295,DWRITE 066164,"['achieving clarity, renewing confidence', 'Achieving Clarity, Renewing Confidence']",0.0,0.0,0.0
+58298,New England Journal of Medicine,"['annals of family medicine', 'Annals of Family Medicine']",0.0,0.4444444444444445,0.0
+47427,VISITING COMMITTEES,"['Nominees by the Alumni Association', 'Nominees by the alumni association']",0.0,0.0,0.0
+39193,CRC Critical Reviews TM in FOOD TECHNOLOGY,"['crc', 'CRC']",0.0,0.25,0.0
+47421,School of Architecture and Planning,"['Nominees by the President', '**Nominees by the president', '** Nominees by the President']",0.0,0.0,0.0
+47532,D-1040,['8'],0.0,0.0,0.0
+47533,1,['4'],0.0,0.0,0.0
+47541,.DePuy.,['Memorandum'],0.0,0.0,0.0
+47544,.DePuy.,"['a Corange company', 'CORANGE company', 'CORANGE']",0.0,0.0,0.0
+47559,Semi-Annual Meeting of the Board of Members,['Agenda'],0.0,0.0,0.0
+47561,Approve Minutes of Previous Meeting,"['Call meeting to Order', 'Call meeting to order']",0.0,0.2222222222222222,0.0
+50117,III,"['storage room', 'Storage room']",0.0,0.0,0.0
+50120,"Approximately 10, 000","['10,000 gross sq. ft.', '10,000']",0.0,0.0,0.0
+58322,"$175,000","['4 review articles/clinical trial manuscripts', '4 Review Articles/Clinical Trial Manuscripts']",0.0,0.0,0.0
+58333,Things to do Today,['51136 5931'],0.0,0.0,0.0
+57191,6.93,"['customs excise service tax appellate tribunal', 'Customs Excise Service Tax Appellate Tribunal', 'customs excise service']",0.0,0.0,0.0
+47430,VISITING COMMITTEES,['Visiting'],0.0,0.6666666666666666,0.0
+65151,5/1-4/31/64,['1'],0.0,0.0,0.0
+57138,11th,['2008'],0.0,0.0,0.0
+63831,55.0%,['42.7%'],0.0,0.0,0.0
+57058,Shri J.P. Khetan,"['Shri Chandra Shankar', 'shri chandra shankar']",0.0,0.3333333333333333,0.0
+57070,"1956(""the Act""),",['1956'],0.0,0.0,0.0
+34140,1/16 tsp. pepper,"['1', '1 egg yolk']",0.0,0.0,0.0
+58372,".......$6,000","['$6,000']",0.0,0.0,0.0
+58377,Design,['4 waves'],0.0,0.0,0.0
+57193,"1995-96,",['2007-08'],0.0,0.0,0.0
+58391,Outstanding,['80-1'],0.0,0.0,0.0
+50107,3.,"['vii', 'VII', 'vii.']",0.0,0.0,0.0
+57523,GOL,['mint-o'],0.0,0.0,0.0
+58310,MPA,"['megestrol acetate', 'Megestrol acetate']",0.0,0.0,0.0
+58311,Hot Flushes vs,"['yes', 'Yes']",0.0,0.0,0.0
+63709,"Thursday,",['1:00'],0.0,0.0,0.0
+39139,YES,"['No', 'no']",0.0,0.0,0.0
+63760,BLA,['Uphol.'],0.0,0.0,0.0
+63762,VINYL Bases & Desk Uphol.,['Uphol.'],0.0,0.3333333333333333,0.0
+58408,TIME IN MIN,"['HEATING IN NITROGEN', 'Heating in Nitrogen']",0.0,0.3333333333333333,0.0
+58410,TIME IN MIN,"['HEATING IN SEALED TUBE', 'Heating in sealed tube']",0.0,0.2857142857142857,0.0
+42028,"$10,768","['7,770', '$7,770']",0.0,0.0,0.0
+58420,TIME IN MIN,"['heating in open air', 'Heating in open air']",0.0,0.2857142857142857,0.0
+58421,TIME IN MIN,"['heating in sealed tube', 'Heating in sealed tube']",0.0,0.2857142857142857,0.0
+42036,"9,719","['$9,444', '9,444']",0.0,0.0,0.0
+42037,"5 , 110","['$5,052', '5,052']",0.0,0.0,0.0
+58430,TIME IN MIN,['30'],0.0,0.0,0.0
+58431,TIME IN MIN,['100'],0.0,0.0,0.0
+58441,10 of 33,['10'],0.0,0.5,0.0
+58446,".........$15,000","['$15,000']",0.0,0.0,0.0
+57526,ITC,['ITC Limited'],0.0,0.6666666666666666,0.0
+58450,".........$15,000","['$1,500', '$1,500 per member']",0.0,0.0,0.0
+58451,".........$15,000",['10'],0.0,0.0,0.0
+56973,Million,['Tonne'],0.0,0.0,0.0
+56975,N.A.,['Tonne'],0.0,0.0,0.0
+39094,year.,"['Soft drinks', 'soft drinks']",0.0,0.0,0.0
+25682,"FRIDAY, NOVEMBER 21, 1975","['november', 'November']",0.0,0.4,0.0
+6334,Store closed,"['other', 'overshipped', 'over shipped.', 'refused--overshipped']",0.0,0.0,0.0
+63680,60 days,['69'],0.0,0.0,0.0
+63688,U,['0'],0.0,0.0,0.0
+64762,50 XP. 47. 68 18 1,['104'],0.0,0.0,0.0
+55371,..(1),"['200600', '[200600]']",0.0,0.0,0.0
+63567,Crawford,['Maries'],0.0,0.0,0.0
+63568,Crawford,['Franklin'],0.0,0.0,0.0
+63589,MEDICINE,['Radiology'],0.0,0.0,0.0
+58465,"..$300,000","['300 x $ 1,000', '300 x $1,000', '(300 x $ 1,000)']",0.0,0.0,0.0
+58485,11 of 33,['11'],0.0,0.5,0.0
+42104,9,"['average age of cards', 'Average Age of Cards']",0.0,0.0,0.0
+49075,On. W.9. Darley,"['EUR', 'Eur']",0.0,0.0,0.0
+49077,On. W.9. Darley,['Helvetia'],0.0,0.0,0.0
+58404,TIME IN MIN,"['LOSS OF THIAMINE (%)', 'Loss of Thiamine (%)']",0.0,0.0,0.0
+65117,Bahia Mar Tower,['3'],0.0,0.0,0.0
+65120,"20 to 1,200.",['10'],0.0,0.0,0.0
+65121,ocean resort,['Bahia Mar'],0.0,0.0,0.0
+56924,399625.15,['158863.44'],0.0,0.0,0.0
+58510,1We mag,['51136 5932'],0.0,0.0,0.0
+42128,$ 597,['$506 million'],0.0,0.0,0.0
+58518,Medical Education and Communications Plan for the Premarin Product Line,"['tbd', 'TBD']",0.0,0.0,0.0
+50260,WA SHINGTO,"['this side of card is for address', 'This side of card is for address']",0.0,0.0,0.0
+58454,".........$15,000","['(10 x $1,500 per member)', '10 x $1,500 per member']",0.0,0.0,0.0
+50266,WA SHINGTO JAN 17'68 < JU S. POSTASES,"['u s. postage', 'U. S. Postage', 'us.postage', '4c']",0.0,0.1818181818181818,0.0
+57527,Fiama Di Wills,['Sunfeast Yippee!'],0.0,0.0,0.0
+58463,"..$300,000",['300'],0.0,0.0,0.0
+57528,Candyman Creme Lacto,"['mint-o Ultra mintz', 'mint-o Ultra Mintz']",0.0,0.0,0.0
+47572,10:00 a.m. - 4:00 p.m.,"['VII.', 'VII']",0.0,0.0,0.0
+47582,THE PENNSYLVANIA STATE UNIVERSITY,['Philadelphia College of Osteopathic Medicine'],0.0,0.0,0.0
+63668,"$ 110, 141","['117', '$ 117']",0.0,0.4,0.0
+49083,NASHVILLE,['Malagnou'],0.0,0.0,0.0
+58546,"HRT Management Team,",['Design Write'],0.0,0.0,0.0
+58548,PREMARIN publication plan of review articles . . . . Sales training backgrounders and journal article responses SERMs advisory board and executive summary Internal white papers Pharmaceutical compendia surveillance program,"['Premarin publication plan of review articles', 'PREMARIN publication plan of review articles']",0.0,0.3333333333333333,0.0
+25786,-2-,['2'],0.0,0.0,0.0
+25789,-2-,['Attachments'],0.0,0.0,0.0
+58558,"nearly 40,000","['40,000', '40,000 rural women']",0.0,0.6666666666666666,0.0
+57530,ITC,['ITC Limited'],0.0,0.6666666666666666,0.0
+57532,Sunfeast,['Snacky'],0.0,0.0,0.0
+58571,-11-,['50572 6283'],0.0,0.0,0.0
+57533,Sunfeast,"['Dream Cream', 'Dream cream']",0.0,0.0,0.0
+61783,American Heart Association National Center 7320 Greenville Avenue Dallas 75231 71-014-A 7-78-35M Printed by the American Heart Association's Communications Division,"['american heart association', 'American Heart Association']",0.0,0.2608695652173913,0.0
+56905,Usual Brand,['Consumption'],0.0,0.0,0.0
+56912,(18-34),"['Purchase Patterns', 'Purchase patterns']",0.0,0.0,0.0
+32337,1974 - 75 107019 AMER ERICAN | SOCIETY A Co LOGICAL CHEM MISTS NOXLI MINUTES - 66th Annual MEETING CLASSIFIED DIRECTORY OF MEMBERS MEMBERSHIP MATTERS SEPTEMBER 1975,"['September', 'september 1975']",0.0,0.1379310344827586,0.0
+56914,"profit & los ; account as incurred. Contribution for gratuity is made on the basis of amount determined by the Life Insurance Corporation of India under the Group Gratuity Scheme, as applicable, are charged to the Profit & Loss Account.",['profit & loss account'],0.0,0.1818181818181818,0.0
+65115,Shops,['3'],0.0,0.0,0.0
+47474,CHECK,['Please see that all checks are endorsed'],0.0,0.0,0.0
+65385,PERCENT PROTEIN IN DIET,"['MEAN GRAMS FOOD CONSUMED DAILY', 'Mean grams food consumed daily']",0.0,0.0,0.0
+57537,ESSENZA DI WILLS YOUR ESSENCE YOUR SOUL. Essenza Di Wills,"['essenza di wills', 'Essenza Di Wills']",0.0,0.4615384615384615,0.0
+50468,(% volume),"['Energy recovered from the coal in the synthesis gas', '*Energy recovered from the coal in the synthesis gas']",0.0,0.0,0.0
+58660,Was yesterday/today typical? (65) Typical Not Typical 2 G,"['Typical', 'Typical 1']",0.0,0.1999999999999999,0.0
+58675,60 MINUTE EXPOSURE PERIOD AVERAGE BOTH SEXES,"['Exposure Groups', 'Exposure groups']",0.0,0.2222222222222222,0.0
+58678,TIDAL VOLUME,"['Pre-Exp', 'Pre-exp', 'Pre-exposure']",0.0,0.0,0.0
+57253,8,"['p. v. dhobale', 'P. V. Dhobale']",0.0,0.0,0.0
+58679,TAD-ATS-020,"['60 min Ave', '60 min ave', '60 minute exposure period average']",0.0,0.0,0.0
+42295,"277,946","['470,832']",0.0,0.0,0.0
+57254,A. Baijal,"['s. h. khan', 'S. H. Khan']",0.0,0.0,0.0
+58684,RME,['MC'],0.0,0.0,0.0
+50321,Intraperitoneal injection,"['i. p.', 'I. P.']",0.0,0.0,0.0
+58524,time frame,"['journal acceptance and publication', 'Journal acceptance and Publication']",0.0,0.0,0.0
+60480,DR. W. W. FALCON,"['washington', 'Washington']",0.0,0.0,0.0
+49082,On. W.9. Darley,['U.S.A.'],0.0,0.0,0.0
+50504,2.0,['12'],0.0,0.0,0.0
+50509,2.0,['4'],0.0,0.0,0.0
+50510,SCM,['RHH'],0.0,0.0,0.0
+50517,7),['2'],0.0,0.0,0.0
+50528,SULT products,"['existing', 'Existing']",0.0,0.0,0.0
+50529,YFM_SMOKER PROFILE,['B12 71401'],0.0,0.0,0.0
+58750,Vena Kumar,['K. N. Grant'],0.0,0.0,0.0
+58754,50575 1026,['1985'],0.0,0.0,0.0
+57349,ITC,"['itc limited', 'ITC Limited']",0.0,0.6666666666666666,0.0
+57413,Classmate and Paperkraft,"['Essenza Di Wills, Fiama Di Wills, Vivel and Superia']",0.0,0.1666666666666666,0.0
+6801,TOBACCO & CANDY DISTRIBUTORS,"['INVOICE', '-- INVOICE --', '--INVOICE--']",0.0,0.0,0.0
+6802,TOBACCO & CANDY DISTRIBUTORS,"['August 29, 1997']",0.0,0.0,0.0
+58801,LINE EXTENSION,"['NEW BRAND', 'New Brand']",0.0,0.0,0.0
+58802,FORSYTH/CUSTOMER SERVICES,"['Forsyth', 'completed by Forsyth']",0.0,0.0,0.0
+60491,DR. W. W. FALCON,"['this side of card is for address', 'This side of card is for address']",0.0,0.0,0.0
+42225,Communications,"['darla conrad', 'Darla Conrad']",0.0,0.0,0.0
+63663,14,['28'],0.0,0.0,0.0
+47528,"4, 5, 6,7,8",['12'],0.0,0.0,0.0
+55289,"31"" March, 2004","['28th April, 2003']",0.0,0.0,0.0
+38902,"19.7 16.8- 18.0 15. 4 19.1 22.2 18. 1 Bahawalpur 3/ 18.6 39. 6 8. 8 65.2 16.4 1 33 . 4 35.0 4.0 Muzaffarabad 3/27.6 34.4 68.4 31.7 50.5 Comilla, E. Bengal 4/ Estimated Army Average - 22.6 22.3 35.6 27.9 19.9 53.3 19.1 18.1 Lahore Army Boys 23.1 13.4 5.9 35.1 24 .7 61 . 4 19.8 28.8 30.2 II. PNS Thelum 19.9 18.9 21.0 25.7 41.6 10. 4 - 11.6 13 . 3 III. Air Force Peshawar No.2",['21.9'],0.0,0.0,0.0
+57387,342.04,"['20.77%', '20.77', '(20.77%)']",0.0,0.0,0.0
+38914,2,['1-inch'],0.0,0.0,0.0
+38920,10,['2-inch'],0.0,0.0,0.0
+6820,(4,"['4 calls if possible', '(4 calls if possible)', '4 calls']",0.0,0.4,0.0
+58893,Y,"['EXPERIMENT NUMBER', 'Experiment number']",0.0,0.0,0.0
+6823,two,"['2 calls if possible', '(2 calls if possible)', '2 calls']",0.0,0.0,0.0
+50719,2.0,['4'],0.0,0.0,0.0
+57305,"john J. Burn,",['Takashi Sugimura'],0.0,0.0,0.0
+42565,0 7 09 63,"['07', '7']",0.0,0.4,0.0
+50761,($ 232.405 of this chapter),"['YES', 'Yes']",0.0,0.0,0.0
+50762,corn,"['corn syrup', 'Corn syrup']",0.0,0.6666666666666666,0.0
+56833,"1,84,720","['7,70,500']",0.0,0.0,0.0
+1623,Patricia Nance,['No'],0.0,0.0,0.0
+1627,Section 1.,['4'],0.0,0.0,0.0
+57212,ITC Limited,['AASHIRVAAD'],0.0,0.0,0.0
+58804,GPC O BASIC,"['brand being replaced', 'Brand being replaced']",0.0,0.0,0.0
+6803,(609) 396-8838 phone - (609) 989-7491,['(609) 989-7491'],0.0,0.5,0.0
+58812,3.,['4'],0.0,0.0,0.0
+58827,MEMBERS,"['OFFICERS OF THE INSTITUTE', 'Officers of the institute']",0.0,0.0,0.0
+50775,Aspartame: Review of Safety Issues. Journal of the American Medical Association 1985; 254:400-402.,"['saccharin and aspartame', 'Saccharin and aspartame']",0.0,0.0,0.0
+64744,HONOR,"['1969 WISDOM AWARD OF HONOR', '1969 Wisdom Award of Honor', 'WISDOM AWARD OF HONOR']",0.0,0.4,0.0
+39040,Vitamin,"['Chemical Analysis of 2 day Raw Food Composite', 'Chemical Analysis of 2 day Raw Food Composite']",0.0,0.0,0.0
+55430,"1,500,000",['Mr. Lalit Kumar Modi'],0.0,0.0,0.0
+55431,"140,000",['Mr. Lalit Bhasin'],0.0,0.0,0.0
+39049,1957,['March'],0.0,0.0,0.0
+55441,..(2),"['200300', '[200300]']",0.0,0.0,0.0
+63636,"MISSION ASPEN members are health care profes- sionals (physicians, nurses, dietitians, phar- macists, nutritionists, etc.) dedicated to the fostering of good nutritional support of pa- tients during hospitalization and rehabilita tion. By promoting the team approach and by educating health care professionals at all levels, ASPEN encourages the development of improved nutritional support procedures and improved patient care. ASPEN also undertakes the development and validation of guidelines for the nutritional assessment and support of individuals in both disease and health. BENEFITS",['Mission'],0.0,0.024390243902439,0.0
+63638,"ASPEN members are health care profes- sionals (physicians, nurses, dietitians, phar- macists, nutritionists, etc.) dedicated to the fostering of good nutritional support of pa- tients during hospitalization and rehabilita tion. By promoting the team approach and by educating health care professionals at all levels, ASPEN encourages the development of improved nutritional support procedures and improved patient care. ASPEN","['ASPEN', 'Aspen']",0.0,0.0338983050847457,0.0
+50844,12%,['40%'],0.0,0.0,0.0
+50845,25%,['53%'],0.0,0.0,0.0
+50848,THOMAS GOODE & Co.,"['China and Glass', 'china and glass']",0.0,0.0,0.0
+50851,90 256.',"['$ 902.56', '$902.56']",0.0,0.0,0.0
+59042,3 1000 100 3 000 00,"['3000.00', '3|000|00', '3 000 00', '3 000.00']",0.0,0.6666666666666666,0.0
+50866,materials,"['service salaries and payroll burden', 'service salaries and payroll burden?']",0.0,0.0,0.0
+50873,90. m.,"['950', '9 50']",0.0,0.0,0.0
+56842,"Division of Nutrition,",['dr. william j. darby'],0.0,0.0,0.0
+56845,"5,31,80,703)","['Rs. 10,61,28,569']",0.0,0.0,0.0
+56860,5.47,"['n 7.58', 'N 7.58', 'n 7.58']",0.0,0.0,0.0
+65056,ELEVEN SUBJECTS,['4'],0.0,0.0,0.0
+65057,ELEVEN SUBJECTS,['1'],0.0,0.0,0.0
+65058,ELEVEN SUBJECTS,['6'],0.0,0.0,0.0
+65059,NDOCON TTT,['1'],0.0,0.0,0.0
+65060,PRELIMINARY DATA,"['days', 'Days']",0.0,0.0,0.0
+50771,Avenue,"['Mesker Memorial Amphitheater and Zoo', 'mesker memorial amphitheater and zoo']",0.0,0.0,0.0
+50930,Israel's Pharmos,['Pharmos'],0.0,0.6666666666666666,0.0
+50959,63.0,['1'],0.0,0.0,0.0
+1824,"William Kovacs,",['agencies'],0.0,0.0,0.0
+1841,Judicial re vie w,['CONCLUSION'],0.0,0.0,0.0
+51003,Evolving Data Cardiovascular Disease,['Label claim'],0.0,0.0,0.0
+1887,Low Priority,"['RISK EVALUATION', 'risk evaluation']",0.0,0.0,0.0
+1888,Propose Priority Designation Finalize Priority Designation High Priority,"['PROPOSE PRIORITY DESIGNATION', 'Propose Priority Designation']",0.0,0.5454545454545454,0.0
+1889,Applying Initial Screening Step in ACC's Prioritization Approach,"['HAZARD POTENTIAL', 'Hazard Potential']",0.0,0.0,0.0
+1894,Office of Water,['united states environmental protection agency'],0.0,0.0,0.0
+1903,variable 15 years,['variable'],0.0,0.5,0.0
+50801,"PROTEIN CEREAL + , MILK","['Bread', 'bread']",0.0,0.0,0.0
+57316,11.33,['16.75'],0.0,0.0,0.0
+50815,$1,['$1.00'],0.0,0.0,0.0
+59020,Dr. Grace A. Goldsmith,['Dr. Donald Oberleas'],0.0,0.2857142857142857,0.0
+50840,31 %,['60%'],0.0,0.0,0.0
+50843,23%,['59%'],0.0,0.0,0.0
+59354,24 PARTS,['24'],0.0,0.6666666666666666,0.0
+47478,CREDIT,"['If additional spaces are needed see reverse side', '(If additional spaces are needed see reverse side)']",0.0,0.0,0.0
+59263,"Arabs= yogurt, eggplant, cucumber, rice, potatoes, lamb, fish,",['Arabs'],0.0,0.0,0.0
+59264,"lamb, yogurt, cucumbers,",['Persians'],0.0,0.0,0.0
+51073,For performance that benefits the body.,['Shift the paradigm from glucose control to treating insulin resistance'],0.0,0.125,0.0
+59265,"Swiss = cheese,",['Swiss'],0.0,0.5,0.0
+1924,"Union Savings,","['U.S. BANK, LUCAS, OHIO', 'U.S. Bank, Lucas, Ohio', 'U.S. Bank']",0.0,0.0,0.0
+1926,10 years,['2.99'],0.0,0.0,0.0
+59291,COMMITTEES OF THE BOARD,['Remuneration Committee'],0.0,0.0,0.0
+1953,"8/2015 Present ge 2 Toxicology Excellence for Risk Assessment Cincinnati, Ohio Non-Profit President 2/1995 7/2015 3","['OHIO', 'Ohio']",0.0,0.1176470588235294,0.0
+1954,University/Colle Professor,"['PROFESSOR', 'Professor']",0.0,0.6666666666666666,0.0
+64985,9.0,['1'],0.0,0.0,0.0
+56798,"Director Remuneration P. Yr. 9,60,000/- S. R. Patel C. Yr. 10,80,000/- Director Remuneration P. Yr. 9,60,000/- [300300] Notes - Earnings per share",['[300300] Notes - Earnings per share'],0.0,0.4285714285714285,0.0
+56812,"April 13- 16, 1986",['April'],0.0,0.4,0.0
+50907,212-688- 05 52,['212'],0.0,0.0,0.0
+50924,Tressa,['story'],0.0,0.0,0.0
+63532,Group,['Starting with Placebo'],0.0,0.0,0.0
+63553,Carter,['Howell'],0.0,0.0,0.0
+63560,Carter,['Reynolds'],0.0,0.0,0.0
+6715,Welcome Speech (Mr. TADA),['License Negotiation'],0.0,0.0,0.0
+55899,31,['63'],0.0,0.0,0.0
+55900,31,['52'],0.0,0.0,0.0
+55901,Drinking too much coffee 29 17 19 13 Drinking too much alcohol,['Smoking too much'],0.0,0.2666666666666666,0.0
+55902,22,['Maintaining right weight'],0.0,0.0,0.0
+65007,(mm Hg),['Systolic'],0.0,0.0,0.0
+56824,Yes,['hazel k. stiebling'],0.0,0.0,0.0
+56825,Yes,['richard h. barnes'],0.0,0.0,0.0
+65010,CONDENSED VERSION--FINAL DRAFT,"['final', 'final draft', 'Final', 'Final draft']",0.0,0.4,0.0
+1964,JONATHAN M. SAMET,"['chris G. Whipple', 'Chris G. Whipple']",0.0,0.0,0.0
+1987,D2455,"['RESUME', 'resume']",0.0,0.0,0.0
+2006,18,"['18 calories', '18 calories per teaspoon']",0.0,0.6666666666666666,0.0
+2007,no,"['no effect', 'No effect.']",0.0,0.6666666666666666,0.0
+51214,Subject to Judicial Review,['Initiate priority designation'],0.0,0.0,0.0
+51216,High Priority,"['Propose priority Designation', 'Propose priority designation']",0.0,0.4,0.0
+51233,"OMBmay seek to accomplish with such proposals. The tobacco industry introduced the technique of manufactured doubt as a means to deny health impacts and delay regulation of its products: ""Doubt is ourproduct since it is the best means of competing with the body offact that exists in the mind of the generalpublic . It is also a means of establishing controversy."" (1969 intemal tobacco industry memo, stamped ""confidential"" ) Studies of documents from the tobacco industry archives have revealed evidence of concerted industry efforts to obscure the contribution of secondhand smoke and otherenvironmental toxic s to disease through the development of theirown version of ""good epidemiologic al practices"" and ""so und science"", there by infusing the scientific lite ra ture with ""anti-data"" intended to obfuscate scientific consensus (Ong and Glantz 2001). The OMB Bulletin stands in a long tradition of infusing uncertainty, subjecting evidence of harm to repeated challengesad infinitum, and derailing ordelaying re gula tory actions. OMB",['OMB'],0.0,0.0125786163522012,0.0
+59441,"Foundation Professor of Psychological Medicine, Monash University 1969-82; Visiting Professor, University of Rochester, New York, 1974; Visiting Fellow, All India Institute of Medical Sciences, New Delhi, 1972; Foundation Professor of Psychological Medicine, University of Otago, New Zealand, 1962-69: Assistant Professor of Psychiatry",['visiting professor'],0.0,0.0909090909090909,0.0
+32155,six,"['6,000.00', '$6,000.00']",0.0,0.0,0.0
+64936,Infusion Period (weeks),['FIGURE 2'],0.0,0.0,0.0
+56815,Yes,['John B. Youmans'],0.0,0.0,0.0
+56816,13.43,['268.57'],0.0,0.0,0.0
+56818,No,"['W.H. Sebrell, Jr.']",0.0,0.0,0.0
+56819,Yes,['R.W. Engel'],0.0,0.0,0.0
+56821,Yes,"['harry steenbock', 'Harry Steenbock']",0.0,0.0,0.0
+56822,Yes,['O.L. Kline'],0.0,0.0,0.0
+38928,Lahore Med.-,['peas'],0.0,0.0,0.0
+63531,Immunology,['Nutrition and Environment'],0.0,0.0,0.0
+63533,Immunology,['Nutrition and Environment'],0.0,0.0,0.0
+63536,Immunology,['Social Studies'],0.0,0.0,0.0
+56775,Jan,['Oct'],0.0,0.0,0.0
+56776,Jan,['Mar'],0.0,0.0,0.0
+32202,"36-page, cartoon-illustrated","['what information is required by the law to appear on the labels of foods, drugs, medical devices, and cosmetics', 'what information is required by the law to appear on the labels of foods, drugs, medical devices and cosmetics.']",0.0,0.0,0.0
+56781,99. 00,"['no production', 'No production']",0.0,0.0,0.0
+64981,"SLEEP REVERSAL I , JANUARY 1963 FIVE SUBJECTS","['Sleep reversal I', 'Sleep reversal']",0.0,0.5454545454545454,0.0
+64983,SULFUR mg / 24 hr 800 700 600 NITROGEN SULFUR RATIO NITROGEN BALANCE ( MEAN 92% ABSORPTION) N O 1 2 3 4 5 6 7 8 9 1 23 4 5 I II III,['5'],0.0,0.0555555555555555,0.0
+64984,13.0 12.0 INORGANIC SULFATE,['5'],0.0,0.0,0.0
+51250,HAbennas,['Low'],0.0,0.0,0.0
+51252,Don Benton,"['Patrick Davis', 'Patrick']",0.0,0.0,0.0
+10293,8:00 - 8:15 am.,['8:15-'],0.0,0.0,0.0
+43068,01,['vs. 01'],0.0,0.6666666666666666,0.0
+43069,01,['vs. 04'],0.0,0.0,0.0
+43072,ODmm,"['ods for shells', 'ODs for shells']",0.0,0.0,0.0
+59357,KAYMICH TRENDED LOW,"['.12% OR .32%', '.12% or .32%']",0.0,0.0,0.0
+59374,Helen Keller,['Lowell Thomas'],0.0,0.0,0.0
+51212,Progression of Information Gathering,['Prioritization Process Steps'],0.0,0.0,0.0
+59476,John Dexter,['Metropolitan Opera'],0.0,0.0,0.0
+43100,"$82,401,844.71",['$0.00'],0.0,0.0,0.0
+2143,5187,['20.5'],0.0,0.0,0.0
+2145,Yield (T/A),"['brei nitrate rating', 'Brei Nitrate Rating']",0.0,0.0,0.0
+2146,18.75 Yield (T/A) Mono-Hy A1 Mono-Hy A2 17.4 18.2 18.2 20.1 18.4 18.50 17.0 18.2 18.5 19.4 18.2 Mono-Hy D2 18.1 19.2 19.5 20.5 19. 18.25 Average 17.5 18.5 18.7 20.0 18.00 N Rate LSD (.05) =0.7 Variety LSD (.05) =0.6 Sucrose (%) 17.75 Mono-Hy A1 15.34 15.20 15.24 14.90 15.17 Mono-Hy A 2 15.30 15.06 15.22 14.72 15.07 17.50 Mono-Hy D2 15.50 15.38 15.22 14.96 15.26 Average 15.38 15.23 17.25 15.21 14.86 N Rate LSD (.05) =0.22 Variety LSD (.05) =0.14 17.00 Purity (%) Mono-Hy A 1 92.60 91.64 92.52 91.64 92.10 16.75 Mono-Hy A 2 92.32 92.38 92.06 91.96 92.18 Mono-Hy D2 92.88 92.48 16.50 92.00 91.98 92.33 Average 92.60 92.16 92.19 91.86 16.25 N Rate LSD (.05) =0.43 Variety LSD (.05) =0.32 Recoverable Sugar (1b/A) Mono-Hy A1 4477 4622 4707 5000 2 3,['4'],0.0,0.0,0.0
+57475,Potato Chips,"['bingo', 'Bingo!']",0.0,0.0,0.0
+59490,637.0,"['760.3', 'In thousand $']",0.0,0.0,0.0
+59495,378.0,"['514.3', 'In thousand $']",0.0,0.0,0.0
+43117,120,['200'],0.0,0.0,0.0
+59494,FOOD UPDATE XIV,"['Frank X. McDermott', 'F. X. McDermott', 'F. X. Mc Dermott']",0.0,0.0,0.0
+59500,Vice President,"['Sales Representative and Technical Advisor for Canada', 'Sales Representative and Technical Advisor']",0.0,0.0,0.0
+59502,Kelco Company,['National Starch and Chemical Company'],0.0,0.2857142857142857,0.0
+43125,120,['200'],0.0,0.0,0.0
+43127,120,['0.02'],0.0,0.0,0.0
+64939,OHIO,['Mich.'],0.0,0.0,0.0
+57388,(330.44),"['17.15', '17.15%', '(17.15%)']",0.0,0.0,0.0
+55284,Committees of the Board,['Composition'],0.0,0.0,0.0
+55287,three,"['five', 'Five', 'five Board meetings were held', 'Five board meetings']",0.0,0.0,0.0
+64180,F*,['26F'],0.0,0.0,0.0
+64183,F*,['26F'],0.0,0.0,0.0
+15041,Trimegestone - Publication and Abstract Tracking Report,"['continued manuscripts - premarin/tmg', 'continued Manuscripts - Premarin/TMG']",0.0,0.1818181818181818,0.0
+47815,THIOUREA DERIVATIVES,"['Hypothalamus', 'hypothalamus']",0.0,0.0,0.0
+47821,7 TO 25 MO. 8 WITH 26 TO 50 MO. NO. OF WORKERS 20 1975 STUDY 15 10 9 10 7 7 5 O 0-50 51-100 101-150 151-200 201-250 (261 AND 310),['0-50'],0.0,0.0606060606060606,0.0
+2191,Chief,"['richard w. mann', 'Richard W. Mann']",0.0,0.0,0.0
+2205,Saturday ord May 12.00,['12.00'],0.0,0.4,0.0
+2209,Wednesday 21st May 19. 18,['19.18'],0.0,0.0,0.0
+59589,"Darby , William","['WILLIAM', 'William']",0.0,0.5,0.0
+59590,J.,"['DARBY', 'Darby']",0.0,0.0,0.0
+59591,Epidemiology Public Health,"['EPIDEMIOLOGY', 'Epidemiology']",0.0,0.5,0.0
+64894,8%,['3.5'],0.0,0.0,0.0
+64895,9.2%,['10.7'],0.0,0.0,0.0
+51285,Risk Science Center (RSC) > About Us > Funding Funding Risk Science Center 2015-2016 Fiscal Year Project Time by Sponsor Popular Links Environmental Health Academic Programs * Masters of Public Health Program *Core Facilities 9% Collaboration Center for Environmental Genetics * Department News & Events 30% Profit,"['Government/Non-Profit', 'Government/Non-profit', '70% Government/Non-Profit']",0.0,0.0,0.0
+59605,HKI REHABILITATION AND EDUCATION,['HKI'],0.0,0.4,0.0
+43224,PIN,"['Confidential', 'confidential']",0.0,0.0,0.0
+59607,HKI REHABILITATION AND EDUCATION,['all'],0.0,0.0,0.0
+59613,Fundamentals of Biostatistics M-T-W-Th-F.,['Epidemiology of Occupational Hazards T-Th-S'],0.0,0.2222222222222222,0.0
+59509,JANE SONIN,['HELEN CORBITT'],0.0,0.0,0.0
+43130,120,['0'],0.0,0.0,0.0
+43133,120,['0'],0.0,0.0,0.0
+2176,14.96,['91.98'],0.0,0.0,0.0
+51327,Division of Ric + HAZ MATL,"['proposed organization', 'PROPOSED ORGANIZATION']",0.0,0.0,0.0
+51328,Division of Ric + HAZ MATL,"['hazardous materials branch', 'Hazardous materials branch']",0.0,0.0,0.0
+55903,35,['Getting enough exercise'],0.0,0.0,0.0
+47706,"MARGARITA NAGY, M.S., R.D.","['william r. beisel', 'William R. Beisel', 'william r. beisel, m.d.']",0.0,0.0,0.0
+47712,"William R. Beisel, M.D.","['arvid wretlind', 'Arvid Wretlind', 'arvid wretlind, m.d.']",0.0,0.2857142857142857,0.0
+47716,(301) 663-2772,['(312) 751-6566'],0.0,0.0,0.0
+55909,Eating a balanced diet,['Eating too many high-fat foods'],0.0,0.2222222222222222,0.0
+55924,DIRECTORS' REPORT & MANAGEMENT DISCUSSION AND ANALYSIS,"[""director's report"", ""Directors' report"", 'directors report', 'Report']",0.0,0.4444444444444445,0.0
+458,May 28.,"['week of may 28 .', 'week of may28.', 'week of May 28']",0.0,0.3333333333333333,0.0
+59684,PICTURE AMERICA,"['ORDER FORM', 'Order form']",0.0,0.0,0.0
+7480,Target Dimensions June Names,['response code request form'],0.0,0.0,0.0
+7483,DYES,"['no', 'No']",0.0,0.0,0.0
+56639,ROUTE SLIP,['FOR YOUR INFORMATION'],0.0,0.0,0.0
+56641,CITIZENS COMMISSION,['EASTERN AIRLINES'],0.0,0.0,0.0
+64831,COMMITTEE ON FOOD PROTECTION (cont. ),['Committee on Milk'],0.0,0.4444444444444444,0.0
+64897,Hemoglobin data - Massachusetts 8% of the surveyed population had unsatisfactory hemoglobin levels (ICNND guidelines),"['hemoglobin levels', 'Hemoglobin levels', 'hemoglobin', 'hemoglobin data- massachusetts']",0.0,0.2352941176470588,0.0
+64898,(ICNND guidelines),"['hematocrit levels', 'Hematocrit levels', 'hematocrit', 'hematocrit data - Massachusetts']",0.0,0.0,0.0
+64900,WASHINGTON REGIONAL OFFICE),"['armed services technical information agency', 'Armed Services Technical Information Agency']",0.0,0.0,0.0
+64902,ARMED SERVICES TECHNICAL INFORMATION AGENCY INCLUDES ASTIA WASHINGTON REGIONAL OFFICE),"['Jackson 5-5800, ext. 467', 'Jackson 5-5800, Ext. 467']",0.0,0.0,0.0
+64910,421-1-,['30.30'],0.0,0.0,0.0
+32149,"$46, 692.00","['23,000.00', '$23,000.00']",0.0,0.0,0.0
+62320,Jordan,"['the hashemite kingdom of jordan', 'The Hashemite Kingdom of Jordan']",0.0,0.3333333333333333,0.0
+59600,"BLIND PEOPLE: HKI REHABILITATION AND EDUCATION Building a world of vision means helping blind people build lives for themselves. HKI's self-help education and rehabilitation programs have one aim: to provide the professional know-how and practical skills that will aid blind people to become active, participating, accepted members of their communities. .. to realize their full potential as human beings. Translating this global mission into action last year took HKI-trained field workers, professional staff, and consultants to countries where hardships are almost unendurable, even for sighted persons. From primitive parts of India to poverty-stricken rice paddies of Indonesia. . . from hot and humid baranguays of the Philippines to isolated, hard-to-reach villages in Fiji. . . traveling on horseback, on bicycles, or on foot, HKI workers are often the only hope of these destitute blind people. The Philippines: Thousands of blind Filipinos",['Filipinos'],0.0,0.0140845070422535,0.0
+59603,two to five,"['five', 'Five']",0.0,0.5,0.0
+64886,1. 6,['482'],0.0,0.0,0.0
+64888,1. 1,['6'],0.0,0.0,0.0
+64889,0. 4,['2'],0.0,0.0,0.0
+1167,71.7,['36/60'],0.0,0.0,0.0
+59694,$ 50.00,"['CHECK', 'Check']",0.0,0.0,0.0
+59708,M-T-W-Th-F.,['T-Th-S'],0.0,0.0,0.0
+59709,M-T-W-Th-F.,['M-W-F'],0.0,0.0,0.0
+59710,M-T-W-Th-F.,['M-W-F'],0.0,0.0,0.0
+59711,afternoon,['T-Th'],0.0,0.0,0.0
+59623,AN ORIGINAL POLAROID LAND PHOTOGRAPH,"['date', 'DATE']",0.0,0.0,0.0
+59624,AN ORIGINAL POLAROID LAND PHOTOGRAPH,"['Address', 'ADDRESS']",0.0,0.0,0.0
+59625,NOTICE TO EMPLOYEE KEEP THIS DOCUMENT FOR YOUR RECORDS. IT IS YOUR COPY OF THE OFFICIAL RECORD OF A PERSONNEL ACTION AFFECTING YOUR EMPLOYMENT. PROMPTLY CALL ANY ERROR TO THE ATTENTION OF YOUR SUPERVISOR OR YOUR PERSONNEL OFFICE. . Conditions Pertinent To All Types of Personnel Action,"['NOTICE TO EMPLOYEE', 'Notice to employee']",0.0,0.12,0.0
+59631,President,"['Radisson', 'RADISSON']",0.0,0.0,0.0
+43248,Only for follow-up.,"['Yes', 'yes']",0.0,0.0,0.0
+454,"CO, NO, HCN and RCHO gas phase analysis.","['CO,NO,HCN and RCHO']",0.0,0.3636363636363636,0.0
+59650,Procedures: (Relate directly to the Specific Aims cited in 5).,"['animals', 'Animals']",0.0,0.0,0.0
+51640,DATE,['Remarks'],0.0,0.0,0.0
+51643,REMARKS,['To'],0.0,0.0,0.0
+43348,11/8,['10/20'],0.0,0.0,0.0
+51542,Temik,['Temik scratched in'],0.0,0.5,0.0
+51544,28.64,['Temik power incorporated'],0.0,0.0,0.0
+57391,ITC,['ITC Limited'],0.0,0.6666666666666666,0.0
+51600,Sharon Saved.,['Reservation Manager'],0.0,0.0,0.0
+59791,$250(2.00) #G70,"['#G70', 'G70']",0.0,0.6666666666666666,0.0
+59796,"11/2"" deep,","['11"" high, 10"" wide']",0.0,0.0,0.0
+59799,RECOMMENDATION No. 1:,['Report'],0.0,0.0,0.0
+57259,Threatened by low prices of competition,"['eating out less frequently', 'Eating out less frequently']",0.0,0.0,0.0
+59804,RECOMMENDATION No. 1:,['Piricularia oryzae'],0.0,0.0,0.0
+59813,Laurence I. Wood,['William J. Darby'],0.0,0.0,0.0
+64761,20.2 21,['535'],0.0,0.0,0.0
+64999,SALT INTAKE (g/day),"['Blood Pressure (mm Hg)', 'Blood pressure (mm Hg)', 'Blood pressure']",0.0,0.0,0.0
+64885,6 1. 1,['560'],0.0,0.0,0.0
+47069,-564,['639'],0.0,0.0,0.0
+57284,Yogesh Chander Deveshwar,"['S B MATHUR', 'S B Mathur']",0.0,0.0,0.0
+38876,Lahore Med.-,['Bahawalpur'],0.0,0.0,0.0
+38883,Lahore Med.-,"['muzaffarabad', 'Muzaffarabad']",0.0,0.0,0.0
+47633,"The Awards,","['the awards, scholarship and loan fund board of the association', 'The Awards, scholarship and loan fund board of the association', 'The Awards, scholarship and loan fund board']",0.0,0.4444444444444445,0.0
+5994,2,['3'],0.0,0.0,0.0
+55149,"1. The India Thermit Corporation Limited (Taxation Division), ACCI Founded the law firm Vaish Associates, 2.","['4.', '4']",0.0,0.0,0.0
+55189,2-,['12'],0.0,0.0,0.0
+47003,AGE,"['AGE (mos)', 'Age (mos)']",0.0,0.6666666666666666,0.0
+55196,31.3.2009 31.3.2008,"['for the year ended 31.3.2009', 'For the year ended 31.3.2009', '2009']",0.0,0.2857142857142857,0.0
+56602,(3.9%,"['3.9% of movement', '3 9% of movement']",0.0,0.0,0.0
+56604,5.0%,"['5.0% of movement', '5 0% of movement']",0.0,0.5,0.0
+56605,5.0%,"['4.7% of movement', '4 7% of movement']",0.0,0.0,0.0
+56615,105,['2'],0.0,0.0,0.0
+56616,Dr. J. Gray,['years'],0.0,0.0,0.0
+59826,DB-450,"['GREEN', 'Green']",0.0,0.0,0.0
+51679,1,['7'],0.0,0.0,0.0
+51680,DRINKING WATER FROM DEEP WELL,"['water', 'Water']",0.0,0.3333333333333333,0.0
+57366,AASHIRVAAD competitiveness. MULTIGRAINS,"['wills lifestyle', 'Wills Lifestyle']",0.0,0.0,0.0
+51687,"Hono lulu 3:03 p.m. February 13, 1977 Continental Flight # 600 (DC 10) First Class",['L.A.'],0.0,0.0,0.0
+51693,"February 7, 1977",['10-18-76'],0.0,0.0,0.0
+59895,Indifferent Refuse,"['slide presentation', 'Slide presentation']",0.0,0.0,0.0
+59914,bread,"['bread, potatoes, cereals and vegetables like beans and peas.', 'Bread, potatoes, cereals and vegetables like beans and peas', 'eat bread, potatoes, cereals and vegetables like beans and peas.']",0.0,0.0,0.0
+59915,"Do you like to swim, dance, play tennis, kick a foot- ball?","['whole grain and enriched bread and cereals,*', 'Whole grain and enriched bread and cereals']",0.0,0.0,0.0
+56574,PHS - 3065708,['Original'],0.0,0.0,0.0
+56575,ORDERS,['RETURN'],0.0,0.0,0.0
+56578,"""ICK' CA O. DATA : SRA. ..... / .... ""ME'S"" .SR. ""DIA"" ""MES"" CN . 20 1 8/1974 ASS.",['CN'],0.0,0.1,0.0
+36595,0. 2 5 - hamburger 0 .2 Not Eating Food Items # Servings / Day 18 . 12 - lunch meat 0.5 30 1. Potato chips. 0.2,['0.2'],0.0,0.0714285714285714,0.0
+55239,F.,"['expenditure in foreign currency', 'Expenditure in foreign currency']",0.0,0.0,0.0
+47060,"Alvarez, A. -564","['Al-Adil, K.M', 'al-adil, k.m.']",0.0,0.0,0.0
+47062,"Abbas, H. -592 Alvarez, A. -564 Abdel-Aal, Y. -815 Amerson, H. -639 Abdel-Aziz, M.I. -73 Anagnostakis, S.L. -659 Abdel-Hak, T.M. -83, 799, Anderson, A.J. -388 864 Anderson, E. -511 Abdelmoeti, M. -503 Anderson, N.A. -623 Abdelmoeti, M.A. -504 Andrews, J. -157, 941 Abd-Elrazik, A.A. -172, 843 Angus, J. F. -770 Abid, M.K. -94 Anjor, R. -482 Abdul-Wahab, W. -289, 293 Antle, C.E. -108 Abney, T. -561, 608 Antognini, J. -71 Abu-Heilah, A.N. -250, 656 Apostol, R.F. -771 Abu Zinada, A.H. -100 Apt, W.J. -612 Adams, P. -168 Arakelyan, A.O. -896 Addoh, P. -260 Arias, B. -777 Adkisson, P.L. -6, 278B Arimoto, Y. -317, 832, 923, Adlung, K. -460 924 Advani, S.B. -319 Armstrong, D.L. -265 Agnihothrudu, V. -175 Arny, D.C. -661 Ahmed, M.S. -288 Ascher, K.R. -824 Ahoomanesh, A. -164 Ashall, C. -744 Akesson, N. -467, 694 Ashbaugh, M. -645 Ako, H. -335 Asher, J.H., Jr.","['Abdel-Hak, T.M.']",0.0,0.027027027027027,0.0
+47064,"Alvarez, A. -564","['Abdel-Hak, T.M.']",0.0,0.0,0.0
+59965,0.05,['2'],0.0,0.0,0.0
+59979,15,['6'],0.0,0.0,0.0
+59980,"5 points will be awarded. ""b) If there are two correct answers and both of these are given, 5 points will be awarded. If only one of these is given, then only 2 points will be awarded. () If there are three correct answers and all three correct answers are given, then 5 points will be awarded. If only two of the correct answers are given, then S points will be awarded, and if only one correct answer is given, then only 1 point will be awarded. (d) If there are four correct answers and all four correct answers are given, then 5 points will be awarded. For three correct answers, 3 points will be awarded; for two correct answers. 2 points will be awarded; and for one correct answer. I point","['5', '5 points']",0.0,0.0298507462686567,0.0
+43600,"1, 183",['561'],0.0,0.0,0.0
+59978,*#,['10'],0.0,0.0,0.0
+59981,*#,['0.01'],0.0,0.0,0.0
+59984,"(1973) Rice (in husk) Rice (hulled) 0.2 Limits refer to the parent compound. Rice (polished) 0.05 0.01 *# enitrothion 0.005 1970b, 1975b Rice bran Rice (in husk and hulled) 20 Limits refer to the sum of fenitrothion and its oxygen analogue expressed as Rice (milled) fenitrothion. enthion 1972b 0.0005 The date (1978) should appear beneath the temporary / DI in the 1975 report (1976a). eptophos 0.001 In Annex 1 to the 1975 report (1976a) the 1975b, 1976b Cottonseed oil (crude) (1978)","['1975b, 1976b']",0.0,0.0481927710843373,0.0
+59986,0.005,"['1971b, 1973b']",0.0,0.0,0.0
+59990,PLANNING PANEL A brief statement of the Commission's objectives for future presentation to the Planning Panel,"['ESQ.', 'Esq.']",0.0,0.0,0.0
+59993,Dr. John Z. Bowers,"['PRESENT', 'Present']",0.0,0.0,0.0
+57514,Royal Special Filter,"['Gold Flake', 'GOLD FLAKE']",0.0,0.0,0.0
+60009,DR ROGER ADAMS=,"['DR HEATH', 'Dr Heath']",0.0,0.4,0.0
+59845,9th April 1981.,"['apr 20 1981', 'APR 20 1981', 'apr 201981']",0.0,0.0,0.0
+59848,"R. J. L. Allen, OBE, 63 Abbotsbury Close, London W14 8EQ, England. Telephone : 01-603 5829 JLA/FLA 9th April 1981. Dr. W. J. Darby, M.D. PhD.","['dear bill', 'Dear Bill', 'bill']",0.0,0.0,0.0
+43477,Pinnacle Acetabular Shell (left) and Metal-On-Metal Liner,"['Metal-on-Metal Liner', 'Metal-On-Metal Liner']",0.0,0.4444444444444445,0.0
+10269,/,['(503)786-4930'],0.0,0.0,0.0
+43626,Number of Patients Currently in Each Interval,['Number of Patients'],0.0,0.6,0.0
+46120,"5/7 266 13 (0.05, 0. 10, 0.25 or 0.5 mg) 2003 extension of Study 2 mg E2 + 0.25 mg 5/7 134",['6/7'],0.0,0.0,0.0
+47753,Tom Almy,"['charles tashima', 'Charles Tashima']",0.0,0.0,0.0
+43653,OCP vs Cyclic Load,['Current'],0.0,0.0,0.0
+57539,ESSENZA DI WILLS YOUR ESSENCE YOUR SOUL. Essenza Di Wills,"['fiama di wills', 'Fiama Di Wills']",0.0,0.3076923076923076,0.0
+46126,13/26,['26'],0.0,0.0,0.0
+49150,0.3,['1980'],0.0,0.0,0.0
+60046,Foods That Give You Staying Power,['Endurance'],0.0,0.0,0.0
+60049,water,['Rinse your mouth with water'],0.0,0.3333333333333333,0.0
+47756,"WORKING GROUP I Materials, Methods, and Evaluation in Cancer Nutrition Education Programs","['working group i', 'Working group I']",0.0,0.4,0.0
+56507,dating advice imp a SMOOTH,"['never date a woman named dave.', 'Never date a woman named Dave.']",0.0,0.1818181818181818,0.0
+62941,12/19/79,"['DECEMBER 19, 1979', 'December 19, 1979']",0.0,0.0,0.0
+64697,0,['55'],0.0,0.0,0.0
+59924,Vita,['Address'],0.0,0.0,0.0
+59926,SINGLE-SPACED,"['first, middle, last', '(First, middle, last)', '(first, middle, last)', 'First, middle, last']",0.0,0.0,0.0
+19005,Murine Virus Antibody Determination 10 rat sera,['10 rat sera'],0.0,0.6,0.0
+55941,(v),['16'],0.0,0.0,0.0
+55942,"April, 2004","['april', 'April']",0.0,0.0,0.0
+55951,"(Spanish, Spanish/English).","['spanish', 'Spanish']",0.0,0.0,0.0
+64155,Diet,"['Non-irradiated beef', 'Non-irradiated beef.']",0.0,0.0,0.0
+63257,10,['2'],0.0,0.0,0.0
+63264,"SH147, 647","['Request For Transportation', 'Request for transportation', 'U.S. Government']",0.0,0.0,0.0
+55085,SMOKERS!,"['see other side for details.', 'See other side for details.', '(See other side for details.)']",0.0,0.0,0.0
+55093,80,['230'],0.0,0.0,0.0
+55094,240,['190'],0.0,0.0,0.0
+56555,Recall Offer,"['total respondents', 'Total respondents']",0.0,0.0,0.0
+64755,140,['.99'],0.0,0.0,0.0
+64760,104 105 SMOKING OVER PACK/DAY ALL -100- - 95 203 102,['68'],0.0,0.0,0.0
+46128,56,['6/7'],0.0,0.0,0.0
+49129,$196.69,"['n i l', 'NIL']",0.0,0.0,0.0
+60100,Todine.,['Magnesium'],0.0,0.0,0.0
+19143,Tobacco Chemists Research Conference,"['Lexington, KY']",0.0,0.0,0.0
+19245,12.,"['2', 'page 2 of 2']",0.0,0.0,0.0
+19252,PROJECT,"['PAPERS FOR WMC SYMPOSIUM PROCEEDINGS', 'papers for wmc symposium proceedings']",0.0,0.0,0.0
+52144,"August 18, 1976 Serials Department General Library University of California, Berkeley Berkeley, California, USA 94720 Gentlemen: We are enclosing copies of Upbeet magazine which were issued after volume two 1975. We have checked our mailing records and made certain that you are on our mailing roster. Very truly yours, CDF:VC Encl. *Jent Sept 15 March 76","['august 18, 1976', 'August 18, 1976']",0.0,0.1016949152542372,0.0
+52152,Film showing,"['PBS Film Library distribution/if accepted, 264 stations']",0.0,0.2222222222222222,0.0
+52155,Energy consumption per capita,['Dematerialisation'],0.0,0.0,0.0
+52158,Energy consumption per capita,"['CO2 Emission - Fossil Fuels', 'CO2 emission - fossil fuels']",0.0,0.0,0.0
+52186,10,"['4GtC/year', '4', '4GtC']",0.0,0.0,0.0
+64698,0,['231'],0.0,0.0,0.0
+64699,161,['4'],0.0,0.0,0.0
+56516,Catalog Production,"['se publications', 'SE Publications']",0.0,0.0,0.0
+56517,In-flight Merchandise Sales,"['se products', 'SE Products']",0.0,0.0,0.0
+56518,Organizational Structure for the SMOKERS EXPRESS Group of Companies,"['smokers express, Inc', 'Smokers express, Inc.']",0.0,0.1666666666666666,0.0
+55197,"39th Annual Report and Audited Accounts of the company forthe financialyearended March 31, 2009","['for the year ended 31.3.2009', 'For the year ended 31.3.2009', '2009']",0.0,0.1333333333333333,0.0
+6044,QUALITATIVE RESEARCH,['Consumer Focus Groups'],0.0,0.0,0.0
+47011,"6-11 12-17 18-23 24-29 30-35 36-41 42-47 48-53 54-59 60+ 547 38- GIRLS (2) 52- MALNOURISHED 36 - 50- TOTAL GROUP 34 - ( Marasmus, 48- Prekwashiorkor, Kwashiorkor) AGE (mos) T 0-5 6-11 12-17 18-23 24-2930-35 36-41 42-47 48-53 54-59 60+","['0-5', '0-5 (mos)']",0.0,0.0930232558139534,0.0
+59819,"William J. Darby, M.D., Ph.D.","['Dear Sandy:', 'Dear Sandy']",0.0,0.0,0.0
+60385,4. 5,['209'],0.0,0.0,0.0
+60386,4. 5,['1009'],0.0,0.0,0.0
+60399,License Fee,"['""Sublicensees""', '(""Sublicensees"")']",0.0,0.0,0.0
+60400,SALTMAN,['AMSTAR'],0.0,0.0,0.0
+52217,"Grammar School - Hill City, Kansas High School - Bethany Academy","['bethany academy', 'Bethany academy']",0.0,0.3076923076923077,0.0
+3081,1748,['1560.40'],0.0,0.0,0.0
+60427,biology courses,['biology'],0.0,0.6666666666666666,0.0
+60428,General Nutrition Center Nature Made Caltrate,['Tums'],0.0,0.0,0.0
+60141,38,['42'],0.0,0.0,0.0
+43768,785,['123'],0.0,0.0,0.0
+43776,10.02% Alumina/PE 17.83%,"['17.83', '17.83%']",0.0,0.5,0.0
+43780,Frequency Percent,['Year'],0.0,0.0,0.0
+43789,Frequency Percent,"['Percent', 'percent', 'percent of weight bearing materials used']",0.0,0.6666666666666666,0.0
+43813,1087,['98.8%'],0.0,0.0,0.0
+43815,1094,['99.5%'],0.0,0.0,0.0
+60500,"WEIGHT 13- MALNOURISHED 30- 11- ( MARASMUS, PREKWASHIORKOR, 9 - KWASHIOKOR ) Ka prevalence",['AGE (mos)'],0.0,0.0,0.0
+60437,LOUIS PASTEUR,"['INTRA-SCIENCE RESEARCH FOUNDATION', 'Intra-Science Research Foundation']",0.0,0.0,0.0
+60453,HUMANITARIAN AWARD,['The 1976 Louis Pasteur Humanitarian Award'],0.0,0.5,0.0
+60457,LOUIS PASTEUR,['Henry H. Reichhold'],0.0,0.0,0.0
+52290,Where does the tobacco come from?,"[""For competitive reasons, we can't discuss that"", 'For competitive reasons, we can’t discuss that.']",0.0,0.0,0.0
+60485,CHOLESTEROL is a waxy material used in many of the body's 10. ATHEROSCLEROSIS:,['Cholesterol'],0.0,0.1428571428571428,0.0
+56457,Assistant Research,['research'],0.0,0.6666666666666666,0.0
+56469,(613) 992=8304,['872-5745'],0.0,0.0,0.0
+56470,Prepaid Collect GBL,['cash or check on pick up'],0.0,0.0,0.0
+56472,"Ottawa, Canada, Ontario",['Canada'],0.0,0.0,0.0
+5488,40,['$ 585'],0.0,0.0,0.0
+60382,Fluorine.,['Copper'],0.0,0.0,0.0
+3045,2. 6 3.,['3'],0.0,0.0,0.0
+60383,"""School Lunch Cooked Sausage Pizza""","['Added for nutritional fortification', 'Added for Nutritional fortification']",0.0,0.0,0.0
+63301,"24,285","['8,355', '8355']",0.0,0.0,0.0
+5982,75% or 150,['75'],0.0,0.0,0.0
+55023,50615 6234,['249'],0.0,0.0,0.0
+55024,PRODUCT 20 Min. Evolution of the Cigarette,['Aerosol'],0.0,0.0,0.0
+55026,20 Min. Evolution of the Cigarette,"['RJR studies', 'RJR studies (Aerosol and CO)']",0.0,0.0,0.0
+55029,R. Kampe,['L. W. Pullen'],0.0,0.0,0.0
+55030,"TUESDAY - JULY 7, 1987",['10:00'],0.0,0.0,0.0
+56504,a woman named Dave.,"['""captain""', 'Captain', 'father is called ""captain""', 'Never date a woman whose father is called ""Captain"".']",0.0,0.3076923076923076,0.0
+52291,R.J.R.Tobacco International Inc.,['Japan Tobacco'],0.0,0.0,0.0
+52295,Japan Tobacco,['RJR and JT'],0.0,0.0,0.0
+60496,1.,['9'],0.0,0.0,0.0
+60497,Officers and administrative staff of private firms and organizations.,['6'],0.0,0.0,0.0
+60499,"WEIGHT 13- MALNOURISHED 30- 11- ( MARASMUS, PREKWASHIORKOR, 9 - KWASHIOKOR ) Ka prevalence","['percent prevalence of respiratory infections', '% prevalence', 'Prevalence']",0.0,0.1333333333333333,0.0
+3156,261.1,['Na'],0.0,0.0,0.0
+44134,3,['27'],0.0,0.0,0.0
+44141,2,['100'],0.0,0.0,0.0
+52348,20,['4'],0.0,0.0,0.0
+64137,45,['7'],0.0,0.0,0.0
+64138,45,['0'],0.0,0.0,0.0
+44210,Investigators,['Steve Haas'],0.0,0.0,0.0
+50304,450 ml,"['ambient', 'Ambient']",0.0,0.0,0.0
+64680,12.0 12.0-13.9 14.0-14.9,['14.0-14.9'],0.0,0.5,0.0
+64691,54,"['54 MEN AND 67 WOMEN', '54 men and 67 women']",0.0,0.3333333333333333,0.0
+63293,"27,502",['1966'],0.0,0.0,0.0
+63294,1970-1974 1975-1977,['1966'],0.0,0.0,0.0
+55105,0.00% Percentage of equity shares held up by government companies ).00%,['0.00%'],0.0,0.1666666666666666,0.0
+55106,).00% Percentage of equity shares held up by public financial companies ).00%,['0.00%'],0.0,0.0,0.0
+63298,1970-1974 1975-1977,['1975-1977'],0.0,0.6666666666666666,0.0
+52461,Holiday,['Fri'],0.0,0.0,0.0
+52462,December,['Mon'],0.0,0.0,0.0
+52463,Holiday,['Sun'],0.0,0.0,0.0
+44271,"SICOT,",['Risk Analysis'],0.0,0.0,0.0
+52465,Holiday,['Sun'],0.0,0.0,0.0
+52466,Holiday,['Thu'],0.0,0.0,0.0
+52467,Holiday,['Mon'],0.0,0.0,0.0
+52468,Holiday,"['December 3', '3']",0.0,0.0,0.0
+52469,Holiday,['Mon'],0.0,0.0,0.0
+60501,%,['AGE (mos)'],0.0,0.0,0.0
+60502,prevalence,"['weights of malnourished girls', 'Weight']",0.0,0.0,0.0
+60503,prevalence,"['heights of malnourished girls', 'Height']",0.0,0.0,0.0
+52314,20,['4'],0.0,0.0,0.0
+52308,R.J. Reynolds,"['Mr. Charles A Blixt', 'Mr. Charles A. Blixt']",0.0,0.0,0.0
+60512,"DR. ROBERT SHANK 19 Wednesday 12:00 - To Sao Paulo by VASP. 13:15 - Arrive Sao Paulo - to Hotel Excelsior - lunch there or nearby 14:30 - To Escola Paulista de Medicina - Dean Jose Maria de Freitas - basic sciences. 20 Thursday 09:00 - Escola Paulista de Medicina - Complete basic sciences, if necessary, in forenoon (Microbiology, Pharmacology, Bio- chemistry are principal RF interests). Rest of day with clinical medicine. 21 Friday 09:00 - To Escola Paulista de Medicina - Entire day in Clinical Medicine. 22 Saturday 09:00 - To Escola Paulista de Medicina, with Zerbini and Decourt","['Sightseeing or further visits as desired', 'Free for sightseeing or further visits as desired']",0.0,0.0188679245283018,0.0
+44130,1,['75'],0.0,0.0,0.0
+44297,How Often?,"['Other Topics', 'Other topics']",0.0,0.0,0.0
+60702,PPBS,"['Mental Health', 'Mental health']",0.0,0.0,0.0
+52528,6M cases.,['6M'],0.0,0.6666666666666666,0.0
+60721,PRESENT FUNCTIONS,"['LOS ANGELES COUNTY DEPARTMENT OF HOSPITALS', 'Los Angeles County Department of Hospitals']",0.0,0.0,0.0
+60723,"PRESENT FUNCTIONS 1. Patient care: (a) inpatient, outpatient, clinic, extended care, long term and home care; (b) acute and non-acute care including diagnostic, therapeutical, rehabilitative and preventive care. 2 . Specialized care for post polio, communicable diseases, mental health, emergency and trauma, chest, rehabilitation, tuberculosis, geriatric, alcoholic, extended care, chronic long term and similar specialized services. 3 . Medical school training programs for medical students, terns and resident physicians, and direct training of nurses and allied paramedical personnel. 4. Research programs related to and supporting patient care services . 5 . Non-hospital services: e.g., the Outside Medical Relief Program, the Home Health Care Program, the special East Los Angeles Childrens Clinic and the special Childrens Neurology and Teaching Programs. 6. Major new programs such as cardiac surgery, Renal Dialysis, kidney transplants, etc. 7 . Contract programs for inpatient hospital and emergency hos- pital care and ambulance services. 8 . Rehabilitation services to the chronically disabled indigent male with special emphasis on chronic alcoholism problems. 9 . Ancillary services: professional medical social services; collections of revenue owed to the County; the Crippled Childrens Services program for Los Angeles County. PROSPECTS FOR THE FUTURE","['PROSPECTS FOR THE FUTURE', 'Prospects for the future']",0.0,0.0408163265306122,0.0
+60724,3,['9'],0.0,0.0,0.0
+52559,"OTHER (DESCRIBE) PRODUCT CONCEPT TESTED: Explain how the concept was presented to those tested (visual attachments can be included): Consumer workshops with approx 8 respondents and duration of 2 12 hours per group Recruit 12 to get 8 respondents Age: 21-29 years of adult smokers; (50% between 21-25 years old) Ethnic: 50% Caucasians, 50% mix of others Education: all levels Personal income: Annual salary of $20 000+ Living: Preference for adult smokers who live in their own flat/house Working: All respondents work at least 20 hours a week. (Except 3 non working students per group) Attitude: all respondents with good verbal skills and a pleasure oriented lifestyle Evaluation of the impact on the KOOL brand perception if the current packaging design would be changed. Inputs to the brand communication on the pack: 00s, KOOL. 1 focus groups (female), with regular adult smokers of menthol brands (stand alones and line extension menthol brands 50% adult Newport smokers 50% adult smokers of Marlboro menthol 1 focus groups (male), with regular adult smokers of Newport 2 focus groups (1 female, 1 male) with adult occasional menthol smokers 50% adult Newport smokers 50% adult smokers of Marlboro menthol 2 focus groups (mixed gender) with adult KOOL smokers 1 group with regular adult KOOL smokers 1 group with adult occasional KOOL smokers (regular brand: normal tobacco LEARNING RESULTS: Every effort should be made to gather these pieces of information, so a consistent evaluation occurs across projects: Mean Rating (10-pt scale) Appeal Importance Concept - Product","['Learning Results', 'Learning results']",0.0,0.0079365079365079,0.0
+60784,Floore,['Little Land Snail'],0.0,0.0,0.0
+60787,1967,['6/15/68'],0.0,0.0,0.0
+60792,"G . P. Spec. 59540 Cesarean section, extraperitoneal, 240.00 300. 00 including in-hospital postpartum 59560 care (separate procedure) Cesarean section with hysterectomy, 240.00 300 . 00 subtotal, including in-hospital 59580 postpartum care (separate procedure) Cesarean section with hysterectomy, 240.00 300. 00 total, including in-hospital postpartum care (separate procedure) Abortion* 59820 Treatment of missed abortion, any 72.00 83.00 trimester, completed medically or 59830 surgically By Report 59840 Treatment of septic abortion Legal (therapeutic) abortion, 75.00 completed with dilation and 59850 curettage, and/ or vacuum extraction Legal (therapeutic) abortion, by 75.00 59851 one or more intra-amniotic injections with dilation and curettage 75.00 Nervous System",['G.P.'],0.0,0.0,0.0
+60595,"fresh fruits, consomme, margarine or stir fried with Yeast breads or rolls of any variety boullion, clear broth soups, raw saturated fat",['Appetizers'],0.0,0.0,0.0
+60596,muffins,['Breads'],0.0,0.0,0.0
+60597,CHEESE,['Desserts'],0.0,0.0,0.0
+44216,Discussion Points,['Risk Analysis'],0.0,0.0,0.0
+27870,Herbert,"['john g. bieri', 'John G. Bieri']",0.0,0.0,0.0
+52459,December,['2006'],0.0,0.0,0.0
+60793,PROCEDURE CODES,"['SPEC.', 'Spec.']",0.0,0.0,0.0
+60813,335,['403'],0.0,0.0,0.0
+60816,168,['335'],0.0,0.0,0.0
+60826,-3-,['3'],0.0,0.0,0.0
+28059,Cafeteria-Laundry Ruby Nell Gay,"['ruby nell gay', 'Ruby Nell Gay']",0.0,0.8571428571428571,0.0
+28060,Cook,"['robert gillham', 'Robert Gillham']",0.0,0.0,0.0
+28064,Photographer,"['bill kendall', 'Bill Kendall']",0.0,0.0,0.0
+28066,Janitor,"['ivan lawson', 'Ivan Lawson']",0.0,0.0,0.0
+56407,2,['4'],0.0,0.0,0.0
+56408,WEEKS,['3'],0.0,0.0,0.0
+56409,2,['4'],0.0,0.0,0.0
+44281,Discussion Points,['Investigators'],0.0,0.0,0.0
+52484,11. 9. 95,"['iii', '3']",0.0,0.0,0.0
+52485,REGULATORY ISSUES,"['date of next meeting', 'Date of next meeting']",0.0,0.0,0.0
+52486,11. 9. 95,['8'],0.0,0.0,0.0
+63248,BIOMETRICS,"['NUTRITION', 'Nutrition', '5 Nutrition']",0.0,0.0,0.0
+63252,10,['2'],0.0,0.0,0.0
+63255,10,['2'],0.0,0.0,0.0
+46783,,['Journal of Laboratory and Clinical Medicine'],0.0,0.0,0.0
+63178,6,['12.5 min.'],0.0,0.0,0.0
+63179,Sept 18 Seafood Recipes; Meals in 12 Hour 4. PROGRAM SHOWCASE Introduction; fordsve. 17-000-A mat. personnel .. Nutrition; 17-000-G 5. Way to a Man's Heart Felin on let . P-0520 Contre 6. Nutrition Film for Teen- Scupthe te agers (in Production) slide set to subcombuti Dee 78.,['June 1980'],0.0,0.0,0.0
+63180,SUPPORTIVE EDUCATIONAL MATERIALS . for the G RANGE PLAN,"[""Way to A Man's Heart"", ""Way to a man's heart""]",0.0,0.0,0.0
+63183,7,"['4.', '4']",0.0,0.0,0.0
+64635,MISS KENDRA ELLIS,"['Dr. Earnest Brandenburg', 'DR. EARNEST BRANDENBURG', 'EARNEST BRANDENBURG']",0.0,0.0,0.0
+64636,"MRS. MARTIN TADO, faculty co-ordinator, and DR. Regularly revised, the new booklet EARNEST BRANDENBURG,","['Dr. Earnest Brandenburg', 'DR. EARNEST BRANDENBURG', 'EARNEST BRANDENBURG']",0.0,0.2352941176470588,0.0
+56441,"$ 525 Five hundred and twentyfunk tion FirstAmerican Bank Nashville, Tennessee Hillsboro Office 1:0640000 17 :0157 321 285 'OOOO0 5 2 500,","['$525', '525']",0.0,0.0869565217391304,0.0
+56449,BA,['Phd'],0.0,0.0,0.0
+56452,1973-,"['3+', '3']",0.0,0.0,0.0
+64207,14 DAYS,"['before irradiation', 'Before Irradiation']",0.0,0.0,0.0
+60903,Lt. Colonel Howie,"['DR. DARBY', 'Dr. Darby']",0.0,0.0,0.0
+60795,Sud America,"['lima', 'Lima']",0.0,0.0,0.0
+60964,Mrs. Betty Strauss,['500 S. Kingshighway'],0.0,0.0,0.0
+60970,"Name No Postage Stamp Necessary Address If Mailed in the United States City State BUSINESS REPLY MAIL First Class Permit No. 267 Jefferson City , Mo. 65101 MISSOURI STATE MEDICAL ASSOCIATION","['MISSOURI STATE MEDICAL ASSOCIATION', 'Missouri State Medical Association']",0.0,0.2285714285714286,0.0
+60973,UNICEF / UN CENTER,"['PLACE STAMP HERE', 'Place stamp here']",0.0,0.0,0.0
+60976,63105,['MO'],0.0,0.0,0.0
+43468,Pinnacle Acetabular Shell (left) and Metal-On-Metal Liner,['Pinnacle Acetabular Shell'],0.0,0.6,0.0
+60997,Member's signature,['2'],0.0,0.0,0.0
+56410,THOUSAND ($ 's),['Grants'],0.0,0.0,0.0
+56422,"AMENDMENT CANCELLATION 2. DATE March 1, 1979 3. NAME 4. SOCIAL SECURITY NO. Dr. William J. Darby",['ORIGINAL'],0.0,0.0,0.0
+56430,5.61,['24.42'],0.0,0.0,0.0
+56428,Q CAR RENTAL,['TAXI'],0.0,0.0,0.0
+56435,53,['1'],0.0,0.0,0.0
+56437,93637 53 12 09,['93637'],0.0,0.4,0.0
+55031,"TUESDAY - JULY 7, 1987",['5:30'],0.0,0.0,0.0
+1170,with inflammation,['with microcaliculi'],0.0,0.5,0.0
+59499,The Board of Trustees is the chief administrative body of ILSI.,"['the Board of Trustees', 'The Board of Trustees', 'Board of Trustees']",0.0,0.5333333333333333,0.0
+61124,Provider,"['SHANK, ROBERT E.', 'Shank, Robert E.', 'SHANK, ROBERT E. MD']",0.0,0.0,0.0
+61126,15,['200844702'],0.0,0.0,0.0
+61127,65103,['MO'],0.0,0.0,0.0
+61129,"JEFFERSON CITY,","['ST LOUIS', 'St Louis']",0.0,0.0,0.0
+7224,12,"['2.4%', '2.4']",0.0,0.0,0.0
+63309,SEA,['Jordan'],0.0,0.0,0.0
+56388,0.8,['30'],0.0,0.0,0.0
+60912,State legislation defining death in neurological terms.,"['STATE LEGISLATION', 'State legislation']",0.0,0.4444444444444445,0.0
+60931,Oversight,"['matching', 'Matching']",0.0,0.0,0.0
+60933,-3-,['3'],0.0,0.0,0.0
+60934,Oversight,"['why?', 'Why?']",0.0,0.0,0.0
+60935,9:30 a.m.,['11'],0.0,0.0,0.0
+60956,YALE UNIVERSITY,['USA'],0.0,0.0,0.0
+60958,YALE UNIVERSITY,['USA'],0.0,0.0,0.0
+60962,63110,"['Mo', 'MO', 'Mo.']",0.0,0.0,0.0
+64584,(257=1.00%),['257'],0.0,0.0,0.0
+56393,NOREPINEPHRINE,['PRENATAL ETOH'],0.0,0.0,0.0
+56399,,"['written down value', 'written down', 'Written down', 'Written down value', 'Written down value method']",0.0,0.0,0.0
+56405,(C).,"['group c', 'GROUP C', 'group (c)', 'group (c).', 'C', 'group(c)']",0.0,0.6666666666666666,0.0
+56406,WEEKS,['3'],0.0,0.0,0.0
+61133,MAGGS BROS. LTD,['Dr. W. J. Darby'],0.0,0.0,0.0
+61135,AUTOGRAPHS . MANUSCRIPTS . OLD MAPS,"['old maps', 'Old maps']",0.0,0.5,0.0
+44773,"DePuy ASK"" XL",['Optimized diametrical clearance promotes true fluid film lubrication'],0.0,0.0,0.0
+44776,TrueGlide,"['OPTIMIZED DIAMETRICAL CLEARANCE', 'Optimized diametrical clearance', 'Optimized diametrical clearance promotes true fluid film lubrication']",0.0,0.0,0.0
+5616,Hurd,"['Ronnie Hurd', 'ronnie hurd']",0.0,0.6666666666666666,0.0
+59350,0 . 38,['MA 1253 AG'],0.0,0.0,0.0
+36499,Chairman of the Board,"['president', 'President']",0.0,0.0,0.0
+36501,President-Elect,"['immediate past president', 'Immediate Past President']",0.0,0.0,0.0
+36502,Immediate Past President,"['immediate past chairman of the board', 'Immediate Past Chairman of the Board']",0.0,0.4444444444444444,0.0
+61111,THOMAS JEFFERSON,"['Executive Secretary', 'Executive secretary']",0.0,0.0,0.0
+61120,One,"['Group No. One', 'Group no. One']",0.0,0.5,0.0
+61268,IV.,"['out', 'Out']",0.0,0.0,0.0
+61162,3,['6'],0.0,0.0,0.0
+44779,TRUE FLUID FILM LUBRICATION,"['TrueGlide technology', 'TrueGlide']",0.0,0.0,0.0
+44786,37.3,['368'],0.0,0.0,0.0
+36592,5,"['34', '34%']",0.0,0.0,0.0
+44792,"51.679 71,5","['56,5', '56.5']",0.0,0.0,0.0
+3835,"Jan. 1969- CROP SCIENCE Jan. /Feb. 1968- CROPS & SOILS Crystal-ized Facts (am. Crystal Sugar Co.) Feb. 1968- 1971 - DEEDS & DATA(WATER POLLUTION CONTROL FEDERATION) May 1970- See also JOURNAL WATER POLLUTION CONTROL FEDERATION and HIGHLIGHTS - WPCF DISSERTATION DIGEST 1970- DOW (DOW CHEMICAL CO. ) 1970- DROVERS JOURNAL 1970- DUN'S REVIEW 1970- EARTH FOODS 1970- ECONOMIC INDICATORS 1970- ENGINEERING & MINING JOURNAL 1967- ENGINEERING NEWS-RECORD 1969- ENVIRONMENTAL SCIENCE & TECHNOLOGY 1969- aug., 1970 - FARM CHEMICALS Feb. 1969-",['Feb. 1969-'],0.0,0.048780487804878,0.0
+3837,"Mr. and Mrs. Jackson Spears, Jr.",['Joan Brink'],0.0,0.0,0.0
+3847,Nutrition Today May/June 1977.,['May/June 1977'],0.0,0.3333333333333333,0.0
+44831,1 ULTAMET XL,"['MARATHON', 'Marathon']",0.0,0.0,0.0
+44833,ULTAMET XL B C D E F H MARATHON M Likelihood to use Ultamet XL,"['ULTAMET XL', 'Ultamet XL']",0.0,0.2352941176470588,0.0
+44835,40%,"['VERY', 'Very']",0.0,0.0,0.0
+61224,"Boston, MASSACHUSETTS",['Boston'],0.0,0.0,0.0
+7236,24,['12'],0.0,0.0,0.0
+64582,(506=100%),['506'],0.0,0.0,0.0
+64583,(249=100%),['249'],0.0,0.0,0.0
+55014,AGENDA FOR SECRET INTRODUCTION TO ALPHA PROGRAM,['Agenda'],0.0,0.25,0.0
+63207,MANAGEMENT,['Coordination'],0.0,0.0,0.0
+1166,66.7,['41/60'],0.0,0.0,0.0
+63118,91,['0.1'],0.0,0.0,0.0
+46737,"Drug Topics 80,000 Bi-monthly Pharmacy Times",['U.S. Pharmacist'],0.0,0.0,0.0
+54933,1. Plastic,['5'],0.0,0.0,0.0
+54935,Estimate distances.,['Label areas you could not observe'],0.0,0.0,0.0
+61238,Head of Computer Services,['Head'],0.0,0.4,0.0
+61239,Administrator,"['Field Director', 'Field director']",0.0,0.0,0.0
+61241,Administrator,['Head'],0.0,0.0,0.0
+44854,H,"['SHELL SIZE CURRENTLY USE', 'Shell size currently use']",0.0,0.0,0.0
+61243,"Morgantown, WEST VIRGINIA",['Morgantown'],0.0,0.0,0.0
+61244,ROBERT E. SHANK M.D.,['Jerry'],0.0,0.0,0.0
+61246,"AMA Committee For the Health Care of the Your,",['AMA Committee'],0.0,0.3636363636363636,0.0
+61248,ROBERT E. SHANK M.D.,"['ROCHE', 'Roche']",0.0,0.0,0.0
+44857,MARATHON M,"['AVE. RATING 4.3', 'Ave. rating 4.3']",0.0,0.0,0.0
+61356,KAUAI,"['the station', 'The station']",0.0,0.0,0.0
+61366,Rattan Art gallery,"['COFFEE CHIFFON CAKE', 'Coffee chiffon cake']",0.0,0.0,0.0
+61368,8-10,['8-10 servings'],0.0,0.6666666666666666,0.0
+61226,"Philadelphia, PENNSYLVANIA",['Philadelphia'],0.0,0.0,0.0
+61230,PERCENT CALORIES FROM FAT,['Men'],0.0,0.0,0.0
+44841,UXL or Marathon ? 1 ULTAMET XL B C D E F H MARATHON M Likelihood to use Ultamet XL Ave. rating 4.3 Likelihood to Use Ma 60% TI 15% 40% 50% 35% 40% 30% 25% 30% 20% 20% 15% 10% 10% 5% 0% 0% Extremely Very Somewhat Not Very Not at all Extremely Very Somew of Current MoM Consider UXL Wed Ave. 34 % of Current Poly Col,"['MARATHON', 'Marathon']",0.0,0.0285714285714285,0.0
+36594,"1, 3","['5', '5%']",0.0,0.0,0.0
+61235,"New Haven, CONNECTICUT",['New Haven'],0.0,0.4,0.0
+61237,Head of Computer Services,"['Field Director', 'Field director']",0.0,0.0,0.0
+54997,RESULT'S,['Send to Mailbox'],0.0,0.0,0.0
+63184,To establish Adult Health Conferences,"['Older Adult', 'older adult']",0.0,0.2857142857142857,0.0
+1162,56.7,['30/60'],0.0,0.0,0.0
+63202,FIRST YEAR FOLLOW-UP STATUS AS OF 3/22/76 FOR STEPPED AND REFERRED CARE,['Unknown'],0.0,0.0,0.0
+63203,NFORMATION Institutes/Divisions for The NIH MANAGEMENT,['Information'],0.0,0.0,0.0
+63204,Congress,['Management'],0.0,0.0,0.0
+63205,OUTPUT,['Planning'],0.0,0.0,0.0
+36855,2,['1'],0.0,0.0,0.0
+61435,LAGUARDIA Y JA $171 21 7 APK NASHVILLE AA - 327 02 1 A KICK,"['LGA', 'LaGuardia']",0.0,0.125,0.0
+42169,Number of cuts,"['Depth (inches)', 'Depth']",0.0,0.0,0.0
+50310,4/04,['11-16-'],0.0,0.0,0.0
+51295,Environmental Health Academic,"['Core Facilities', 'Core facilities']",0.0,0.0,0.0
+61275,Evaluating the Safety of Food Chemicals,['Food'],0.0,0.2857142857142857,0.0
+36693,---PHILANTHROPIC - 1.8%,['81.2%'],0.0,0.0,0.0
+53095,(3),['3'],0.0,0.0,0.0
+5675,RJRT's Authorized Agent,['Phipps Bend'],0.0,0.0,0.0
+44941,THE FRANCISCO SUGAR COMPANY,"['THE SUGAR ASSOCIATION, Inc.']",0.0,0.5,0.0
+61347,Hawaii-,"['KAUAI', 'Kauai']",0.0,0.0,0.0
+61349,KAUAI,"['KAUAI RESORT', 'Kauai Resort']",0.0,0.6666666666666666,0.0
+61350,KAUAI,"['NEEDLEPOINT', 'Needlepoint']",0.0,0.0,0.0
+61353,The Art,"['TSUTSUMU', 'Tsutsumu']",0.0,0.0,0.0
+59412,LIME-3,"['4707', '#4707']",0.0,0.0,0.0
+61501,A 2 GA,"['LGA', 'LaGuardia']",0.0,0.0,0.0
+45124,"$ 25,000.00","['140,167.30']",0.0,0.0,0.0
+45122,11-23-56,['NCA'],0.0,0.0,0.0
+45127,F .G. Taylor,"['Place, Hoodless, Goetzinger', 'Messrs. Place, Hoodless, Goetzinger']",0.0,0.0,0.0
+45128,4.8%,"['717,755,772']",0.0,0.0,0.0
+64550,(506=100%) (249=100%) (257=100%),['257'],0.0,0.0,0.0
+61371,"Kona Coffee Rattan Art gallery fine furniture for 43 years THE ECONOKAI GROUP 5-piece Dining-Game Set (includes: 1 42"" Table and COFFEE CHIFFON CAKE",['Kona'],0.0,0.0799999999999999,0.0
+61373,1/3,['2 t.'],0.0,0.0,0.0
+61374,1,['1 T.'],0.0,0.6666666666666666,0.0
+61385,KAUAI,"['windsurfing', 'Windsurfing']",0.0,0.0,0.0
+61391,Nawiliwili Bay,"['CLUB JETTY', 'Club Jetty']",0.0,0.0,0.0
+45005,Salaries,['Office Expenses'],0.0,0.0,0.0
+61403,"LAHAINA SQUARE WHAT-ium? WHAT ARE THE WONDERFUL THINGS ABOUT LAHAINA SQUARE? By Kathy Smith TO BEGIN WITH WE'VE PLENTY OF PARKING HERE. Each owner who purchases a condo- THERE'S JEWELRY, GIFTS WITH ELEGANCE TO SPARE minium automatically becomes a mem- INTERIOR FURNISHINGS AND DESIGNER WEAR. ber of the ""Association of Owners."" FOR THOSE OF YOU THAT HAVE THE TIME You are then bound by the decisions of THE FINEST RESTAURANTS AT WHICH TO DINE. the majority of your co-owners. This governing body meets at least annually BUT IF YOU'RE RUSHED AND HURRYING THRU' according to the by-laws of each asso- WE'VE GOT FAST FOOD EATERIES TOO. ciation) to conduct the business of the WE'VE SPORTING GOODS AND THE FOODLAND STORE","['LAHAINA SQUARE', 'Lahaina Square']",0.0,0.0327868852459016,0.0
+36837,Potassium,"['food', 'FOOD']",0.0,0.0,0.0
+56371,DDT,['DIELDRIN'],0.0,0.0,0.0
+56372,PPM ) closing 100 .20 .40 O DDT . DIELDRIN 20 25 30 35 DOSAGE ( MG / MAN / DAY ),['PPM'],0.0,0.0869565217391304,0.0
+56373,36,['300'],0.0,0.0,0.0
+56375,800- 700- 300- 600- 500- 200,['800'],0.0,0.0,0.0
+56367,MILLIONS OF POUNDS,['FIGURE 2'],0.0,0.0,0.0
+56370,80- 70- 60- MILLIONS OF POUNDS 50,['10'],0.0,0.0,0.0
+45142,"draft of minutes of yesterday's Committee Meeting,","['indicate your approval, or criticism and return to us promptly', 'Indicate your approval, or criticism and return to us promptly', 'indicate your approval, or criticism', 'Kindly indicate your approval, or criticism and return to us promptly', 'Indicate your approval, or criticism and return to us promptly.']",0.0,0.0,0.0
+61471,-246.00,['Y'],0.0,0.0,0.0
+61472,001,['AA'],0.0,0.0,0.0
+5705,Mounted on Wall Painted on Wall,['Mounted on Wall'],0.0,0.6666666666666666,0.0
+61476,2414,['1'],0.0,0.0,0.0
+61481,18:22 -246.00,['246.00'],0.0,0.0,0.0
+61485,American Airlines,['Dr. William Darby'],0.0,0.0,0.0
+45106,NATIONAL SUGAR REFINING COMPANY,['New Orleans'],0.0,0.0,0.0
+61491,001 .1,['AA'],0.0,0.0,0.0
+45110,"8,757,200","['7,521,100']",0.0,0.0,0.0
+61603,NATIONAL RESEARCH COUNCIL,"['finance', 'Finance']",0.0,0.0,0.0
+61605,"Paul E. Johnson,","['r. b. stevens', 'R. B. Stevens']",0.0,0.0,0.0
+61606,Durward F. Dodgen (202) 389-6537 Kathleen K. Brock,"['kathleen k. brock', 'Kathleen K. Brock']",0.0,0.5454545454545454,0.0
+61612,70,['2400'],0.0,0.0,0.0
+61617,3000,['2.0'],0.0,0.0,0.0
+61618,75,['5000'],0.0,0.0,0.0
+61641,ADVERTISING,"['DIRECTOR, OFFICE OF EDITORIAL AND INFORMATION SERVICES', 'Director, Office of Editorial and Information Services']",0.0,0.0,0.0
+61642,OFFICE OF BIOMEDICAL STUDIES FEDERATION BOARD SIX MEMBER SOCIETIES EXECUTIVE COMMITTEE EXECUTIVE DIRECTOR EXEC. ASSISTANT BOARD OF DIRECTOR SCIENTIFIC CONSULTANTS OFFICE OF BIOMEDICAL STUDIES COMMITT BIOLOGICAL HANDBOOKS OFFICE OF BIOLOGICAL OFFICE OF HANDBOOKS SCIENTIFIC LIBRARY LIFE SCIENCES PERSONNEL RESEARCH OFFICE TRANSLATIONS PROJECT DIRECTORY PLACEMENT NSF NRSTP ORGANIZATIONAL CHART - OFFICE OF EDITORIAL AND INFORMATION SERVICES,"['PUBLICATION SERVICES', 'Publication Services']",0.0,0.0350877192982456,0.0
+51330,HAZ MATL,"['biglane', 'Biglane']",0.0,0.0,0.0
+56359,Corn-soy ration,"['% lysine added', 'lysine added']",0.0,0.0,0.0
+56360,% Lysine added,['corn-soy ration'],0.0,0.0,0.0
+64552,Weeks on experiment,['Percentage Production'],0.0,0.0,0.0
+56366,MILLIONS OF POUNDS,['BHC'],0.0,0.0,0.0
+64553,13,['24'],0.0,0.0,0.0
+56364,MILLIONS OF POUNDS,['DDT'],0.0,0.0,0.0
+59487,ILSI,"['Board of Members', 'The Board of Members']",0.0,0.0,0.0
+53536,Policy Conference and Golf Tournament,"['Round-Robin', 'Round-Robin tennis match']",0.0,0.0,0.0
+12577,Winston-salem,"['ireland', 'Ireland']",0.0,0.0,0.0
+59491,Technical Committees and Scientific Expert Committees.,"['two types', 'two']",0.0,0.0,0.0
+61756,R. Shank,['J. J. Phair'],0.0,0.0,0.0
+61757,R. Shank,['J. J. Phair'],0.0,0.0,0.0
+4415,Influential multi-cultural MT AD 1A cities where KOOL is Strong share relatively strong growth,"['Strong share growth', 'strong share growth']",0.0,0.3529411764705882,0.0
+4418,Geographic Focus,"['Priority 4', '4', 'Priority 4 - States']",0.0,0.0,0.0
+4419,Geographic Focus,"['2', 'Priority 2', 'Priority 2 - States']",0.0,0.0,0.0
+53576,25%,"['easel card', 'Easel card', 'The Easel card']",0.0,0.0,0.0
+53579,Yes,"['retailers', 'Retailers']",0.0,0.0,0.0
+53582,25% . Where was the easel card placed? (e.g. next to the cash register) On front counter or selling area. What % of the time was the display placed? 75%,['display'],0.0,0.064516129032258,0.0
+64499,25,['1'],0.0,0.0,0.0
+45147,F .G. Taylor,['Place'],0.0,0.0,0.0
+43167,"2,789.1",['2008'],0.0,0.0,0.0
+64495,(62=100%),['89%'],0.0,0.0,0.0
+64496,(172=100%,['172'],0.0,0.0,0.0
+64506,cakedu/does/xqg10226,['E'],0.0,0.0,0.0
+15351,1/12/04,"['Page 3 of 12', 'Page 3', '3']",0.0,0.0,0.0
+56348,Winston,"['vantage', 'Vantage']",0.0,0.0,0.0
+64544,72%,['28'],0.0,0.0,0.0
+64545,53%,['47'],0.0,0.0,0.0
+64546,Yes,['37'],0.0,0.0,0.0
+64547,(249=100%),"['Women', 'women']",0.0,0.0,0.0
+64548,(506=100%),['506'],0.0,0.0,0.0
+64549,(506=100%),['249'],0.0,0.0,0.0
+53588,2,['1'],0.0,0.0,0.0
+4438,September,"['Mon', '4']",0.0,0.0,0.0
+61779,"drinking in high school and drinking in college. For instance, the highly regarded 1977 survey, Drinking among College Students HIGH SCHOOL in New England (H. Wechsler and M. Mcfadden. Journal of Studies TO COLLEGE",['59 percent'],0.0,0.0,0.0
+59486,Metropolitan Opera,"[""Verdi's Otello""]",0.0,0.0,0.0
+56275,110),"['performing well (Avg. 110)', 'Performing well (Avg. 110)']",0.0,0.4,0.0
+4440,September,['30'],0.0,0.0,0.0
+4441,September,['2006'],0.0,0.0,0.0
+53592,2,['17'],0.0,0.0,0.0
+53598,34-40%,['10'],0.0,0.0,0.0
+4449,CAMEL Turkish Royal,['Turkish Gold'],0.0,0.4,0.0
+53600,8,['27'],0.0,0.0,0.0
+53604,23,['14'],0.0,0.0,0.0
+4461,Consumer Relations Efficiency Team,"['Retailer calls/ Other issues', 'Retailer calls/Other issues']",0.0,0.0,0.0
+4464,Consumer Relations Efficiency Team,['Product Quality/Liability Issues'],0.0,0.0,0.0
+4467,Product Quality/Liability Issues,"['Retailer calls/ Other issues', 'Retailer calls/Other issues']",0.0,0.3333333333333333,0.0
+37243,"Jean Breivogel, Administrative Assistant Department of Health Care Organization American Medical Association","['NAME', 'Name']",0.0,0.0,0.0
+45459,Louis : Here is a copy of the letter I sent to the Colonos Association.,['Colonos Association'],0.0,0.1176470588235294,0.0
+45468,Louis V. Place Jr.,['Mr. Manuel E. Rionda'],0.0,0.0,0.0
+56310,DAYS,['20'],0.0,0.0,0.0
+63147,A,['Type A'],0.0,0.6666666666666666,0.0
+63156,"Health District 21,","['10, 20, 21, 25 and 26']",0.0,0.2222222222222222,0.0
+54971,"NEWSPAPER OR TV,","['Television', 'Television (20% of Sample)']",0.0,0.0,0.0
+54974,6,"['9.', '9']",0.0,0.0,0.0
+63165,141,"['8.50', '8 50']",0.0,0.0,0.0
+63166,141 - 8 50,"['8.50', '8 50']",0.0,0.6666666666666666,0.0
+15057,ITC,['ITC Limited'],0.0,0.6666666666666666,0.0
+64215,TOTAL INCOME,['Home Visits'],0.0,0.0,0.0
+64216,TOTAL INCOME,['Miscellaneous'],0.0,0.0,0.0
+64209,RATS SURVIVING TOTAL BODY IRRADIATION,"['rats', 'Rats']",0.0,0.3333333333333333,0.0
+64214,warm- and cold-acclimatized,"['rats', 'Rats']",0.0,0.0,0.0
+64220,116,"['40', '40%']",0.0,0.0,0.0
+37336,NEW YORK,"['fayetteville', 'Fayetteville']",0.0,0.0,0.0
+61934,"$37, 500 (75%)","['$ 94,350', '$94,350']",0.0,0.0,0.0
+56273,(150 INDEX),['Highly overdeveloped averaging 220/180 respectively'],0.0,0.0,0.0
+15330,WILLS JOHN LIFESTYLE PLAYERS ESSENZA DI WILLS ENgAgE YOUR ESSENCE. YOUR SOUL DEO SPRAY classmate BECAUSE YOU ARE ONE OF A KIND,['BECAUSE YOU ARE ONE OF A KIND'],0.0,0.4827586206896552,0.0
+64479,(506=100%,['506'],0.0,0.0,0.0
+56296,Smokers EXPRESS Express Airlines,"['SMOKERS EXPRESS', 'Smokers express']",0.0,0.6666666666666666,0.0
+56301,"10 mg. ""lar"", 0.7 mg.","['10 MG', '10 mg.']",0.0,0.5714285714285715,0.0
+64487,"4,895,964",['65.9'],0.0,0.0,0.0
+45563,"mimeographed copy of the Wage Order setting the 40g per hour minimum in the ""Sugar and Related Products Industry"".","['MIMEOGRAPHED COPY', 'Mimeographed copy', 'Mimeographed']",0.0,0.1904761904761905,0.0
+4619,Yes,"['No', 'no']",0.0,0.0,0.0
+61972,Directors,"['Nutrition Education Advisory Committee', 'Nutrition education advisory committee']",0.0,0.0,0.0
+59541,DR. WILLIAM J. DARBY,['DR. KENNETH O. SMITH'],0.0,0.25,0.0
+62000,Nutrition Education Advisory Committee,['Foundation Employees'],0.0,0.0,0.0
+45480,"New York,",['HB'],0.0,0.0,0.0
+59515,DR. WILLIAM J. DARBY,"['Author and Food Consultant to Neiman-Marcus, Dallas']",0.0,0.0,0.0
+4524,Other,"['Quantitative', '(030101)', '030101']",0.0,0.0,0.0
+37311,"Division ing Office, Washington 25, D. C. Remittance of Biology and Agriculture.","[""council's division of biology and agriculture"", ""Council's Division of Biology and Agriculture"", 'biology and agriculture']",0.0,0.4444444444444444,0.0
+37332,NEW YORK,"['troy', 'Troy']",0.0,0.0,0.0
+54956,TIME (DAYS),['% incorporated'],0.0,0.0,0.0
+7024,3807340,['9900623'],0.0,0.0,0.0
+45645,STEP 2,"['PROTECTED DOCUMENT', 'Protected document']",0.0,0.0,0.0
+53842,(not a coupon).,"['a name generation piece', 'A Name generation piece', 'Name generation piece']",0.0,0.2857142857142857,0.0
+53846,1996,"['november', 'November']",0.0,0.0,0.0
+45658,Pinnacle shell,['any three scallops on the face of the pinnacle shell'],0.0,0.3333333333333333,0.0
+53850,WINSTON NOV. MEGA OUTLET CARTON DISCOUNTING,"['winston', 'Winston']",0.0,0.2857142857142857,0.0
+37475,40 0,['0'],0.0,0.6666666666666666,0.0
+1164,100.0,"['66.7', '66.7%']",0.0,0.0,0.0
+45681,STEP 2,"['Figure2', 'figure 2']",0.0,0.5,0.0
+45683,STEP 2,"['figure 4', 'Figure 4']",0.0,0.0,0.0
+48158,6:30 p.m.,"['february 19, 1979, at 6:30 p.m.', 'February 19, 1979, at 6:30 p.m.']",0.0,0.5,0.0
+5825,New Orleans,"['504 Esplanade Ave. New Orleans La 70116', '504 esplanade ave. new Orleans La 70116']",0.0,0.4444444444444445,0.0
+45691,4097,['1Q98'],0.0,0.0,0.0
+56283,4-2-03),['13'],0.0,0.0,0.0
+53992,Ohio,"['north carolina', 'North Carolina']",0.0,0.0,0.0
+45805,Visit,['% change from baseline'],0.0,0.0,0.0
+62098,GENERAL INFORMATION,"['workshop sessions', 'Workshop sessions']",0.0,0.0,0.0
+62099,GENERAL INFORMATION,"['conference proceedings', 'Conference proceedings']",0.0,0.0,0.0
+62102,508 and 509,"['508', 'room 508']",0.0,0.5,0.0
+62110,508 and 509,['509'],0.0,0.5,0.0
+62136,SIDENCE HALLS,['D-3'],0.0,0.0,0.0
+45748,0.97 .0.01 0.18 0.094 0.57 0.25 0.020*,['0.97'],0.0,0.25,0.0
+45749,0.97,"['0.020*', '0.020']",0.0,0.0,0.0
+45769,"$10,000-$15,000","['$25,000']",0.0,0.0,0.0
+65318,1955 - 1960,['1960'],0.0,0.5,0.0
+64405,No,['Yes'],0.0,0.0,0.0
+53813,WINSTON NOV. MEGA OUTLET CARTON DISCOUNTING,"['promotional workplan', 'Promotional workplan']",0.0,0.0,0.0
+53818,1996,"['4th qtr.', '4th Qtr.', '4th qtr. 1996', '4th']",0.0,0.5,0.0
+64238,"INCOME Home Visits $858 , 171 $1, 115, 039 $996, 292 11.9 Medicare Allowance (117, 251) ( 5,000) (182,231) (158, 091) 15.3 Bad Debt Provision 1, 667) ( 1, 667) Equipment Rental 120, 947 5 Less: Equip. Rental Exp. (121, 101) 122,587 (122, 668) 103, 750 6 (103, 750) 18.2 18.2 Miscellaneous 117 381 1, 000 (61.9) 9 TOTAL INCOME",['Auditing & Professional'],0.0,0.0,0.0
+46708,LDL,"['Triglycerides', 'Triglycerides (mmol/l)']",0.0,0.0,0.0
+46719,Placebo,['Estrogen'],0.0,0.0,0.0
+63114,91,['4.4'],0.0,0.0,0.0
+63115,91,['3.6'],0.0,0.0,0.0
+62951,GILBERT BOND,"['human subjects', 'Human Subjects']",0.0,0.0,0.0
+46569,Stone Engle Stubbs White,"['Circular of January 31st', 'Proud foot,China’s reports', 'Godchaux’s objections']",0.0,0.0,0.0
+36936,self Spouse child,"['spouse', 'Spouse']",0.0,0.5,0.0
+64620,not available,"['highest quarter', 'Highest quarter']",0.0,0.0,0.0
+39860,Energy (kcal),['kcal'],0.0,0.0,0.0
+56258,13.2% - 15%,"['14.75% (fixed)', '14.75%']",0.0,0.0,0.0
+56259,"25,000,000 25,000,000 Total 277,235,683 ,024,633,332 3.1 Repayment & other terms of the Borrowings as on March 31, 2013 are as follows : (Amount in ' ) Particulars Rate of Interest Total 0-1 Years 1-5 Years Secured Loans : From a Bank : Secured by way of deposit of title deeds of property 14.75% (fixed) 31,877,582 9,719,613 22,157,969 situated at Palghar, Dist Thane Maharashtra. From Bodies Corporate Secured by way of mortgage of immovable property 13.2% - 15%",['13.2% - 15%'],0.0,0.075,0.0
+48178,John Barone,"['ulrich mohr', 'Ulrich Mohr']",0.0,0.0,0.0
+45796,PIPELINE COMPOUND:,['Trimegestone'],0.0,0.0,0.0
+45799,Sodium Estrogen Sulfate,"['estrone', 'Estrone']",0.0,0.0,0.0
+45841,120,['45'],0.0,0.0,0.0
+45842,156,['36'],0.0,0.0,0.0
+64480,(249=100%),['249'],0.0,0.0,0.0
+62274,Under educational grants from Mead inson NUTRITIONAL DIVISION,"['educational grants', 'Educational grants']",0.0,0.4,0.0
+64481,(257=100%),['257'],0.0,0.0,0.0
+62282,New Jersey,"['bloomfield', 'Bloomfield']",0.0,0.0,0.0
+5865,Senior R&D Toxicologist,"['R.J. Reynolds Tobacco Company', 'R.J Reynolds Tobacco Company', 'R. J. Reynolds Tobacco Company , Winston-SAlem, NC, USA', 'R.J Reynolds Tobacco Company,Winston-Salem, NC, USA']",0.0,0.0,0.0
+64413,Physicians,['45'],0.0,0.0,0.0
+37227,"1.2f Jackson 5.Of 2 Bay City 3 .4r, 5,Of Lansing OUT 2 .4fc East Lansing 17.9f 1 Flint 1.3r,1.3f HHHNH Pontiac. 1.5r, 2.5r,3.Or, 2.6f 11 2 2 Royal Oak 10,6r, 6.6f,15.Of Ypsilanti 40fc HHHNHNH MINNESOTA Reported values less than 2.0 mg/100g. Albert Lea, Austin, Brainerd, Duluth, Faribault, Fergus Falls, Hibbing, Minneapolis, Rochester, St. Cloud, St. Louis Park, St. Paul. Reported values more than 2.0 mg/100g. City Na (mg/100g) Ref City Na (mg/100g) Ref Mankato 2.2 f Virginia",['1'],0.0,0.0256410256410256,0.0
+15281,"(NSE), Bombay Stock Exchange (BSE), Calcutta Stock Exchange (CSE) and GDRs on Luxembourg Stock Exchange (LSE)",['BSE'],0.0,0.0,0.0
+47833,1030 685.,['1030'],0.0,0.6666666666666666,0.0
+56035,1.,['65'],0.0,0.0,0.0
+55100,2130- 4147,"['1-800-681-7771', '882-1360']",0.0,0.0,0.0
+56038,Whole-time Director,['Shri R. R. Kumar'],0.0,0.0,0.0
+56039,"40,500",['8'],0.0,0.0,0.0
+62323,social service OUTLOOK,"['we can afford a better america', 'We can afford a better America']",0.0,0.0,0.0
+62331,AMERICAN MEDICAL ASSOCIATION,"['COUNCIL ON FOODS AND NUTRITION', 'Council on foods and Nutrition']",0.0,0.0,0.0
+54158,10:45 - 11:00 a.m.,['2:00-2:15 p.m.'],0.0,0.0,0.0
+62357,NOMONTHSVM,['THIS SIDE OF CARD IS FOR ADDRESS'],0.0,0.0,0.0
+62375,THE 'BASIC FOUR' WAY TO GOOD MEALS,"['food makes the difference!', 'Food makes the difference!']",0.0,0.1818181818181818,0.0
+62388,2215,"['ma 0777', 'MA 0777']",0.0,0.0,0.0
+45798,Wyeth-Ayerst,['Wyeth'],0.0,0.0,0.0
+45817,Q2001,['Published'],0.0,0.0,0.0
+45834,51,['64'],0.0,0.0,0.0
+57357,Flama,"['aashirvaad', 'Aashirvaad']",0.0,0.0,0.0
+45837,1 8,['12'],0.0,0.0,0.0
+45838,2.7,['3'],0.0,0.0,0.0
+45839,2,['3'],0.0,0.0,0.0
+45840,183,['2'],0.0,0.0,0.0
+62406,7 tablets,"['20', '20%']",0.0,0.0,0.0
+62413,7,"['2 TABLETS', '2 tablets']",0.0,0.0,0.0
+54267,1 15 PCS,['1'],0.0,0.5,0.0
+54270,ASAP,['Done'],0.0,0.0,0.0
+62471,Personnel,['Equipment'],0.0,0.0,0.0
+62475,"1, 107.96",['Supplies'],0.0,0.0,0.0
+62476,"2, 500.00",['Supplies'],0.0,0.0,0.0
+62477,"1, 107.96",['Supplies'],0.0,0.0,0.0
+62478,Personnel,['Supplies'],0.0,0.0,0.0
+6978,"June 2, 1997",['6-2-97'],0.0,0.0,0.0
+7000,12/31 /96 Supplier M/A/RIC Offer Complete 12/31/97,['12/31/97'],0.0,0.25,0.0
+62304,3 de JULIO,"['10 am', '10 am.']",0.0,0.0,0.0
+4967,"(""El Rio Inc"") of the business establishinent (""El Matador"")",['El Matador'],0.0,0.0,0.0
+62318,8,"['volume 4, no. 8', 'Volume 4, No. 8']",0.0,0.4,0.0
+56349,Winston,"['now', 'NOW']",0.0,0.0,0.0
+7010,(336) 741-0881,['2308'],0.0,0.0,0.0
+47973,"$ 6, 445. 00","['13,300.00', '$ 13,300.00', '13,3000.00']",0.0,0.3333333333333333,0.0
+47974,Computer cost time 250. 00,['250.00'],0.0,0.0,0.0
+47981,Nondrinkers,['9+ drinks daily'],0.0,0.0,0.0
+47983,"2, 015",['9+ drinks daily'],0.0,0.0,0.0
+47986,Nondrinkers,['9+ drinks daily'],0.0,0.0,0.0
+47989,Nondrinkers,['6+ drinks daily'],0.0,0.0,0.0
+47990,Nondrinkers,['9+ drinks daily'],0.0,0.0,0.0
+64381,locked Cabinet,['Y'],0.0,0.0,0.0
+62501,"29,079.00",['600.00'],0.0,0.0,0.0
+62503,"(half-time) 5,200.00 and other 2,400.00","['half-time', 'Half-time', '(half-time)']",0.0,0.3333333333333333,0.0
+54315,Cigars - Pipes,['Cigars - Pipes - Lighters - Smokers Accessories'],0.0,0.5454545454545454,0.0
+62507,"Cincinnati 29, Ohio","['ohio', 'Ohio']",0.0,0.5,0.0
+62508,Kansas,"['michigan', 'Michigan']",0.0,0.0,0.0
+62391,6300,"['ma 2215', 'MA 2215']",0.0,0.0,0.0
+62392,"ONE STORE - ONE LOCATION EARL R. BRITT GA 0414 JOE LYNCH Printing CH 4822 1260 Hodiamont Ave. 4505 DELMAR AVE. GEO. E. BROEKER LEON MATTHEY Cigars CH 5185 Towel Supply LU 2250 Paints GEORGE BROMEYER ROBERT E. CAMERON, Prest. Loans VI-7-3111 CLIFF MCCLURE Automobiles CE 8200 DISTINCTIVE WALL PAPERS","['frank feagans', 'Frank Feagans']",0.0,0.0,0.0
+62511,"Dallas, Texas","['dallas', 'Dallas']",0.0,0.0,0.0
+62513,1034a-Revised,['1034a'],0.0,0.0,0.0
+62515,Robert E. Shank M. D.,"['Federal Trade Commission', 'Federal Trade commission', 'U.S. Federal Trade Commission']",0.0,0.0,0.0
+54329,#068-0101,"['Tax Stamps', 'Tax stamps']",0.0,0.0,0.0
+62541,NUTRITION SURVEY,['Preliminary'],0.0,0.0,0.0
+5208,1958/ 59,"['yugoslavian army, 1958/59']",0.0,0.0,0.0
+54368,Sheet,"['PURCHASE ORDER', 'Purchase Order']",0.0,0.0,0.0
+65008,(mm Hg),['Diastolic'],0.0,0.0,0.0
+54370,PERKIN ELMER CORP,"[""ORIGINATOR'S"", ""Originator's"", ""Originator's copy"", 'Originator']",0.0,0.0,0.0
+54376,RJRT,"['PERKIN ELMER CORP', 'Perkin Elmer Corp']",0.0,0.0,0.0
+64276,A945-1008,"['THREE TIMES DAILY', 'Three times daily']",0.0,0.0,0.0
+56095,RJR BRAND TRACKER System Overview,"['data sources - rjr brand tracker', 'Data sources - RJR Brand Tracker']",0.0,0.5454545454545454,0.0
+56096,System Overview,"['telephone survey administered monthly', 'Telephone survey administered monthly']",0.0,0.0,0.0
+56097,DATA SOURCES - RJR BRAND TRACKER,"['system overview', 'System Overview']",0.0,0.0,0.0
+64286,(3),['3'],0.0,0.0,0.0
+7008,Teresa Wood,"['Bonnie Reese, Mary Ann Usrey']",0.0,0.0,0.0
+63055,40,['Sep'],0.0,0.0,0.0
+63051,Consultant,"['CONSULTANT $75 PER DAY', 'Consultant $75 per day']",0.0,0.4,0.0
+47823,7 TO 25 MO. 8 WITH 26 TO 50 MO. NO. OF WORKERS 20 1975 STUDY 15 10 9 10 7 7 5 O 0-50 51-100 101-150 151-200 201-250 (261 AND 310),"['(261 and 310)', '261 and 310']",0.0,0.1714285714285714,0.0
+47825,101-150,['14'],0.0,0.0,0.0
+61765,$811,"['$1,532']",0.0,0.0,0.0
+21061,Helen Keller International,['American Foundation for the Blind'],0.0,0.0,0.0
+5557,1 Pack Get 1 Free),['1'],0.0,0.3333333333333333,0.0
+36928,MEDICAL EXPENSE REPORT,['9'],0.0,0.0,0.0
+62917,Howard C. Harder,"['James W. McKee, Jr.', 'james']",0.0,0.0,0.0
+6974,Teresa,['no'],0.0,0.0,0.0
+47929,Cicely williams Fund,"['memorandum', 'Memorandum']",0.0,0.0,0.0
+5216,"Factory Manager,","['Factory Manager, or technical director for a new sugar factory']",0.0,0.3333333333333333,0.0
+5220,"YUGOSLAVIAN ARMY, 1958/ 59","['SKOPJE, YUGOSLAVIA']",0.0,0.0,0.0
+65009,Basic Principles,"['Basic Principles In-volved in Evaluating Safety in the Use of Chemical Additives in Foods', 'Basic Principles Involved in Evaluating Safety in the Use of Chemical Additives in Foods']",0.0,0.25,0.0
+38034,15b,['1'],0.0,0.0,0.0
+46228,Article,"['status', 'Status']",0.0,0.0,0.0
+5313,44,['200'],0.0,0.0,0.0
+54466,Slim,"['JULIE SULLIVAN', 'Julie Sullivan']",0.0,0.0,0.0
+54471,Michael W. Phillips,"['PAT SULLIVAN', 'Pat Sullivan']",0.0,0.0,0.0
+5946,Owned_ 1640,['1640'],0.0,0.6666666666666666,0.0
+46331,African American,"['ITALY', 'Italy']",0.0,0.0,0.0
+64287,41,['0'],0.0,0.0,0.0
+64289,(2),['2'],0.0,0.0,0.0
+15161,National Stock Exchange (NSE) and Bombay Stock Exchange,['Bombay Stock Exchange'],0.0,0.5454545454545454,0.0
+46639,M.B. Sandin,['ncooper@dwrite.com'],0.0,0.0,0.0
+5694,Roll-Your-Own,['US'],0.0,0.0,0.0
+5698,%,['1.3%'],0.0,0.0,0.0
+63049,32,['Oct'],0.0,0.0,0.0
+54861,RS,['store & forward'],0.0,0.0,0.0
+63052,42,['Jul'],0.0,0.0,0.0
+62757,SEPTRA Suspension,"['SEPTRA', 'Septra']",0.0,0.6666666666666666,0.0
+62771,WELL,"['SHAKE WELL', 'Shake Well']",0.0,0.6666666666666666,0.0
+46396,Week,['% of subjects'],0.0,0.0,0.0
+5445,47,"['54%', '54']",0.0,0.0,0.0
+54603,05/29/97,"[""Today's date""]",0.0,0.0,0.0
+54614,On brands,['Name of program'],0.0,0.0,0.0
+5470,Page Callaham,['PHILIP MORRIS U.S.A.'],0.0,0.0,0.0
+40165,(180 ml),['ml'],0.0,0.0,0.0
+56448,DOMINION Foreign Draft BANK,"['DOMINION BANK', 'Dominion']",0.0,0.6666666666666666,0.0
+62822,Fifty years of Service to Physicians of the South Southern Medical Association,"['SOUTHERN MEDICAL ASSOCIATION', 'Southern Medical Association']",0.0,0.4,0.0
+38038,Sodium,"['4', '-4-']",0.0,0.0,0.0
+38039,FOOD,['mg./100g.'],0.0,0.0,0.0
+46233,1,"['Mendelsohn, 1999']",0.0,0.0,0.0
+46236,15551,"['Barrett-Connor, 1998']",0.0,0.0,0.0
+46238,3,"['Grady, 1995']",0.0,0.0,0.0
+54458,"August 16, 2001",['08/11'],0.0,0.0,0.0
+46560,4.,['6'],0.0,0.0,0.0
+62943,12/19/79,"['OCTOBER 13-31, 1979', 'October 13-31, 1979']",0.0,0.0,0.0
+64253,NEUROLOGICAL HISTORY,"['SENSORY', 'Sensory']",0.0,0.0,0.0
+64254,Ankle weakness . . . ..: . O b) Cramps,"['MOTOR', 'Motor']",0.0,0.0,0.0
+41693,A 54 mm Pinnacle,"['pinnacle acetabular shell', 'Pinnacle acetabular shell', 'a 54 mm pinnacle acetabular shell', 'pinnacle']",0.0,0.8,0.5
+63892,3200,['2800'],0.0,0.0,0.5
+49057,DOES NOT,"['This form does not require certification by a united states consular officer', 'does not require']",0.0,0.8,0.5
+57476,CANDYMAN |mint-.,"['candyman', 'Candyman']",0.0,0.6666666666666666,0.5
+32872,30,['40'],0.0,0.0,0.5
+65383,13 -,"['-13-', '13']",0.0,0.6666666666666666,0.5
+58009,postmenopausal hormone therapy,"['hormone therapy', 'Hormone therapy']",0.0,0.8,0.5
+58021,A2,"['a1', 'A1']",0.0,0.0,0.5
+63860,S.,"['s', 'S']",0.0,0.0,0.5
+50112,(11),['11'],0.0,0.0,0.5
+45745,0.18,['0.56'],0.0,0.0,0.5
+60470,7.,['7'],0.0,0.0,0.5
+58291,N=19,['19'],0.0,0.0,0.5
+58292,n=81,['81'],0.0,0.0,0.5
+65317,1960,['1955'],0.0,0.0,0.5
+677,"Wednesday, May 3, 2006","['May 3, 2006', 'may 3, 2006']",0.0,0.8571428571428571,0.5
+58370,".......$16,000","['$16,000']",0.0,0.0,0.5
+34132,1 tsp.,"['2 tbl.', '2 tbl. vinegar']",0.0,0.0,0.5
+61547,"Minneapolis, Minnesota",['Minneapolis'],0.0,0.0,0.5
+43134,2010,['2008'],0.0,0.0,0.5
+25685,EASTERN,['midwestern'],0.0,0.0,0.5
+58464,"..$300,000","['$ 1,000', '$1,000']",0.0,0.0,0.5
+56506,4.,['4'],0.0,0.0,0.5
+58570,-11-,['11'],0.0,0.0,0.5
+58582,TRANSGLUTAMINASE AND FIBRONECTIN,"['transglutaminase', 'Transglutaminase']",0.0,0.5,0.5
+58648,12 -,['12'],0.0,0.6666666666666666,0.5
+58756,24,['26'],0.0,0.0,0.5
+59876,Tyrosine,['Taurine'],0.0,0.0,0.5
+55306,2.,['2'],0.0,0.0,0.5
+50778,Beirut Lebanon,['Lebanon'],0.0,0.6666666666666666,0.5
+51070,2-,"['2', 'Column 2']",0.0,0.0,0.5
+45836,36,['26'],0.0,0.0,0.5
+64942,15.5,['5.4'],0.0,0.0,0.5
+49329,1),"['2)', '2']",0.0,0.0,0.5
+59802,1:,['1'],0.0,0.0,0.5
+47071,-639,['659'],0.0,0.0,0.5
+62075,3.,['3'],0.0,0.0,0.5
+47754,1.,"['5.', '5']",0.0,0.0,0.5
+43659,.350,['3500'],0.0,0.0,0.5
+64696,7:,['7'],0.0,0.0,0.5
+60073,140 02,['1.40 oz.'],0.0,0.0,0.5
+60143,38,['34'],0.0,0.0,0.5
+39946,2,['.2'],0.0,0.0,0.5
+55095,55,['65'],0.0,0.0,0.5
+54265,184.00,['0.00'],0.0,0.0,0.5
+15277,"(NSE),",['NSE'],0.0,0.0,0.5
+36831,-20-,['20'],0.0,0.0,0.5
+59479,(FAO).,"['fao', 'FAO']",0.0,0.0,0.5
+64470,6.,['6'],0.0,0.0,0.5
+52260,1978,['1980'],0.0,0.0,0.5
+60495,WHITE HOUSE CONFERENCE,"['White House conference on food, nutrition, and health', 'White House conference on food, nutrition and health', 'White House']",0.0,0.8,0.5
+44939,May 1956,['1956'],0.0,0.6666666666666666,0.5
+37236,"MICHIGAN, con't.","['michigan', 'MICHIGAN']",0.0,0.0,0.5
+61931,350,"['30,850']",0.0,0.0,0.5
+62349,1:30 - 2:00 p.m.,['4:00 p.m.'],0.0,0.3333333333333333,0.5
+63246,10,['14'],0.0,0.0,0.5
+64288,41,['1'],0.0,0.0,0.5
+61123,1.,"['5.', '5']",0.0,0.0,0.5
+39874,2,['.2'],0.0,0.0,0.5
+45739,0.18,['0.25'],0.0,0.0,0.5
+45740,0.18,['0.29'],0.0,0.0,0.5
+62330,Interdepartmental Committee on Nutrition for National Defense,"['interdepartmental committee on nutrition for national defense and the interdepartmental committee on nutrition for jordan', 'Interdepartmental Committee on Nutrition for National Defense and the Interdepartmental Committee on Nutrition for Jordan', 'a report by the interdepartmental committee on nutrition for national defense and the interdepartmental committee on nutrition for jordan']",0.0,0.6363636363636364,0.5041322314049587
+52622,INTERNATIONAL UNDERSTANDING,['North Carolina Center for International Understanding'],0.0,0.5,0.5094339622641509
+25504,"WASHINGTON, D. C. 20037, U.S.A.","['washington, D.C.', 'Washington D.C.']",0.0,0.2857142857142857,0.5161290322580645
+6796,TOBACCO & CANDY DISTRIBUTORS,['TOBACCO & CANDY DISTRIBUTORS ASSOCIATION OF NEW JERSEY'],0.0,0.6666666666666666,0.5185185185185186
+64298,Journal of Diabetes UK,"['DIABETIC MEDICINE - JOURNAL OF DIABETES UK', 'Diabetic Medicine - Journal of Diabetes UK']",0.0,0.7272727272727273,0.5238095238095238
+62924,"Howard C. Harder James W. Mckee, Jr.","['James W. McKee, Jr.']",0.0,0.7272727272727273,0.5277777777777778
+55103,Balance Sheet for period 01/04/2012 10 31/03/2013 [200700] Notes - Additional disclosures on balance sheet,"['[200700] Notes - Additional disclosures on balance sheet', '[200700] notes- Additional disclosures on balance sheet']",0.0,0.6956521739130436,0.5283018867924528
+5491,"December 15, 1980",['DEC 22 1980'],0.0,0.3333333333333333,0.5294117647058824
+25679,DISNEYLAND HOTEL--EXHIBIT HALL,"['disneyland hotel', 'Disneyland hotel', 'disneyland']",0.0,0.5,0.5333333333333333
+50364,10.30 - 10.45,['19.30 for 20.00'],0.0,0.0,0.5333333333333333
+43106,OCP vs Time,"['Current vs time, control 6,grooved', 'CURRENT VS TIME']",0.0,0.6666666666666666,0.5333333333333333
+24423,$.... 975.00.,"['$975.00', '975.00']",0.0,0.0,0.5384615384615384
+63146,TRANSPORTATION,"['Request For Transportation', 'Request for transportation']",0.0,0.5,0.5384615384615384
+60805,Dr. G. Beaton,['Dr. E. Cobo'],0.0,0.3333333333333333,0.5384615384615384
+50879,NIGERIAN ARTS,"['Nigeria', 'nigeria']",0.0,0.0,0.5384615384615384
+65237,"1,000 dollars","['DOLLARS', 'Dollars']",0.0,0.6666666666666666,0.5384615384615384
+58373,"......$20,000","['$20,000']",0.0,0.0,0.5384615384615384
+62942,"USBA Meetings, Australia","['USBA MEETINGS', 'USBA Meetings']",0.0,0.4,0.5416666666666667
+50963,1 of 7,"['PAGE 1', 'PAGE 1 OF 7', 'Page 1 of 7', 'Page 1', '1']",0.0,0.8571428571428571,0.5454545454545454
+57854,PRAGUE 1999,['Prague'],0.0,0.6666666666666666,0.5454545454545454
+63771,Educate Mothers and Children,"['a) EDUCATE MOTHERS AND CHILDREN IN BASICS OF NUTRITION', 'Educate mothers and children in Basics of Nutrition']",0.0,0.6666666666666666,0.5490196078431373
+56559,Research Conclusions,"['research results', 'Research Results']",0.0,0.5,0.55
+60872,"Paul Harris, M.D.","['Charles Atkins, M.D.', 'charles atkins, M.D.', 'charles atkins']",0.0,0.3333333333333333,0.55
+5159,Fort Morgan..Factory,['Fort Morgan'],0.0,0.5,0.55
+52483,Friday 22nd September 1995,"[""Friday 22nd September 1995 at tma at 10 o'clock"", ""Friday 22nd September 1995 at TMA at 10 o'clock"", ""22nd September 1995 at tma at 10 o'clock""]",0.0,0.6153846153846153,0.5531914893617021
+37234,COMMITTEE ON HEALTH CARE OF THE POOR AMERICAN MEDICAL ASSOCIATION,"['committee on health care of the poor', 'Committee on health care of the poor', 'healthcare of the poor']",0.0,0.8235294117647058,0.5538461538461539
+56299,SAVE$2.00,"['$2.00', '2.00']",0.0,0.0,0.5555555555555556
+56810,$52. 00,"['$52,00cr.', '$52.00CR.']",0.0,0.0,0.5555555555555556
+51075,actos Strategic Intent pioglitazone HCI,"['Actos', 'actos pioglitazone HCI']",0.0,0.7499999999999999,0.5641025641025641
+57431,Now At Wills Lifestyle,['Wendell Rodricks Now At Wills Lifestyle'],0.0,0.8,0.5641025641025641
+60827,American Heart Association NUTRITION COMMITTEE,"['American Heart Association', 'American heart Association']",0.0,0.7499999999999999,0.5652173913043479
+792,"free sample, as you requested, of our orange flavored nutritional beverage powder, SAMSON.","['Orange flavored nutritional beverage powder, SAMSON', 'SAMSON', 'Orange flavored nutritional beverage powder']",0.0,0.5263157894736842,0.5666666666666667
+16826,"(CMRO),",['CMRO'],0.0,0.0,0.5714285714285714
+59468,(1973).,['1973'],0.0,0.0,0.5714285714285714
+58300,N=63 18,"['63', 'N=63']",0.0,0.6666666666666666,0.5714285714285714
+50789,1216.20,['16.00'],0.0,0.0,0.5714285714285714
+1693,"March 28, 2017","['April 3, 2017', 'Week of April 3, 2017']",0.0,0.3333333333333333,0.5714285714285714
+19064,Ethics The Board of Ethics,"['Board of ethics', 'Board of Ethics']",0.0,0.7499999999999999,0.5769230769230769
+55399,Disclosure of tangible assets,"['Nature of other Tangible Assets', 'Nature of other tangible assets']",0.0,0.6666666666666665,0.5806451612903225
+58379,".....$36,000","['$36,000']",0.0,0.0,0.5833333333333333
+45148,F .G. Taylor,"['Mr Taylor', 'Taylor']",0.0,0.5,0.5833333333333333
+62770,SEPTRA Suspension,"['SUSPENSION', 'Suspension']",0.0,0.6666666666666666,0.5882352941176471
+452,Summer Intern,['Summer Intern Position'],0.0,0.8,0.5909090909090908
+57853,Hoechst Marion Roussel,['Hoechst Marion Roussel / Wyeth-Ayerst'],0.0,0.7499999999999999,0.5945945945945945
+57976,Paper to be prepared by Hellgren and Kluft,['Paper to be prepared by Norris'],0.0,0.7142857142857143,0.5952380952380952
+15282,(LSE),['LSE'],0.0,0.0,0.6
+16341,(PLM),['PLM'],0.0,0.0,0.6
+61370,Kona Coffee Rattan Art gallery,['Rattan Art Gallery'],0.0,0.7499999999999999,0.6
+58685,0. 1+,['0.15'],0.0,0.0,0.6
+62096,129.8,['128.5'],0.0,0.0,0.6
+36500,President,"['president-elect', 'President-Elect']",0.0,0.0,0.6
+56577,17.30,['15.00'],0.0,0.0,0.6
+58332,2 100,"['2:00', '2.00', 'Pm']",0.0,0.0,0.6
+56891,(70%),['70%'],0.0,0.0,0.6
+32546,"Walter Metcalfe, Jr.","['Walter F. Wrenn, Jr.']",0.0,0.5714285714285715,0.6
+58105,- 9.,"['9', '- 9 -']",0.0,0.4,0.6
+50777,$806,"['$8.00', '8.00']",0.0,0.0,0.6
+58686,0. 1+,['0.1'],0.0,0.0,0.6
+59794,$250(2.00),"['$45(2.25)', '$45']",0.0,0.0,0.6
+55021,INTRODUCTION TO ALPHA PROGRAM No. 249 By PRODUCT,"['Introduction to Alpha Program', 'Agenda for Introduction to Alpha Program']",0.0,0.6666666666666666,0.6041666666666667
+51227,"John Cowden, Ph.D.",['John Cowden'],0.0,0.4,0.6111111111111112
+6971,(NON-SMOKING room?,['NON-SMOKING'],0.0,0.0,0.6111111111111112
+61978,"(2 public, 15 industry","['(2 public, 15 industry 2 ex officio)', '2 Public, 15 Industry 2 ex officio']",0.0,0.7272727272727273,0.6111111111111112
+46632,M.B. Sandin R. Richardson Young,['R. Richardson Young'],0.0,0.7499999999999999,0.6129032258064516
+56473,OTHER SERVICE,['PM SERVICE'],0.0,0.5,0.6153846153846154
+24422,$.... 975.00.,"['$ 975.00', '975.00']",0.0,0.0,0.6153846153846154
+64866,65 years of age,['65 years of age or older'],0.0,0.8,0.625
+47860,"Palladian Room,","['palladian room, shoreham', 'Palladian Room, Shoreham']",0.0,0.8,0.625
+56394,26 WEEKS,"['weeks', 'WEEKS']",0.0,0.6666666666666666,0.625
+54490,4/ 30.00,"['$30.00', '30.00']",0.0,0.6666666666666666,0.625
+62499,RESEARCH CONTRACT - PART II,"['APPLICATION FOR RESEARCH CONTRACT', 'Application for Research Contract', 'RESEARCH CONTRACT', 'APPLICATION FOR RESEARCH CONTRACT - PART II']",0.0,0.8333333333333333,0.6296296296296297
+52442,THE FOOD PROTECTION COMMITTEE,"['liaison panel of the food protection committee', 'Liaison panel of the food protection committee']",0.0,0.7272727272727273,0.6304347826086957
+63597,1/1-1/31/66,['2/1-2/28/66'],0.0,0.0,0.6363636363636364
+36932,2 - 27 - 23,['2-27-23'],0.0,0.0,0.6363636363636364
+55033,1:00 - 2:00,['3:00 - 3:15'],0.0,0.3333333333333333,0.6363636363636364
+45016,RETURNS FROM 1956 SUGAR QUOTA QUESTIONNAIRE,"['Returns from 1956 Sugar Quota Questionnaire as of November 23, 1956', 'RETURNS FROM 1956 SUGAR QUOTA QUESTIONNAIRE AS OF NOVEMBER 23, 1956']",0.0,0.7058823529411764,0.6417910447761195
+63524,Institute for Communication Research,['Institute for Communication Research Stanford University'],0.0,0.8,0.6428571428571428
+6193,Cumberland Farms CID #: 0107-XX-XX (Except Florida),"['cumberland farms (except florida)', 'Cumberland Farms (Except Florida)', 'cumberland farms']",0.0,0.7272727272727273,0.6470588235294117
+2193,Pierce Fenner & Smith Inc.,"['merrill lynch pierce fenner & smith inc.', 'Merrill Lynch Pierce Fenner & Smith Inc.']",0.0,0.8333333333333333,0.65
+57310,"Schedules to the Balance Sheet as at March 31, 2011 and to the Profit and Loss","['Schedules to the Balance Sheet as at March 31, 2011 and to the Profit and Loss Account for the year ended March 31, 2011']",0.0,0.8,0.65
+51220,Best Available Information,"['High Quality, Best Available Information', 'High quality, best available information', 'High quality, best available']",0.0,0.7499999999999999,0.65
+62358,DAVID P. WOHL JR.,['DAVID P. WOHL JR. MEMORIAL'],0.0,0.888888888888889,0.6538461538461539
+55187,2-,"['-2-', '2']",0.0,0.0,0.6666666666666667
+18831,September 28. 1988,['September 28'],0.0,0.4,0.6666666666666667
+26942,85.,['85'],0.0,0.0,0.6666666666666667
+61772,7%%,"['7%', '7']",0.0,0.0,0.6666666666666667
+32150,"3,500.00","['18,000.00', '$18,000.00']",0.0,0.0,0.6666666666666667
+6776,Fran Fran Rhode,"['Fran Rhode', 'Fran']",0.0,0.8,0.6666666666666667
+56777,3.5,['1.5'],0.0,0.0,0.6666666666666667
+59597,1942 .,['1942'],0.0,0.6666666666666666,0.6666666666666667
+18745,80M,['50M'],0.0,0.0,0.6666666666666667
+32553,57 . 5,['57.5'],0.0,0.0,0.6666666666666667
+56960,"5,1985",['1985'],0.0,0.0,0.6666666666666667
+41688,A 1 mm,"['1 mm under-ream', '1mm under-ream', '1 mm']",0.0,0.8,0.6666666666666667
+58393,"""E""","['""a""', 'A', 'a', 'Card ""A""', '""A""']",0.0,0.0,0.6666666666666667
+56937,12 . 4,['12.4'],0.0,0.0,0.6666666666666667
+56936,13 . 6,['13.6'],0.0,0.0,0.6666666666666667
+46119,5/7,['6/7'],0.0,0.0,0.6666666666666667
+57525,Aashirvaad Atta,['Aashirvaad'],0.0,0.6666666666666666,0.6666666666666667
+50841,12%,['32%'],0.0,0.0,0.6666666666666667
+32890,"9,600","['33,600']",0.0,0.0,0.6666666666666667
+41689,1 mm,"['1-2 mm under-ream', '1-2mm under-ream', '1-2 mm']",0.0,0.5,0.6666666666666667
+1961,6/2017,['2017'],0.0,0.0,0.6666666666666667
+59347,0 . 38,['0.38'],0.0,0.0,0.6666666666666667
+56858,5.47,"['n 5.47', 'N 5.47', 'n 5.47']",0.0,0.6666666666666666,0.6666666666666667
+6813,August 26-27:Final,['August 26-27'],0.0,0.5,0.6666666666666667
+50452,17.,"['table 17.', '17', 'Table 17']",0.0,0.6666666666666666,0.6666666666666667
+56361,Corn-soy ration,['Corn-safflower ration'],0.0,0.5,0.6666666666666667
+51698,3:15 p.m.,['2:30 p.m.'],0.0,0.5,0.6666666666666667
+43244,Mrs. Herlihy-Paoli's Losses,"['MRS. HERLIHY-PAOLI', 'Mrs. Herlihy-Paoli']",0.0,0.4,0.6666666666666667
+56369,80-,['80'],0.0,0.0,0.6666666666666667
+64588,(18,['18'],0.0,0.0,0.6666666666666667
+56402,400,['300'],0.0,0.0,0.6666666666666667
+52393,NIA,['N/A'],0.0,0.0,0.6666666666666667
+36590,37.,"['37', '37%']",0.0,0.0,0.6666666666666667
+55092,240,['280'],0.0,0.0,0.6666666666666667
+64134,$ 7. 50).,"['$ 7.50', '$7.50']",0.0,0.4,0.6666666666666667
+59856,3 / 25,['3/25'],0.0,0.0,0.6666666666666667
+64178,Male,"['Female', 'female']",0.0,0.0,0.6666666666666667
+63176,13:,['13'],0.0,0.0,0.6666666666666667
+60796,San Luis 183-4,"['pasaje san luis 183-4', 'Pasaje San Luis 183-4']",0.0,0.8571428571428571,0.6666666666666667
+36309,8.7,['0.7'],0.0,0.0,0.6666666666666667
+52180,RIP -6,['RIP-4'],0.0,0.0,0.6666666666666667
+5218,"September 15, 1972","['december 17, 1933']",0.0,0.0,0.6666666666666667
+56374,200,['300'],0.0,0.0,0.6666666666666667
+64468,10.,['10'],0.0,0.0,0.6666666666666667
+54962,.10,['10'],0.0,0.0,0.6666666666666667
+4594,(100%),['100%'],0.0,0.0,0.6666666666666667
+50322,17 . 0,['17.0'],0.0,0.0,0.6666666666666667
+37354,1325 Wilton Lane,['1325 Wilton Lane (63122)'],0.0,0.8571428571428571,0.6666666666666667
+54969,.17,['17'],0.0,0.0,0.6666666666666667
+62831,2 . 58,['2.58'],0.0,0.0,0.6666666666666667
+56261,3.1,['31'],0.0,0.0,0.6666666666666667
+16440,22.,['22'],0.0,0.0,0.6666666666666667
+51691,Continental # 925 (DC 10) FIrst Class,['Continental # 925 (DC 10)'],0.0,0.8333333333333333,0.6756756756756757
+60936,(Group Performance Control) Programs?,"['group performance control', 'Group Performance Control']",0.0,0.2857142857142857,0.6756756756756757
+59881,"THURSDAY, 7 FEBRUARY 1974","['in Bethesda by Thursday, 7 February 1974', 'In Bethesda by Thursday, 7 February 1974', 'must be received in Bethesda by Thursday, 7 February 1974', 'Bethesda by Thursday, 7 February 1974']",0.0,0.8,0.6756756756756757
+53707,"Harold Levinson Associates, Inc.","['Harold Levinson Associates, Inc.- Hicksville,NY', 'Harold Levinson Associates, Inc - Hicksville, NY']",0.0,0.6666666666666665,0.6808510638297872
+4447,CAMEL Turkish Royal,['Turkish Royal'],0.0,0.8,0.6842105263157895
+64901,ASTIA NEW YORK REGIONAL OFFICE,"['astia Washington regional office', 'ASTIA Washington Regional office']",0.0,0.6666666666666665,0.6875
+54193,BROWN & WILLIAMSON,['BROWN & WILLIAMSON TOBACCO'],0.0,0.8571428571428571,0.6923076923076923
+42121,"$278 million,",['$184 million'],0.0,0.0,0.6923076923076923
+7029,3- 27 - 95,['3-27-95'],0.0,0.0,0.7
+37076,7/ 30 / 79,['7/30/79'],0.0,0.0,0.7
+59706,Fundamentals of Biostatistics M-T-W-Th-F.,['Fundamentals of Biostatistics'],0.0,0.8571428571428571,0.7073170731707317
+42039,"5 , 110","['5,110', '$5,110']",0.0,0.0,0.7142857142857143
+56951,35.00,"['n 35.00', 'N 35.00', 'n 35.00']",0.0,0.6666666666666666,0.7142857142857143
+60435,$115 MM,['$25 MM'],0.0,0.5,0.7142857142857143
+46622,final draft],"['To be completed at final draft', 'At final draft', '[To be completed at final draft]']",0.0,0.5,0.7142857142857143
+21711,"1 , 354","['$1,354', '1,354']",0.0,0.0,0.7142857142857143
+4968,"(""El Rio Inc"")",['El Rio Inc'],0.0,0.3333333333333333,0.7142857142857143
+56859,15.12,"['n 15.12', 'N 15.12', 'n 15.12']",0.0,0.6666666666666666,0.7142857142857143
+1168,1 (1 )*,['1(1)*'],0.0,0.0,0.7142857142857143
+321,AVERAGE 1R4F RESPONSES PER S9 LOT,['AVERAGE 1R4F RESPONSES PER S9 LOT STRAIN TA100'],0.0,0.8571428571428571,0.7173913043478262
+4953,"(""B.B. & D. Inc."")",['B.B.& D. Inc.'],0.0,0.2857142857142857,0.7222222222222222
+636,"Atlanta, Georgia","['Atlanta, Georgia 30301']",0.0,0.8,0.7272727272727273
+58371,"...$175,000","['$175,000']",0.0,0.0,0.7272727272727273
+26592,"December 9, 1975, 8 PM","['December 9, 1975', 'december 9 , 1975']",0.0,0.5,0.7272727272727273
+3044,No.759-4048,['759-4048'],0.0,0.0,0.7272727272727273
+44797,"(14 years),",['14 years'],0.0,0.0,0.7272727272727273
+58504,estrogen receptor modulator,"['Selective estrogen receptor modulator', 'Selective Estrogen Receptor Modulator']",0.0,0.8571428571428571,0.7297297297297297
+3135,"March..1, .1962 to. March 1,..19 63...","['March 1, 1962 to March 1, 1963']",0.0,0.1538461538461538,0.736842105263158
+60860,"Malcoln R. Parker, M.D.","['MALCOLN R. PARKER', 'Malcoln R. Parker']",0.0,0.5714285714285715,0.7391304347826086
+26590,"December 8 , 1975- 6 PM","['December 8, 1975', 'December 8 , 1975']",0.0,0.6,0.7391304347826086
+58692,"$2 , 000","['$2,000']",0.0,0.0,0.75
+49256,15-,"['-15-', '15']",0.0,0.0,0.75
+51658,7. 5,['7.5'],0.0,0.0,0.75
+47044,"85 , 000. 00","['85,000.00', '$85,000.00', '85,000']",0.0,0.0,0.75
+57963,2000,['2002'],0.0,0.0,0.75
+6399,4 . 4200,['4.4200'],0.0,0.0,0.75
+32885,"34 , 400","['34,400']",0.0,0.0,0.75
+64673,5. 1,['5.1'],0.0,0.0,0.75
+64590,"ADDRESS""SAINTREGIS NEW YORK""","['Saintregis New York', '""SAINTREGIS NEW YORK""', 'SAINTREGIS NEW YORK']",0.0,0.6666666666666666,0.75
+32996,"14 , 700","['14,700']",0.0,0.0,0.75
+43599,(622,['622'],0.0,0.0,0.75
+40158,1. 1,['1.1'],0.0,0.0,0.75
+63893,2300,['2000'],0.0,0.0,0.75
+56291,Smokers EXPRESS Express Airlines,"['SMOKERS EXPRESS AIRLINES', 'Smokers Express Airlines']",0.0,0.8571428571428571,0.75
+45693,2098,['2Q98'],0.0,0.0,0.75
+56271,(150,"['150 Index', '150']",0.0,0.0,0.75
+63158,"39, 395.","['39,395']",0.0,0.0,0.75
+6787,"""STD",['STD'],0.0,0.0,0.75
+24437,2200,"['$200', '200']",0.0,0.0,0.75
+46506,JNJ.,['JNJ'],0.0,0.0,0.75
+62404,(40%,"['40', '40%']",0.0,0.0,0.75
+57206,100%,['100'],0.0,0.0,0.75
+6990,T42.,['T42'],0.0,0.0,0.75
+5774,"33 , 460","['33,460']",0.0,0.0,0.75
+3075,11.0,['11.6'],0.0,0.0,0.75
+64730,1972,['1976'],0.0,0.0,0.75
+60068,6170,['617C'],0.0,0.0,0.75
+60389,4. 5,['4.5'],0.0,0.0,0.75
+64672,6. 7,['6.7'],0.0,0.0,0.75
+59707,Fundamentals of Epidemiology M-T-Th-F,['Fundamentals of Epidemiology'],0.0,0.8571428571428571,0.7567567567567568
+232,Philip Morris Super Lights Menthol,"['Philip Morris Super Lights', 'philip morris super lights']",0.0,0.888888888888889,0.7647058823529411
+4933,"(""No Pink, Inc."")","['No Pink, Inc.']",0.0,0.3333333333333333,0.7647058823529411
+47934,Cicely williams Fund Fund.,"['cicely williams fund', 'Cicely Williams fund']",0.0,0.8571428571428571,0.7692307692307692
+56050,RJR/ Now.,"['rjr/now', 'RJR/Now']",0.0,0.0,0.7777777777777778
+4369,"Eclipse.""",['eclipse'],0.0,0.0,0.7777777777777778
+4367,"Eclipse.""","['Eclipse', 'eclipse']",0.0,0.0,0.7777777777777778
+10303,7/ 15/ 97,['7/15/97'],0.0,0.0,0.7777777777777778
+47365,$ 500. 00,"['$500.00', '$500']",0.0,0.0,0.7777777777777778
+54359,"$75, 176.","['$75,176']",0.0,0.0,0.7777777777777778
+271,4- 30- 92,['4-30-92'],0.0,0.0,0.7777777777777778
+57171,-10 to 2010-11,['2009-10 to 2010-11'],0.0,0.6666666666666666,0.7777777777777778
+31080,ROBERT E SHANK,"['robert e shank m d', 'Robert E Shank M D']",0.0,0.7499999999999999,0.7777777777777778
+265,94 . 7680,['94.7680'],0.0,0.0,0.7777777777777778
+50883,-$ 71 .27,"['$ 71.27', '71.27']",0.0,0.0,0.7777777777777778
+51001,Improvement in Cardiovascular Risk Factors,"['Demonstrate Improvement in Cardiovascular Risk Factors', 'Demonstrate improvement in cardiovascular risk factors']",0.0,0.9090909090909092,0.7777777777777778
+58497,8 -26 -88,['8-26-88'],0.0,0.0,0.7777777777777778
+50307,foaming is likely to occur.,"['reduce blending time where foaming is likely to occur.', 'where foaming is likely to occur', 'Reduce blending time where foaming is likely to occur', 'Where foaming is likely to occur']",0.0,0.7272727272727272,0.78125
+63862,13 to 17 yrs.,"['Ages 13 to 17 yrs.', '13 to 17 years']",0.0,0.888888888888889,0.7857142857142857
+45777,"May 5, 1997,25","['may 5, 1997', 'May 5, 1997']",0.0,0.6666666666666666,0.7857142857142857
+59431,(03) 341 5664.,"['(03)342 5660', '(03) 342 5660']",0.0,0.3333333333333333,0.7857142857142857
+57564,1000 Stock Keeping Units,"['stock keeping units', 'Stock keeping units']",0.0,0.8571428571428571,0.7916666666666666
+55341,71. 6,['71.6'],0.0,0.0,0.8
+348,28. 0,"['28.0', '28%']",0.0,0.0,0.8
+50868,8. 9%,"['8.9', '8.9%']",0.0,0.0,0.8
+58547,"1997,",['1997'],0.0,0.0,0.8
+46274,"1997,",['1997'],0.0,0.0,0.8
+5253,97. 6,['97.6'],0.0,0.0,0.8
+46507,52nd Annual Clinical Meeting,['ACOG - 52nd Annual Clinical Meeting'],0.0,0.8,0.8
+62778,1027/,['1027'],0.0,0.0,0.8
+32871,58. 5,['58.5'],0.0,0.0,0.8
+57161,4.3%.,['4.3%'],0.0,0.0,0.8
+47802,$ 100 . 00,"['$ 100.00', '$100.00']",0.0,0.3333333333333333,0.8
+60794,"Dr. Hugo E. Gallo-Torres, X.D.","['DR. HUGO E. GALLO-TORRES', 'Dr. Hugo E. Gallo-Torres']",0.0,0.6666666666666665,0.8
+36328,1958:,['1958'],0.0,0.0,0.8
+3196,"Little Thompson River, South of factory.","['along the Little Thompson River, South of factory.']",0.0,0.8571428571428571,0.8
+61166,0.10%,['0.30%'],0.0,0.0,0.8
+21699,"$117 , 047","['$117,047']",0.0,0.0,0.8
+39864,27 .8,['27.8'],0.0,0.0,0.8
+64420,"1,000","['1,200', '1200']",0.0,0.0,0.8
+37333,"1916,",['1916'],0.0,0.0,0.8
+64674,12. 9,['12.9'],0.0,0.0,0.8
+57163,"6.7%,",['6.7%'],0.0,0.0,0.8
+581,the attractive packaging.,['attractive packaging'],0.0,0.4,0.8
+40598,6/ 30,['6/30'],0.0,0.0,0.8
+58303,N=103,"['100', 'N=100']",0.0,0.0,0.8
+611,"1970,",['1970'],0.0,0.0,0.8
+358,( 89),"['(89)', '89']",0.0,0.0,0.8
+359,( 69),"['69', '(69)']",0.0,0.0,0.8
+32156,"1 , 500.00","['1,500.00', '$1,500.00']",0.0,0.0,0.8
+59566,8. 00,"['8.00', '8']",0.0,0.0,0.8
+6781,"May 29, 1997...","['May 29, 1997']",0.0,0.6666666666666666,0.8
+59824,916) 752 - 2442,"['(916) 752-2442', '(916)752-2442']",0.0,0.0,0.8
+18736,"$161 , 886","['$161,886']",0.0,0.0,0.8
+64865,"1935,",['1935'],0.0,0.0,0.8
+59436,1972;,['1972'],0.0,0.0,0.8
+56974,Tonn,['Tonne'],0.0,0.0,0.8
+58499,741 - 0801,['741-0801'],0.0,0.0,0.8
+47697,"Addendum to Resume MARGARITA NAGY, M.S., R.D. REFERENCES","['addendum to resume', 'Addendum to Resume', 'addendum to resume margarita nagy, m.s., r.d.']",0.0,0.9333333333333332,0.8035714285714286
+63245,TEST ITEM ASSIGNMENTS,"['TEST ITEM ASSIGNMENTS 1957', 'Test item assignments 1957']",0.0,0.8571428571428571,0.8076923076923077
+64769,Bahia Mar's,"['BAHIA MAR', 'Bahia Mar']",0.0,0.5,0.8181818181818181
+63667,"$ 110 , 024","['110,024', '$ 110,024']",0.0,0.3333333333333333,0.8181818181818181
+61168,9 . animals,"['9', '9 animals']",0.0,0.8,0.8181818181818181
+62650,(Chemistry),['Chemistry'],0.0,0.0,0.8181818181818181
+52241,"$ 837 , 091","['$ 837,091', '$837,091']",0.0,0.3333333333333333,0.8181818181818181
+44959,"$12, 180.00","['$ 12,180.00', '12,180.00']",0.0,0.0,0.8181818181818181
+63710,(Mrs. Fink),['Mrs. Fink'],0.0,0.0,0.8181818181818181
+56503,offering her a Camel.,"['by offering her a camel', 'By offering her a Camel', 'Always break the ice by offering her a Camel.']",0.0,0.6666666666666665,0.8260869565217391
+361,"1/95-6/95, 12-Month Data","['USMM 1/95-6/95, 12 Month Data', 'USMM 1/95-6/95, 12-Month Data']",0.0,0.8571428571428571,0.8275862068965517
+55132,"RONAL! FRANCIS GARVEY, M . D . , M. B. A.","['ronald francis garvey', 'Ronald Francis Garvey', 'ronald francis garvey, m.d., m.b.a.', 'M.D.,M.B.A.']",0.0,0.25,0.8292682926829268
+24494,#8700:,"['8700', '#8700']",0.0,0.0,0.8333333333333334
+49124,56. 75,"['56.75', '$56.75']",0.0,0.0,0.8333333333333334
+63901,"2, 500","['2,500']",0.0,0.0,0.8333333333333334
+51724,"$1.25,",['$1.25'],0.0,0.0,0.8333333333333334
+52178,RIP -6,['RIP-6'],0.0,0.0,0.8333333333333334
+50122,"6, 400","['6,400', '6,400 net sq.ft.', '6,400 net sq. ft.']",0.0,0.0,0.8333333333333334
+63159,"2, 485","['2,485']",0.0,0.0,0.8333333333333334
+64135,$1. 25,['$1.25'],0.0,0.0,0.8333333333333334
+52243,"9, 145","['9,145', '$9,145']",0.0,0.0,0.8333333333333334
+54353,"5,000.","['5,000', '$5,000']",0.0,0.0,0.8333333333333334
+52267,1983+.,['1983+'],0.0,0.0,0.8333333333333334
+58878,80. 76,['80.76'],0.0,0.0,0.8333333333333334
+45638,STEP 2,"['Step 3', 'STEP 3']",0.0,0.5,0.8333333333333334
+65040,"1, 359","['1,359']",0.0,0.0,0.8333333333333334
+2202,"Paris,",['paris'],0.0,0.0,0.8333333333333334
+36692,90. 6%,['90.6%'],0.0,0.0,0.8333333333333334
+29764,"2, 000","['2,000']",0.0,0.0,0.8333333333333334
+29763,"7, 000","['7,000']",0.0,0.0,0.8333333333333334
+47993,"2, 015","['2,015', '2015']",0.0,0.0,0.8333333333333334
+47991,"2, 015","['2,015', '2015']",0.0,0.0,0.8333333333333334
+32944,"5, 068","['5,068']",0.0,0.0,0.8333333333333334
+54355,"3,000.","['3,000', '$3,000']",0.0,0.0,0.8333333333333334
+52629,MAY.10,"['May 10, 1995', 'May 10']",0.0,0.0,0.8333333333333334
+36286,"1, 534","['1534', '1,534']",0.0,0.0,0.8333333333333334
+43079,VS. 01,['vs. 02'],0.0,0.5,0.8333333333333334
+21707,"9, 154","['9,154', '$9,154']",0.0,0.0,0.8333333333333334
+62829,11 .37,['11.37'],0.0,0.0,0.8333333333333334
+60473,12 : 15 p.m.,['12:15 p.m.'],0.0,0.3333333333333333,0.8333333333333334
+21708,"9, 020","['9,020', '$9,020']",0.0,0.0,0.8333333333333334
+45132,F .G. Taylor,"['F.G.Taylor', 'Mr Taylor']",0.0,0.4,0.8333333333333334
+61497,8343:105:864,['8343105864'],0.0,0.0,0.8333333333333334
+64500,51. 45,['51.45'],0.0,0.0,0.8333333333333334
+41804,"$1, 109, 423","['$1,109,423']",0.0,0.0,0.8333333333333334
+47519,14222.,['14222'],0.0,0.0,0.8333333333333334
+47517,37232.,['37232'],0.0,0.0,0.8333333333333334
+1986,D2455.,['D2455'],0.0,0.0,0.8333333333333334
+57977,1Q2002,['2Q2002'],0.0,0.0,0.8333333333333334
+57403,10.000,"['10,000']",0.0,0.0,0.8333333333333334
+296,KOOLS.,['KOOLS'],0.0,0.0,0.8333333333333334
+298,CAPRI.,['CAPRI'],0.0,0.0,0.8333333333333334
+36943,"1, 028","['1028', '1,028']",0.0,0.0,0.8333333333333334
+38936,"ARMED FORCES OF THE PHILIPPINES, 1957","['ARMED FORCES OF THE PHILIPPINES', 'Armed forces of the Philippines']",0.0,0.7272727272727272,0.8378378378378378
+7937,98 01/03/98 thru 06/12/98,"['98', '1/03/98 thru 06/12/98']",0.0,0.5714285714285715,0.84
+56603,(3.3% of movement).,"['3.3% of movement', '3 3% of movement']",0.0,0.3333333333333333,0.8421052631578947
+65335,PROFESSOR OF PREVENTIVE MED,['PROFESSOR OF PREVENTIVE MEDICINE'],0.0,0.75,0.84375
+55190,import sugar under bond.,"['right to import sugar under bond.', 'Right to import sugar under bond', 'to import sugar under bond']",0.0,0.8,0.8461538461538461
+64587,(50 calories),"['50 calories', '50']",0.0,0.0,0.8461538461538461
+4952,"(""Leaning Tower of Pizza"")",['Leaning Tower of Pizza'],0.0,0.5,0.8461538461538461
+19148,RIP Packaging,"['RJR Packaging', 'RJR Packaging Technology']",0.0,0.5,0.8461538461538461
+57134,A ITC Limited,"['ITC Limited', 'ITC']",0.0,0.8,0.8461538461538461
+57780,'WelcomHotel',"['WelcomHotel', 'WelComHotel']",0.0,0.0,0.8461538461538461
+45154,"100, 442, 913","['100,442,913']",0.0,0.0,0.8461538461538461
+61270,"health departments, welfare departments, etc..","['health departments, welfare departments', 'Health departments, welfare departments']",0.0,0.6666666666666665,0.8478260869565217
+58671,Job Quote/Invoice,"['ya job quote/invoice', 'YA Job Quote/Invoice']",0.0,0.8,0.85
+5591,the most effective learning,"['effective learning', 'Most effective learning']",0.0,0.8571428571428571,0.8518518518518519
+59822,5-5- 86,['5-5-86'],0.0,0.0,0.8571428571428572
+54374,D- 1333,['D-1333'],0.0,0.0,0.8571428571428572
+55191,June 1;,"['june 1', 'June 1', 'foreign deficits to be reported not later than june 1']",0.0,0.5,0.8571428571428572
+62861,(Australian $),"['AUSTRALIAN $', 'Australian $']",0.0,0.0,0.8571428571428572
+54357,"47,047.","['47,047', '$47,047']",0.0,0.0,0.8571428571428572
+59609,MAY 17.,['May 17'],0.0,0.5,0.8571428571428572
+7624,(317) 594-9448,['(317) 594-9462'],0.0,0.5,0.8571428571428572
+52605,3/4/95,['3/14/95'],0.0,0.0,0.8571428571428572
+54351,"20,000.","['20,000', '$20,000']",0.0,0.0,0.8571428571428572
+32945,"12, 670","['12,670']",0.0,0.0,0.8571428571428572
+59567,MAY 17.,['May 17'],0.0,0.5,0.8571428571428572
+59572,"$25.00,",['$25.00'],0.0,0.0,0.8571428571428572
+62005,"budget,","['the budget', 'The Budget', 'Budget']",0.0,0.0,0.8571428571428572
+32949,"22, 921","['22,921']",0.0,0.0,0.8571428571428572
+1748,"(RfDs),","['(RfDs)', 'RfDs']",0.0,0.0,0.8571428571428572
+54337,"$5,589.","['$5,589']",0.0,0.0,0.8571428571428572
+54346,"15,803.","['15,803', '$15,803']",0.0,0.0,0.8571428571428572
+59616,"$25.00,",['$25.00'],0.0,0.0,0.8571428571428572
+25680,"FRIDAY,","['friday', 'Friday']",0.0,0.0,0.8571428571428572
+56808,$52. 00,['$52.00'],0.0,0.0,0.8571428571428572
+63816,"80, 000","['80,000', '(2) 80,000']",0.0,0.0,0.8571428571428572
+59666,"$25.00,","['$25.00', '25', '$25', '25.00']",0.0,0.0,0.8571428571428572
+32986,"34, 500","['34,500']",0.0,0.0,0.8571428571428572
+57904,4/26/04,['4/16/04'],0.0,0.0,0.8571428571428572
+583,(23mm).,"['(23mm)', '23mm']",0.0,0.0,0.8571428571428572
+45432,"Manolo,",['Manolo'],0.0,0.0,0.8571428571428572
+61554,92. 150,['92.150'],0.0,0.0,0.8571428571428572
+26596,146. 73,"['146.73', '$ 146.73', '$146.73']",0.0,0.0,0.8571428571428572
+55114,"24, 201","['24,201', '$24,201']",0.0,0.0,0.8571428571428572
+21704,"10 ,596","['10,596', '$10,596']",0.0,0.0,0.8571428571428572
+52247,"87 ,000","['87,000', '$87,000']",0.0,0.0,0.8571428571428572
+5776,"66, 755","['66,755']",0.0,0.0,0.8571428571428572
+55413,99.97 %,['99.97%'],0.0,0.0,0.8571428571428572
+59854,"$25.00,","['$25.00', '25.00']",0.0,0.0,0.8571428571428572
+59713,"$25.00,",['$25.00'],0.0,0.0,0.8571428571428572
+59693,$ 50.00,['$50.00'],0.0,0.0,0.8571428571428572
+59840,"$3, 830","['$3,830', '(000’s)']",0.0,0.0,0.8571428571428572
+63826,"80, 000","['80,000', '(2) 80,000']",0.0,0.0,0.8571428571428572
+59852,MAY 17.,"['MAY 17', 'May 17']",0.0,0.5,0.8571428571428572
+47081,500. 00,['500.00'],0.0,0.0,0.8571428571428572
+45552,"Manolo,","['MANOLO', 'Manolo']",0.0,0.0,0.8571428571428572
+61937,"12, 500","['12,500']",0.0,0.0,0.8571428571428572
+64498,107 .10,['107.10'],0.0,0.0,0.8571428571428572
+1960,Employment Assets & Income and Retirement Accounts,"[""FILER'S EMPLOYMENT ASSETS & INCOME AND RETIREMENT ACCOUNTS"", ""Filer's Employment Assets & Income and Retirement Accounts""]",0.0,0.9333333333333332,0.8620689655172413
+463,quality issues.,"['quality', 'Quality', 'quality issue']",0.0,0.6666666666666666,0.8666666666666667
+32153,"3,500.00","['3,000.00', '$3,000.00']",0.0,0.0,0.875
+29760,"$88, 900","['$88,900', '88,900']",0.0,0.0,0.875
+29757,"323, 300","['323,300']",0.0,0.0,0.875
+62504,"2,400.00","['2,200.00']",0.0,0.0,0.875
+45802,cycle 1.,"['cycle 1', 'Cycle 1']",0.0,0.5,0.875
+65023,1952-53.,['1952-53'],0.0,0.0,0.875
+61164,Phase I,"['phase II', 'Phase II']",0.0,0.5,0.875
+5511,"Tuesday,",['Tuesday'],0.0,0.0,0.875
+62860,$ 322.88,['$322.88'],0.0,0.0,0.875
+60977,"CLAYTON,","['CLAYTON', 'Clayton']",0.0,0.0,0.875
+64136,$ 57. 24,['$ 57.24'],0.0,0.4,0.875
+6024,4- 24-01,['4-24-01'],0.0,0.0,0.875
+55256,"102, 168","['102,168']",0.0,0.0,0.875
+55257,"102, 168","['102,168']",0.0,0.0,0.875
+59838,"Atlanta,",['Atlanta'],0.0,0.0,0.875
+56606,"Ralph's,","[""ralph's"", ""Ralph's""]",0.0,0.0,0.875
+57781,"""WelcomHeritage'",['WelcomHeritage'],0.0,0.0,0.875
+55335,0. 00022,"['0.00022', 'Deaths per year per mid year population']",0.0,0.0,0.875
+55337,0. 00070,"['0.00070', 'Deaths per year per mid year population']",0.0,0.0,0.875
+55414,100.00 %,['100.00%'],0.0,0.0,0.875
+55258,"102, 168","['102,168']",0.0,0.0,0.875
+55255,"102, 168","['102,168']",0.0,0.0,0.875
+15036,August 9,['August 8'],0.0,0.5,0.875
+6825,"G. N. Kuruc, Jr.","['G.N.Kuruc, Jr.', 'G.N.Kuruc,Jr.']",0.0,0.3333333333333333,0.875
+63155,"750, 026","['750,026']",0.0,0.0,0.875
+55080,SMOKERS!,"['smokers', 'Smokers']",0.0,0.0,0.875
+19158,2- 23-99,['2-23-99'],0.0,0.0,0.875
+19076,"Chicago,",['Chicago'],0.0,0.0,0.875
+16533,"10:00 -11:30 AM,","['10:00 - 11:30 AM', '10:00 - 11:30 AM']",0.0,0.2857142857142857,0.875
+57386,82.85%),"['82.85', '82.85%', '(82.85%)']",0.0,0.0,0.875
+4744,21 - 173-0002071,['21-173-0002071'],0.0,0.0,0.875
+57374,"""CIGFIL LIMITED,","['cigfil limited', 'CIGFIL LIMITED']",0.0,0.0,0.875
+61777,"November, 1979),","['november, 1979', 'November 1979']",0.0,0.5,0.875
+6360,7- 16-98,['7-16-98'],0.0,0.0,0.875
+61927,"$50, 000","['$50,000']",0.0,0.0,0.875
+61932,"112, 000","['112,000']",0.0,0.0,0.875
+52522,3/27/95-,['3/27/95'],0.0,0.0,0.875
+47531,"25, 26,27, 28,29","['25,26,27,28,29']",0.0,0.0,0.875
+61929,"183, 000","['183,000']",0.0,0.0,0.875
+45079,"$1, 472.","['$1,472', '$1,472.']",0.0,0.0,0.875
+48171,"February 13, 1979","['february 20, 1979', 'February 20, 1979']",0.0,0.6666666666666666,0.8823529411764706
+32544,"Hugh Scott, Jr.--","['Hugh Scott, Jr.']",0.0,0.6666666666666666,0.8823529411764706
+51702,"February 7, 1977","['February 13, 1977', 'February 13']",0.0,0.6666666666666666,0.8823529411764706
+24440,February 24 19 60,"['February 24', 'February 24 .1966', 'February 24 1966']",0.0,0.6666666666666666,0.8823529411764706
+47452,"2, 200 72","['2,200.72', '2,200 72']",0.0,0.4,0.8888888888888888
+18811,150 LBS .,"['150 LBS.', '150 LBS']",0.0,0.8,0.8888888888888888
+63827,"New York,","['New York', 'state of New York']",0.0,0.5,0.8888888888888888
+32157,"7, 500.00","['7,500.00', '$7,500.00']",0.0,0.0,0.8888888888888888
+46295,"Ceballos,",['Ceballos'],0.0,0.0,0.8888888888888888
+32154,"2, 000.00","['2,000.00', '$2,000.00']",0.0,0.0,0.8888888888888888
+2295,38 pages),"['38 pages', '38']",0.0,0.6666666666666666,0.8888888888888888
+56854,$ 400. 00,"['$ 400.00', '$400.00']",0.0,0.4,0.8888888888888888
+47708,"410, 361.","['410,361', '410,361.']",0.0,0.0,0.8888888888888888
+5778,"Florence,",['Florence'],0.0,0.0,0.8888888888888888
+64212,"( 1, 667)","['( 1,667)', '1,667', '$1,667', '(1,667)']",0.0,0.4,0.8888888888888888
+58268,"3,39, 119","['3,39,119']",0.0,0.0,0.8888888888888888
+892,"(Cass R. Sunstein,",['Cass R. Sunstein'],0.0,0.3333333333333333,0.8888888888888888
+21700,"$123, 110","['$123,110']",0.0,0.0,0.8888888888888888
+5593,one hour.,"['one', 'one hour']",0.0,0.6666666666666666,0.8888888888888888
+32151,"2, 500.00","['2,500.00', '$2,500.00']",0.0,0.0,0.8888888888888888
+49107,1:00 p.m.,['4:00 p.m.'],0.0,0.5,0.8888888888888888
+45578,"New York,","['NEW YORK', 'New York', 'New York, N. Y.']",0.0,0.6666666666666666,0.8888888888888888
+44973,"1, 000.00","['1,000.00']",0.0,0.0,0.8888888888888888
+21132,"9, 210.00","['9,210.00']",0.0,0.0,0.8888888888888888
+45473,"New York,","['N.Y.', 'New York', 'New York, N. Y.']",0.0,0.6666666666666666,0.8888888888888888
+56302,12/31/87.,['12/31/87'],0.0,0.0,0.8888888888888888
+59349,08 :15:23,['08:15:23'],0.0,0.0,0.8888888888888888
+45425,New York.,"['new york', 'New York']",0.0,0.5,0.8888888888888888
+47455,"2, 200 72","['2,200.72', '2,200 72']",0.0,0.4,0.8888888888888888
+63770,"$250, 000","['$250,000']",0.0,0.0,0.8888888888888888
+47548,"447,002.*","['447,002', '447,002.']",0.0,0.0,0.8888888888888888
+63809,"$ 34, 000","['$ 34,000', '(1) $ 34,000']",0.0,0.4,0.8888888888888888
+256,Approved.,['approved'],0.0,0.0,0.8888888888888888
+47456,"2, 200 72","['2,200.72', '2,200-72', '2,200 72']",0.0,0.4,0.8888888888888888
+51791,a graduate student at the University of Colorado.,"['graduate student', 'Graduate student', 'a graduate student at University of Colorado', 'University of colorado']",0.0,0.7999999999999999,0.8979591836734694
+37175,"DEPARTMENT OF HEALTH, EDUCATION, AND WELFARE","['health, education, and welfare', 'HEALTH, EDUCATION AND WELFARE', 'u.s. department of health, education, and welfare']",0.0,0.923076923076923,0.8979591836734694
+57395,Bengaluru.,"['bengaluru', 'Bengaluru', 'in Bengaluru']",0.0,0.0,0.9
+63719,"$ 800, 000","['$ 800,000']",0.0,0.4,0.9
+63666,"$ 110, 141","['$ 110,141', '110,141']",0.0,0.4,0.9
+47584,"$1, 200.00","['$1,200.00', '1,200']",0.0,0.0,0.9
+45135,"52,169. 83","['52,169.83']",0.0,0.0,0.9
+45252,2:00 P. M.,"['2:00 P.M.', '2:00 p.m', '2:30 P.M. WEDNESDAY']",0.0,0.4,0.9
+20840,2:00 P. M.,"['2:00 P.M.', '2:00 P.M']",0.0,0.4,0.9
+43111,Time (hrs),"['TIME(HRS)', 'Time(hrs)']",0.0,0.0,0.9
+43115,Time (hrs),"['time(hrs)', 'Time(hrs)']",0.0,0.0,0.9
+30052,4:00 P. M.,['4:00 P.M.'],0.0,0.4,0.9
+59594,V Visiting Professor,"['VISITING PROFESSOR', 'Visiting professor']",0.0,0.8,0.9
+32207,"consumers,","['consumers', 'to consumers']",0.0,0.0,0.9
+60468,9:00 a. m.,['9:00 a.m.'],0.0,0.4,0.9
+30049,9:30 A. M.,['9:30 A.M.'],0.0,0.4,0.9
+60881,Jerusalem.,['Jerusalem'],0.0,0.0,0.9
+56883,118 packs.,"['118 packs', '118']",0.0,0.6666666666666666,0.9
+30048,9:00 A. M.,['9:00 A.M.'],0.0,0.4,0.9
+38933,"Jones, J.:","['Jones,J.', 'Jones, J.']",0.0,0.5,0.9
+26933,"OTIS O. BENSON, JR.,","['otis o. benson jr., m.d.', 'Otis O. Benson, Jr., M.D.', 'otis o. benson', 'otis o. benson jr.']",0.0,0.888888888888889,0.9
+1194,"Pat Frank,",['Pat Frank'],0.0,0.5,0.9
+3042,"President,","['president', 'President']",0.0,0.0,0.9
+22309,"NASHVILLE,","['nashville', 'NASHVILLE', 'nashville, tennessee 37232', 'NASHVILLE, TENNESSEE']",0.0,0.6666666666666666,0.9
+64740,Dr. Shank:,['Dr. Shank'],0.0,0.5,0.9
+50210,"NASHVILLE,","['nashville', 'Nashville']",0.0,0.0,0.9
+56917,an addition to fixed assets.,"['as an addition to fixed assets', 'As an addition to fixed assets.', 'addition to fixed assets']",0.0,0.9090909090909092,0.9032258064516128
+57845,(gurrj@war.wyeth.com),['gurrj@war.wyeth.com'],0.0,0.0,0.9047619047619048
+6866,J. CAMPBELL,['J.CAMPBELL'],0.0,0.0,0.9090909090909092
+50849,QUEEN MARY.,"['Queen Mary', 'queen mary', 'mary']",0.0,0.5,0.9090909090909092
+36775,"Washington,","['washington', 'Washington', 'washington, D.C.']",0.0,0.6666666666666666,0.9090909090909092
+4913,CEZAR Bluff,['Cedar Bluff'],0.0,0.5,0.9090909090909092
+59126,Bangladesh:,['Bangladesh'],0.0,0.0,0.9090909090909092
+62473,"$ 58,890,00","['$ 58,890.00', '58,890.00']",0.0,0.5,0.9090909090909092
+32148,"$46, 692.00","['$46,692.00']",0.0,0.0,0.9090909090909092
+43226,($7.80/hour,"['$7.80/HOUR', '$7.80/hour']",0.0,0.0,0.9090909090909092
+64616,"June, 1965.","['June, 1965']",0.0,0.5,0.9090909090909092
+65005,114 + 1.60X,"['Y = 114+ 1.60X', 'Y = 114 + 1.60X', '114+ 1.60X', 'Y=114+1.60X']",0.0,0.7499999999999999,0.9090909090909092
+50865,NET PROFIT-,['net profit'],0.0,0.5,0.9090909090909092
+47040,"$81, 520.00","['$81,520.00', '$81,520', '81,520', '81,520.00']",0.0,0.0,0.9090909090909092
+54970,"""involuntary smoking""?","['involuntary smoking', 'Involuntary smoking', '""Involutary smoking""']",0.0,0.0,0.9090909090909092
+43719,10/29/2010-,['10/29/2010'],0.0,0.0,0.9090909090909092
+45821,"April 2004,",['April 2004'],0.0,0.5,0.9090909090909092
+53730,2:15- 5:00,['2:15 - 5:00'],0.0,0.4,0.9090909090909092
+47763,$14. 00/day,['$14.00/day'],0.0,0.0,0.9090909090909092
+47086,"15 minutes,",['15 minutes'],0.0,0.5,0.9090909090909092
+49135,10:15 a. m.,['10:15 a.m.'],0.0,0.4,0.9090909090909092
+25716,12:30 p. m.,['12:30 p.m.'],0.0,0.4,0.9090909090909092
+39073,soft drinks,"['Soft drink', 'soft drink', 'soft', 'sparkling']",0.0,0.6666666666666666,0.9090909090909092
+59820,Mr. Heeley.,['Mr. Heeley'],0.0,0.5,0.9090909090909092
+15170,TC Limited,"['ITC Limited', 'ITC']",0.0,0.5,0.9090909090909092
+62827,36. 79/1000,['36.79/1000'],0.0,0.0,0.9090909090909092
+4971,"$ 15,000.00","['$15,000.00']",0.0,0.0,0.9090909090909092
+62828,22. 70/1000,['22.70/1000'],0.0,0.0,0.9090909090909092
+6020,Joseph Buss,['Joseph Russ'],0.0,0.5,0.9090909090909092
+59369,A. K. JOSHI,['A.K. JOSHI'],0.0,0.4,0.9090909090909092
+18581,"$17 ,019.25","['17,019.25', '$17,019.25']",0.0,0.0,0.9090909090909092
+41723,$137.001.88,"['$137,001.88', 'form']",0.0,0.0,0.9090909090909092
+51226,"Janice Lee,",['Janice Lee'],0.0,0.5,0.9090909090909092
+64384,once/ month,['once/month'],0.0,0.0,0.9090909090909092
+2008,"March 1968,","['March 1968', 'March 1968.']",0.0,0.5,0.9090909090909092
+15007,(downey@labs.wyeth.com),['downey@labs.wyeth.com'],0.0,0.0,0.9130434782608696
+64296,WARNER-LAMBERT-COMPANY.,"['WARNER-LAMBERT COMPANY', 'Warner-Lambert company']",0.0,0.0,0.9130434782608696
+1984,"Mr. Douglas,","['mr. douglas', 'Mr. Douglas']",0.0,0.5,0.9166666666666666
+62472,"$ 58, 890.00","['$ 58,890.00', '58890.00', '58,890.00']",0.0,0.4,0.9166666666666666
+12545,Bred Rhoades,"['brad rhoades', 'Brad Rhoades', 'Charles B. Rhoades, Jr. (Brad)']",0.0,0.5,0.9166666666666666
+47087,"May 8, 1972.","['May 8, 1972']",0.0,0.6666666666666666,0.9166666666666666
+25714,"Ralph C. Kuhli , M. P. H.","['ralph c. kuhli, M.P.H.', 'Ralph C. Kuhli , M.P.H.', 'ralph c. kuhli']",0.0,0.6666666666666666,0.92
+53514,"Ocean Course,","['Ocean Course', 'Ocean course']",0.0,0.5,0.9230769230769232
+10265,R J REYNOLDS TOBACCO CO.,['R. J. REYNOLDS TOBACCO CO.'],0.0,0.6,0.9230769230769232
+59912,"PAUL SALTMAN,","['paul saltman', 'Paul Saltman']",0.0,0.5,0.9230769230769232
+36507,Executive Vice President's,"['executive vice president', 'Executive Vice President']",0.0,0.6666666666666666,0.9230769230769232
+6867,R. J. REYNOLDS TOBACCO CO.,['R.J.REYNOLDS TOBACCO CO.'],0.0,0.5,0.9230769230769232
+59433,(03) 26 1078.,"['(03)26 1078', '(03) 26 1078']",0.0,0.6666666666666666,0.9230769230769232
+62648,"Dayton, Ohio.","['Dayton, Ohio']",0.0,0.5,0.9230769230769232
+554,"June 4, 1990.","['June 4, 1990', 'june 4, 1990']",0.0,0.6666666666666666,0.9230769230769232
+32551,"Sheryl Cross,",['Sheryl Cross'],0.0,0.5,0.9230769230769232
+64909,$110 a month.,"['$110', '$110 a month']",0.0,0.6666666666666666,0.9230769230769232
+1023,01628 $37 900,"['01628 537 900', 'Tel; 01628 537 900', 'Tel: 01628 537 900']",0.0,0.6666666666666666,0.9230769230769232
+62646,"9 March 1898,",['9 March 1898'],0.0,0.6666666666666666,0.9230769230769232
+42115,"$278 million,",['$278 million'],0.0,0.5,0.9230769230769232
+55206,(Proprietor of Bhasin & Co.),"['proprietor of Bhasin & Co.', 'Proprietor of Bhasin & Co.']",0.0,0.6,0.9285714285714286
+61566,DARBY WILLIAM.,"['darby william', 'Darby William']",0.0,0.5,0.9285714285714286
+60402,"Patent Rights,",['Patent Rights'],0.0,0.5,0.9285714285714286
+58587,Medium changet,"['medium change', 'Medium change']",0.0,0.5,0.9285714285714286
+52515,R. J. REYNOLDS,['R.J. Reynolds'],0.0,0.4,0.9285714285714286
+60908,"Officers Club,","['OFFICERS CLUB', 'Officers club']",0.0,0.5,0.9285714285714286
+52625,"Eger, Hungary.","['Hungary', 'Eger, Hungary']",0.0,0.5,0.9285714285714286
+60492,TRIGLYCERIDES:,['Triglycerides'],0.0,0.0,0.9285714285714286
+56468,(613) 992=8304,['(613)992=8304'],0.0,0.0,0.9285714285714286
+18610,_E. G. Farrier,['E. G. Farrier'],0.0,0.6666666666666666,0.9285714285714286
+15321,"Y C Deveshwar,","['Y C deveshwar', 'Y C Deveshwar']",0.0,0.6666666666666666,0.9285714285714286
+53990,Force Majeure.,"['force majeure', 'Force Majeure', '13. force majeure']",0.0,0.5,0.9285714285714286
+45797,0915A2- 301-EU,['0915A2-301-EU'],0.0,0.0,0.9285714285714286
+61247,#304; 346-0824,"['304; 346-0824', '304- 346-0824']",0.0,0.5,0.9285714285714286
+51369,"Bradford Hill,","['bradford hill', 'Bradford Hill']",0.0,0.5,0.9285714285714286
+45410,(212) 263-6361,['(212)263-6361'],0.0,0.0,0.9285714285714286
+45412,(212) 779-8432,['(212)779-8432'],0.0,0.0,0.9285714285714286
+5699,"April 23,2001","['April 23, 2001']",0.0,0.4,0.9285714285714286
+57028,"Shirley Smith,","['shirley smith', 'Shirley Smith', 'X77720']",0.0,0.5,0.9285714285714286
+46684,"Current Cigarette Smoking,","['current cigarette smoking, n', 'Current Cigarette Smoking, n']",0.0,0.8571428571428571,0.9285714285714286
+1193,"July 31, 2002.","['July 31, 2002']",0.0,0.6666666666666666,0.9285714285714286
+52165,(212) 986-6100,['(212)986-6100'],0.0,0.0,0.9285714285714286
+61776,(H. Wechsler and M. Mcfadden.,"['h. wechsler and m. mcfadden', 'H. Wechsler and M. McFadden']",0.0,0.6,0.9310344827586208
+234,INTER - OFFICE CORRESPONDENCE,"['INTER-OFFICE CORRESPONDENCE', 'Inter-office correspondence']",0.0,0.3333333333333333,0.9310344827586208
+16568,"Carol A. Tozzi,","['Carol A. Tozzi, Ph.D.', 'Carol A. Tozzi']",0.0,0.8571428571428571,0.9333333333333332
+47496,Breast Feeding:,"['Breast Feeding', 'Breast feeding']",0.0,0.5,0.9333333333333332
+49118,"Peggy R. Borum,",['peggy r. borum'],0.0,0.6666666666666666,0.9333333333333332
+52156,"Carolyn Walden,","['Carolyn Walden', 'Carolyn walden']",0.0,0.5,0.9333333333333332
+59931,"Dr Mike Foster,","['DR. MIKE FOSTER', 'Dr Mike Foster']",0.0,0.6666666666666666,0.9333333333333332
+60010,BRANCH MANAGER.,"['BRANCH MANAGER', 'Branch manager']",0.0,0.5,0.9333333333333332
+59846,three sections:,"['three', 'three sections']",0.0,0.6666666666666666,0.9333333333333332
+49119,"Sandra Bennett,","['sandra bennett', 'Sandra Bennett']",0.0,0.5,0.9333333333333332
+61130,"JEFFERSON CITY,","['JEFFERSON CITY', 'Jefferson City']",0.0,0.5,0.9333333333333332
+61601,"James D. Ebert,","['james d. ebert', 'James D. Ebert']",0.0,0.6666666666666666,0.9333333333333332
+53433,R. J. Reynolds Tobacco Company,['R.J.Reynolds Tobacco Company'],0.0,0.5,0.9333333333333332
+61607,"Philip Handler,","['philip handler', 'Philip Handler']",0.0,0.5,0.9333333333333332
+52541,POSTCARDS ONLY!,"['Postcards', 'Postcards only']",0.0,0.6666666666666666,0.9333333333333332
+60864,"Mr. John Green,","['MR. JOHN GREEN', 'Mr. John Green']",0.0,0.6666666666666666,0.9333333333333332
+60861,"Edgar A. Vovsi,","['EDGAR A. VOVSI', 'Edgar A. Vovsi']",0.0,0.6666666666666666,0.9333333333333332
+56423,"New York, N. Y.","['New York, N.Y.']",0.0,0.5714285714285715,0.9333333333333332
+58691,"Brant T. Bills,",['Brant T. Bills'],0.0,0.6666666666666666,0.9333333333333332
+46415,A POST - WAR PROGRAM FOR SUGAR,"['A Post-War Program for Sugar', 'A post-war program for sugar']",0.0,0.6666666666666666,0.9333333333333332
+5263,Mr . Tom Dudley,"['Mr. Tom Dudley', 'Mr. tom Dudley']",0.0,0.5714285714285715,0.9333333333333332
+57304,"James M. Bowen,","['James. M. Bowen', 'James M. Bowen']",0.0,0.6666666666666666,0.9333333333333332
+1832,"William Kovacs,","['William Kovacs', ""William Kovacs, vice president of the Chamber's environment, technology & regulatory affairs division""]",0.0,0.5,0.9333333333333332
+1825,"William Kovacs,",['William Kovacs'],0.0,0.5,0.9333333333333332
+4592,21- 059-0004810,['21-059-0004810'],0.0,0.0,0.9333333333333332
+65150,standard error.,"['standard error', 'Standard error']",0.0,0.5,0.9333333333333332
+37246,"Jean Breivogel,","['jean breivogel', 'Jean Breivogel']",0.0,0.5,0.9333333333333332
+16359,(407) 783-6124.,['(407) 783-6124'],0.0,0.5,0.9333333333333332
+65372,"May 9-10, 1970.","['MAY 9-10, 1970', 'May 9-10, 1970']",0.0,0.6666666666666666,0.9333333333333332
+237,.Maria Shulleeta,"['Maria Shulleeta', 'maria shulleeta']",0.0,0.5,0.9375
+37229,"April 4-5, 1970.","['april 4-5, 1970', 'April 4-5, 1970']",0.0,0.6666666666666666,0.9375
+62506,*Adjunct members,"['adjunct members', 'Adjunct members']",0.0,0.5,0.9375
+36691,"$29, 814 million","['$29,814 million']",0.0,0.4,0.9375
+10292,7:00 - 8:45 a.m.,['7:00 - 8:45 a.m'],0.0,0.75,0.9375
+47520,Dr. W. J. Darby:,['Dr. W. J. Darby'],0.0,0.75,0.9375
+65313,"CUYAHOGA COUNTY,","['CUYAHOGA COUNTY', 'Cuyahoga county']",0.0,0.5,0.9375
+1182,"September, 2004.","['September, 2004', '2004']",0.0,0.5,0.9375
+60487,ATHEROSCLEROSIS:,"['atherosclerosis', 'Atherosclerosis']",0.0,0.0,0.9375
+21067,John and Vanessa.,['John and Vanessa'],0.0,0.6666666666666666,0.9411764705882352
+15189,Directors Report,"[""Directors' Report""]",0.0,0.5,0.9411764705882352
+26939,"TOM WHAYNE, M. D.","['tom whayne, m.d.', 'Tom Whayne, M.D.', 'yom whayne']",0.0,0.5714285714285715,0.9411764705882352
+21070,"Patricia Allison,",['Patricia Allison'],0.0,0.5,0.9411764705882352
+60454,"October 16, 1976,","['October 16, 1976']",0.0,0.6666666666666666,0.9411764705882352
+58501,Marlboro smokers:,['Marlboro smokers'],0.0,0.5,0.9411764705882352
+1013,close to 2 years.,"['2 years', 'close to 2 years']",0.0,0.75,0.9411764705882352
+6007,"December 21, 2000","['December 21,2000']",0.0,0.4,0.9411764705882352
+50211,63: 101 - 63:127,"['63: 101 - 63: 127', 'Sections 63: 101 - 63: 127', 'sections 63:101 - 63:127', '63:101 - 63:127']",0.0,0.6666666666666665,0.9411764705882352
+46575,Henderson matter.,['Henderson matter'],0.0,0.5,0.9411764705882352
+5505,(Political Economy Research Center),['political economy research center'],0.0,0.5,0.9428571428571428
+47374,"William J. Darby, Jr. M.D. , Ph. D.","['William J. Darby, Jr. M.D., Ph.D.', 'William J. Darby']",0.0,0.5714285714285715,0.9428571428571428
+2288,Dr. G. E. Inglett.,['Dr. G. E. Inglett'],0.0,0.75,0.9444444444444444
+49404,"Charles D. Nesbit,","['charles d. nesbit', 'Charles D. Nesbit', 'Charles D. Nesbit, IARW Chairman']",0.0,0.7499999999999999,0.9444444444444444
+60047,-sparkling eyes and beautiful teeth.,['Sparkling eyes and beautiful teeth'],0.0,0.6,0.9444444444444444
+57276,small-scale units.,"['SMALL-SCALE UNITS', 'Small-scale units']",0.0,0.5,0.9444444444444444
+49392,"Charles D. Nesbit,","['charles d. nesbit', 'Charles D. Nesbit']",0.0,0.6666666666666666,0.9444444444444444
+2289,Dr. G. E. Inglett.,['Dr. G. E. Inglett'],0.0,0.75,0.9444444444444444
+60974,UNICEF / UN CENTER,['UNICEF/ UN CENTER'],0.0,0.5714285714285715,0.9444444444444444
+61433,American Airlines(,"['American Airlines', 'American airlines']",0.0,0.5,0.9444444444444444
+61635,*Regional Editions,"['REGIONAL EDITIONS', 'Regional Editions']",0.0,0.5,0.9444444444444444
+53537,4:00 PM - 7:00 PM:,['4:00 PM - 7:00 PM'],0.0,0.8000000000000002,0.9444444444444444
+48161,Capitol City Club.,"['capitol city club', 'The Capitol City club', 'Capitol City club', 'At The Capitol City club']",0.0,0.6666666666666666,0.9444444444444444
+62351,"Dr. Maxwell Cowan,","['dr. maxwell cowan', 'Dr. Maxwell Cowan']",0.0,0.6666666666666666,0.9444444444444444
+64485,SUGAR AGENCY USDA),"['sugar agency USDA', 'Sugar Agency USDA']",0.0,0.6666666666666666,0.9444444444444444
+45822,10:30 AM-12:00 PM.,['10:30 AM-12:00 PM'],0.0,0.6666666666666666,0.9444444444444444
+29709,"Mr. John A. Welch,","['Mr. John A. Welch', 'John A. Welch']",0.0,0.75,0.9444444444444444
+62527,"London University,","['London University', 'London']",0.0,0.6666666666666666,0.9444444444444444
+25506,9:00 - 10:00 a. m.,"['9:00 - 10:00 a.m.', '9:00-10:00 a.m.']",0.0,0.6666666666666665,0.9444444444444444
+49397,"Charles D. Nesbit,","['charles d. nesbit', 'Charles D. Nesbit', 'Charles D. Nesbit, IARW Chairman']",0.0,0.7499999999999999,0.9444444444444444
+867,Mr . Bob Goldsmith,"['mr. Bob goldsmith', 'Mr. Bob Goldsmith', 'Bob goldsmith']",0.0,0.6666666666666666,0.9444444444444444
+55084,elected officials.,"['elected officials', 'Elected officials']",0.0,0.5,0.9444444444444444
+65379,Periodontal Index.,"['PERIODONTAL INDEX', 'Periodontal index']",0.0,0.5,0.9444444444444444
+55416,GTC Global Limited),['GTC Global Limited'],0.0,0.6666666666666666,0.9473684210526316
+56687,John E. Kilpatrick.,"['john e. kilpatrick', 'John E. Kilpatrick']",0.0,0.6666666666666666,0.9473684210526316
+17135,kmittle @dwrite.com,['kmittle@dwrite.com'],0.0,0.0,0.9473684210526316
+64250,Standard deviation.,"['Standard Deviation', 'Standard deviation']",0.0,0.5,0.9473684210526316
+53964,10:00 - 10:30 a. m.,['10:00 - 10:30 a.m.'],0.0,0.6666666666666665,0.9473684210526316
+59911,"AMSTAR CORPORATION,","['Amstar corporation', 'amstar']",0.0,0.6666666666666666,0.9473684210526316
+64702,special consultant),"['SPECIAL CONSULTANT', 'Special consultant']",0.0,0.5,0.9473684210526316
+64771,"Las Olas Boulevard,","['LAS OLAS BOULEVARD', 'Las Olas Boulevard']",0.0,0.6666666666666666,0.9473684210526316
+60913,neurological terms.,"['NEUROLOGICAL TERMS', 'Neurological terms']",0.0,0.5,0.9473684210526316
+59568,"Leonard T. Kurland,","['Leonard T. Kurland', 'Leonard T. Kurland, M.D.']",0.0,0.8571428571428571,0.9473684210526316
+32893,"Dr. Arley T. Bever,",['Dr. Arley T. Bever'],0.0,0.75,0.9473684210526316
+47085,100-300 words long.,"['100-300 words long', '100-300 words', '100-300']",0.0,0.8,0.9473684210526316
+63480,ANALYTICAL SERVICE:,"['ANALYTICAL SERVICE', 'Analytical Service']",0.0,0.5,0.9473684210526316
+30443,Mr. James N. Douglas,"['Mr. James M. Douglas', 'Mr. Douglas']",0.0,0.75,0.95
+60486,FAT CONTROLLED DIET:,['Fat controlled diet'],0.0,0.6666666666666666,0.95
+18516,(Diplomate American Board of Toxicology),['Diplomate American Board of Toxicology'],0.0,0.6,0.95
+32892,"Dr. Joseph C. Hwang,",['Dr. Joseph C. Hwang'],0.0,0.75,0.95
+64913,Dr. Robert E. Shank:,['Dr. Robert E. Shank'],0.0,0.75,0.95
+59989,"Dr. Frederick Seitz,","['DR. FREDERICK SEITZ', 'Dr. Frederick Seitz']",0.0,0.6666666666666666,0.95
+65011,"Roy M. Pitkin, M. D.","['Roy M. Pitkin', 'Roy M. Pitkin, M.D.']",0.0,0.6666666666666665,0.95
+65229,"Los Angeles, Calif..","['LOS ANGELES, CALIF', 'Los Angeles, Calif.']",0.0,0.6666666666666666,0.95
+60475,"POLYUNSATURATED FATS,",['Polyunsaturated fats'],0.0,0.5,0.9523809523809524
+57418,"""Responsible Luxury"",","['Responsible Luxury', '""Responsible Luxury""']",0.0,0.5,0.9523809523809524
+26938,"ROBERT A. KEHOE, M. D.","['robert a. kehoe, m.d.', 'Robert A. Kehoe, M.D.', 'robert a. kehoe']",0.0,0.6666666666666665,0.9545454545454546
+56071,"Dr. H. Russell Fisher,",['Dr. H. Russell Fisher'],0.0,0.75,0.9545454545454546
+63482,MISCELLANEOUS STUDIES:,"['MISCELLANEOUS STUDIES', 'Miscellaneous Studies']",0.0,0.5,0.9545454545454546
+5863,"University of Vermont,","['University of Vermont, Burlington, VT, USA', 'University of Vermont']",0.0,0.6666666666666666,0.9545454545454546
+63593,WASHINGTON UNIVERS ITY,"['WASHINGTON UNIVERSITY', 'Washington University', 'WASHINGTON']",0.0,0.5,0.9545454545454546
+39856,--Nutrient Content of the Supplements per Cup,"['nutrient content of the supplements per cup', 'Nutrient Content of the Supplements per Cup']",0.0,0.8571428571428571,0.9555555555555556
+5199,"University of Belgrade,",['University of Belgrade'],0.0,0.6666666666666666,0.9565217391304348
+59855,"Dr. Leonard M. Schuman,",['Dr. Leonard M. Schuman'],0.0,0.75,0.9565217391304348
+57989,"SCIENCE ADVISORY BOARD,","['Science Advisory Board', 'Science Advisory Board, EPA']",0.0,0.8571428571428571,0.9565217391304348
+56890,"""pleasure before duty.""","['pleasure before duty', 'Pleasure before duty', '""pleasure before duty""', '""Pleasure before duty""']",0.0,0.6666666666666666,0.9565217391304348
+51479,agricultural community.,"['Agricultural community', 'The agricultural community', 'With The agricultural community']",0.0,0.5,0.9565217391304348
+59380,"Golden Tobacco Limited,",['Golden Tobacco Limited'],0.0,0.6666666666666666,0.9565217391304348
+32547,Ms. Drew Schnellbacher.,['Ms. Drew Schnellbacher'],0.0,0.6666666666666666,0.9565217391304348
+59611,"University of Minnesota,",['University of Minnesota'],0.0,0.6666666666666666,0.9583333333333334
+51092,"American Cancer Society,","['American Cancer Society', 'American Cancer society']",0.0,0.6666666666666666,0.9583333333333334
+59665,"University of Minnesota,","['the university of Minnesota', 'University of Minnesota', 'university of Minnesota']",0.0,0.6666666666666666,0.9583333333333334
+59619,"University of Minnesota,",['University of Minnesota'],0.0,0.6666666666666666,0.9583333333333334
+45099,various union contracts.,"['various union contracts', 'From various union contracts', 'Various union contracts', 'Union contracts']",0.0,0.6666666666666666,0.9583333333333334
+50537,"Accordion-type cigarette,","['Accordion-type cigarette', 'Accordion-type']",0.0,0.6666666666666666,0.96
+24580,"UNIVERSITY OF CALIFORNIA,","['university of california', 'University of California', 'university of california, san diego']",0.0,0.7499999999999999,0.96
+4370,21 years of age or older.,"['21 years of age or older', '21 years', '21']",0.0,0.8333333333333334,0.96
+57258,Birth Dearth of the '80's;,"[""birth dearth of the '80's"", ""Birth dearth of the '80's""]",0.0,0.8000000000000002,0.9615384615384616
+5646,"Camel Club Program (""CCP"")","['camel club program(""ccp"")']",0.0,0.5714285714285715,0.9615384615384616
+25712,"Hayden C. Nicholson, M. D.","['hayden c. nicholson, m.d.', 'Hayden C. Nicholson , M.D', 'hayden c. nicholson']",0.0,0.6666666666666665,0.9615384615384616
+6783,Electronic Coupon Program.,"['in July Electronic Coupon Program', 'july electronic coupon program', 'Electronic Coupon Program']",0.0,0.6666666666666666,0.9615384615384616
+58737,"chairman of Bristol-Myers,","['chairman of Bristol-Myers', 'Chairman of Bristol-Myers']",0.0,0.6666666666666666,0.9615384615384616
+64927,American Heart Association.,['American Heart Association'],0.0,0.6666666666666666,0.962962962962963
+40717,"Frances Williamson, M. P.H.","['Frances Williamson', 'Frances Williamson, M.P.H.']",0.0,0.5714285714285715,0.962962962962963
+889,great value and great taste.,['great value and great taste'],0.0,0.8000000000000002,0.9642857142857144
+50721,INTER- OFFICE CORRESPONDENCE,"['INTER-OFFICE CORRESPONDENCE', 'Inter-office correspondence']",0.0,0.4,0.9642857142857144
+52366,RJ REYNOLDS TOBACCO COMPANY,"['RJ Reynolds', 'R J REYNOLDS TOBACCO COMPANY']",0.0,0.6666666666666666,0.9642857142857144
+58352,Cellular / Molecular Biology,"['cellular /molecular biology', 'Cellular/ Molecular Biology']",0.0,0.5714285714285715,0.9642857142857144
+58591,Quality continues to be good.,"['quality continues to be good', 'Quality continues to be good', 'continues to be good']",0.0,0.8000000000000002,0.9655172413793104
+62802,First American National Bank.,"['FIRST AMERICAN NATIONAL BANK', 'First American National Bank']",0.0,0.75,0.9655172413793104
+64322,Cardiology ( Lipid specialist),"['Cardiology (Lipid Specialist)', 'cardiology (lipid specialist)', 'Cardiology']",0.0,0.5714285714285715,0.9666666666666668
+45718,"Giuseppe M.C. Rosano, MD, PhD,","['Giuseppe M.C. Rosano, MD, PhD', 'Giuseppe M.C. Rosano']",0.0,0.8000000000000002,0.9666666666666668
+5293,COCKS- CLARK ENGRAVING COMPANY,['COCKS - CLARK ENGRAVING COMPANY'],0.0,0.6666666666666665,0.967741935483871
+54624,AV crew begins set up (A&V Co.).,"['av crew begins set up (a&v co.)', 'AV crew begins set up (A&V Co.)']",0.0,0.8571428571428571,0.96875
+60515,Entire day in Clinical Medicine.,"['Entire day in Clinical Medicine', 'Clinical Medicine']",0.0,0.8000000000000002,0.96875
+63325,specially prepared oxalated tubes;,['specially prepared oxalated tubes'],0.0,0.75,0.9705882352941176
+56081,"CORESTA Smoke & Technology Groups,","['coresta smoke & technology groups', 'Coresta Smoke & Technology groups', 'coresta']",0.0,0.8000000000000002,0.9705882352941176
+50869,National Pest Control Association!,"['National Pest Control Association', 'national pest control association']",0.0,0.75,0.9705882352941176
+8046,S. California Beach 2-Pack Lighter,"['S. California beach 2 - pack lighter', 'S. California Beach 2- Pack Lighter']",0.0,0.7272727272727272,0.9714285714285714
+5175,"GODCHAUX-HENDERSON SUGAR CO. , INC.","['GODCHAUX-HENDERSON SUGAR CO., INC.']",0.0,0.6666666666666665,0.9714285714285714
+1972,"The Academy of Toxicological Science,","['THE ACADEMY OF TOXICOLOGICAL SCIENCE', 'Academy of Toxicological Science']",0.0,0.8000000000000002,0.972972972972973
+57306,"Retinoid-Binding Proteins and Cancer,",['Retinoid-Binding Proteins and Cancer'],0.0,0.75,0.972972972972973
+16424,"As competitor's joined the price war,","[""As competitor's joined the price war""]",0.0,0.8333333333333334,0.972972972972973
+63489,"THE JOURNAL OF CLINICAL INVESTIGATION,","['THE JOURNAL OF CLINICAL INVESTIGATION', 'THE JOURNAL OF CLINICAL INVESTIGATION, Vol. XXXIII, No. 2, 287-296, February, 1954']",0.0,0.8000000000000002,0.9736842105263158
+45565,"""Sugar and Related Products Industry"".","['SUGAR AND RELATED PRODUCTS INDUSTRY', 'Sugar and related products industry', '""Sugar and related products industry""']",0.0,0.8000000000000002,0.9736842105263158
+61766,once per year for a period of two days.,['once per year for a period of two days'],0.0,0.8888888888888888,0.9743589743589745
+64228,Committee on Nutritional Misinformation),"['COMMITTEE ON NUTRITIONAL MISINFORMATION', 'Committee on Nutritional misinformation']",0.0,0.75,0.975
+59438,"All India Institute of Medical Sciences,",['All India Institute of Medical Sciences'],0.0,0.8333333333333334,0.975
+5605,Correlate curing rate with TSNA formation.,"['Correlate curing rate with TSNA formation', 'Correlate curing rate with TSNA formation?']",0.0,0.8333333333333334,0.9761904761904762
+1014,TAKEDA PHARMACEUTICALS NORTH AMERICA INC.,"['Takeda Pharmaceuticals North America, Inc.']",0.0,0.8000000000000002,0.9761904761904762
+60408,Food and Nutrition Advisory Council meeting.,"['Food and Nutrition Advisory Council meeting', 'Food and nutrition advisory council meeting']",0.0,0.8333333333333334,0.9772727272727272
+1974,Diplomate of the American Board of Toxicology.,"['DIPLOMATE OF THE AMERICAN BOARD OF TOXICOLOGY', 'Diplomate of the American Board of Toxicology']",0.0,0.8571428571428571,0.9782608695652174
+32900,"Holiday Inn Downtown, Jefferson City, Missouri.","['Holiday Inn Downtown , Jefferson City , Missouri', 'Holiday Inn Downtown, Jefferson City, Missouri', 'Holiday Inn Downtown']",0.0,0.8333333333333334,0.9787234042553192
+1261,"""Policy on Confidential Information Management","['""Policy on Confidential Information Management""', 'the ""Policy on Confidential Information Management""', 'Policy on Confidential Information Management']",0.0,0.8000000000000002,0.9787234042553192
+60880,The degree level or possibly the graduate level.,['The degree level or possibly the graduate level'],0.0,0.875,0.9791666666666666
+9605,Region Monthly Telmark Program Evaluation Survey),['region monthly telmark program evaluation survey'],0.0,0.8333333333333334,0.979591836734694
+45134,"draft of minutes of yesterday's Committee Meeting,","[""draft of minutes of yesterday's Committee Meeting, subject to approval of counsel"", ""minutes of yesterday's Committee Meeting"", ""draft of minutes of yesterday's committee meeting, subject to approval of counsel"", ""minutes of yesterday's committee meeting"", ""minutes of yesterday's committee meeting, subject to approval of counsel"", ""draft of minutes of yesterday's committee meeting""]",0.0,0.8571428571428571,0.98
+51505,Contracted Forsyth Private Label Wholesale Partners.,"['contracted forsyth private label wholesale partners', 'Contracted Forsyth private label wholesale partners']",0.0,0.8333333333333334,0.9807692307692308
+11320,"Preplant herbicide effect on yields, Longmont, Colo., 1974","['Preplant herbicide effect on yields, Longmont,Colo., 1974']",0.0,0.7999999999999999,0.9827586206896552
+50299,"Exposure to , and type of, diluent requires further study.","['exposure to, and type of, diluent requires further study.', 'Exposure to, and type of, diluent requires further study']",0.0,0.8421052631578948,0.9827586206896552
+51502,Announce and explain Forsyth's Labor Day 1998 Wholesale Promotion.,"['Announce and explain Forsyth’s Labor Day 1998 wholesale promotion.', ""announce and explain forsyth's labor day 1998 wholesale promotion""]",0.0,0.8888888888888888,0.9848484848484848
+57175,"*amount as per demand orders, including interest and penalty, where quantified in the Order.","['amount as per demand orders, including interest and penalty, where quantified in the order', 'amount as per demand orders, including interest and penalty, where quantified in the Order.', 'amount as per demand orders']",0.0,0.9285714285714286,0.9891304347826086
