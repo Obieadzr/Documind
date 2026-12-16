@@ -1,0 +1,32 @@
+{
+    "experiment": "DocuMind Phase 4",
+    "architecture": "LayoutLMv3ForQuestionAnswering",
+    "checkpoint": "microsoft/layoutlmv3-base",
+    "dataset": "SP-DocVQA",
+    "regularization": {
+        "hidden_dropout": 0.2,
+        "attention_dropout": 0.1,
+        "weight_decay": 0.01
+    },
+    "optimizer": "AdamW",
+    "learning_rates": {
+        "backbone": 1e-05,
+        "qa_head": 5e-05
+    },
+    "training": {
+        "maximum_epochs": 4,
+        "completed_epochs": 4,
+        "batch_size": 4,
+        "gradient_accumulation_steps": 1,
+        "early_stopping_patience": 2,
+        "warmup_ratio": 0.06,
+        "gradient_clipping": 1.0
+    },
+    "best_validation_loss": 1.5229360369515605,
+    "validation_metrics": {
+        "exact_match": 0.6058887677208288,
+        "token_f1": 0.6789064277754457,
+        "anls": 0.7415977082245111,
+        "evaluated_examples": 4585.0
+    }
+}

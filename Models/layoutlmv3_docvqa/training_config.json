@@ -1,0 +1,15 @@
+{
+    "checkpoint": "microsoft/layoutlmv3-base",
+    "architecture": "LayoutLMv3ForQuestionAnswering",
+    "dataset": "SP-DocVQA",
+    "epochs": 5,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.1,
+    "best_validation_loss": 1.2771853676492895,
+    "validation_metrics": {
+        "exact_match": 0.5917121046892039,
+        "token_f1": 0.6686585333561371,
+        "anls": 0.7242710022812008,
+        "evaluated_examples": 4585.0
+    }
+}

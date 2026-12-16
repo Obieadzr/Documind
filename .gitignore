@@ -6,7 +6,6 @@
 Data/Raw/
 Data/Processed/
 
-
 # =========================
 # Python
 # =========================
@@ -15,12 +14,14 @@ __pycache__/
 *.py[cod]
 *.pyd
 *.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Virtual environments
 .venv/
 venv/
 env/
-
 
 # =========================
 # Jupyter
@@ -28,9 +29,8 @@ env/
 
 .ipynb_checkpoints/
 
-
 # =========================
-# Model artifacts
+# Model weights and checkpoints
 # =========================
 
 *.pt
@@ -43,30 +43,36 @@ env/
 pytorch_model.bin
 *.bin
 
-# Checkpoints and experiment tracking
-checkpoints/
 Models/checkpoints/
-models/
-runs/
-wandb/
-mlruns/
+Models/phase4_checkpoints/
+Models/runs/
 
 # Hugging Face cache
 .cache/
 hub/
 
-
 # =========================
-# Environment and secrets
+# Secrets and environment
 # =========================
 
 .env
 .env.*
 !.env.example
 
+.streamlit/secrets.toml
 
 # =========================
-# IDE and OS
+# Temporary uploads and OCR
+# =========================
+
+uploads/
+temp/
+tmp/
+*.tmp
+*.temp
+
+# =========================
+# IDE and operating system
 # =========================
 
 .vscode/
@@ -74,14 +80,8 @@ hub/
 .DS_Store
 Thumbs.db
 
-
 # =========================
-# Logs and temporary files
+# Logs
 # =========================
 
 *.log
-*.tmp
-*.temp
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
