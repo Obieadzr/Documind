@@ -1,0 +1,1 @@
+"""DocuMind FastAPI backend package."""

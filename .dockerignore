@@ -1,0 +1,69 @@
+# Version control & IDE
+.git/
+.github/
+.gitignore
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets & local environment files (never copy into image)
+.env
+.env.*
+backend/.env
+backend/.env.*
+!backend/.env.example
+.streamlit/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+backend/.venv/
+
+# Temporary uploads, local user DB, logs, tests
+backend/tmp_uploads/
+backend/data/
+backend/tests/
+backend/pytest.ini
+uploads/
+temp/
+tmp/
+*.tmp
+*.temp
+*.log
+
+# Frontend, notebooks, reports, local utility/test scripts
+frontend/
+Notebooks/
+Reports/
+*.ipynb
+*.md
+check_*.py
+file.py
+repair_processor.py
+test_*.py
+
+# Exclude unnecessary raw datasets, images, annotations, and extra checkpoints
+Data/Raw/
+Data/Processed/Images/
+Data/Processed/Annotations/
+Data/Processed/preprocessing_manifest.json
+Data/Processed/OCR/ocr_dimension_audit.csv
+Data/Processed/OCR/ocr_failed.csv
+Data/Processed/OCR/ocr_metadata.csv
+Data/Processed/OCR/ocr_unmatched.csv
+
+Models/checkpoints/
+Models/layoutlmv3_docvqa/
+Models/phase4_checkpoints/
+Models/runs/
+.cache/
+hub/
