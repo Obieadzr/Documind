@@ -4,12 +4,19 @@ import { AuthProvider } from './context/AuthContext';
 import { useTheme } from './hooks/useTheme';
 import { LandingPage } from './pages/LandingPage';
 import { Workspace } from './pages/Workspace';
+import { getHealth } from './services/api';
 
 type RouteView = 'landing' | 'workspace';
 
 function getInitialRoute(): RouteView {
-  if (typeof window !== 'undefined' && window.location.pathname.startsWith('/workspace')) {
-    return 'workspace';
+  if (typeof window !== 'undefined') {
+    if (
+      window.location.pathname.startsWith('/workspace') ||
+      window.location.hash === '#/workspace' ||
+      window.location.search.includes('view=workspace')
+    ) {
+      return 'workspace';
+    }
   }
   return 'landing';
 }
@@ -19,19 +26,31 @@ export function AppContent({ initialRoute }: { initialRoute?: RouteView }) {
   const [route, setRoute] = useState<RouteView>(() => initialRoute ?? getInitialRoute());
 
   useEffect(() => {
-    const onPopState = () => {
+    const onRouteChange = () => {
       setRoute(getInitialRoute());
     };
-    window.addEventListener('popstate', onPopState);
-    return () => window.removeEventListener('popstate', onPopState);
+    window.addEventListener('popstate', onRouteChange);
+    window.addEventListener('hashchange', onRouteChange);
+    return () => {
+      window.removeEventListener('popstate', onRouteChange);
+      window.removeEventListener('hashchange', onRouteChange);
+    };
   }, []);
+
+  // Warm the backend container early if it scaled to zero while idle
+  useEffect(() => {
+    if (route === 'workspace') {
+      void getHealth().catch(() => {});
+    }
+  }, [route]);
 
   function navigateTo(next: RouteView) {
     setRoute(next);
     if (typeof window !== 'undefined' && window.history?.pushState) {
-      const targetPath = next === 'workspace' ? '/workspace' : '/';
-      if (window.location.pathname !== targetPath) {
-        window.history.pushState({}, '', targetPath);
+      const targetUrl = next === 'workspace' ? '/#/workspace' : '/';
+      const currentUrl = `${window.location.pathname}${window.location.hash}`;
+      if (currentUrl !== targetUrl) {
+        window.history.pushState({}, '', targetUrl);
       }
     }
   }

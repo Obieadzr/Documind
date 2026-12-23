@@ -88,16 +88,25 @@ export function formatFileSize(bytes: number): string {
   return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
 }
 
+const COLD_START_RETRY_DELAYS_MS = [2500, 3500, 5000, 6000, 8000];
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
 async function parseErrorResponse(res: Response): Promise<ApiClientError> {
   try {
     const data = (await res.json()) as Omit<Partial<ApiError>, 'detail'> & {
       detail?: string | Array<{ msg?: string }>;
+      error?: string;
     };
     let message = `Request failed (${res.status})`;
     if (typeof data.detail === 'string') {
       message = data.detail;
     } else if (Array.isArray(data.detail) && data.detail[0]?.msg) {
       message = data.detail[0].msg;
+    } else if (typeof data.error === 'string') {
+      message = data.error;
     }
     const code = data.error_code || `HTTP_${res.status}`;
     return new ApiClientError(res.status, code, message);
@@ -123,25 +132,38 @@ async function requestJson<T>(
     headers.set('Authorization', `Bearer ${token}`);
   }
 
-  let res: Response;
-  try {
-    res = await fetch(`${API_BASE_URL}${path}`, {
-      ...options,
-      headers,
-    });
-  } catch {
-    throw new ApiClientError(
-      0,
-      'NETWORK_ERROR',
-      'Unable to reach the DocuMind API server. Please ensure the backend is running.',
-    );
+  for (let attempt = 0; attempt <= COLD_START_RETRY_DELAYS_MS.length; attempt++) {
+    let res: Response;
+    try {
+      res = await fetch(`${API_BASE_URL}${path}`, {
+        ...options,
+        headers,
+      });
+    } catch {
+      throw new ApiClientError(
+        0,
+        'NETWORK_ERROR',
+        'Unable to reach the DocuMind API server. Please ensure the backend is running.',
+      );
+    }
+
+    if (res.status === 503 && attempt < COLD_START_RETRY_DELAYS_MS.length) {
+      await sleep(COLD_START_RETRY_DELAYS_MS[attempt]);
+      continue;
+    }
+
+    if (!res.ok) {
+      throw await parseErrorResponse(res);
+    }
+
+    return (await res.json()) as T;
   }
 
-  if (!res.ok) {
-    throw await parseErrorResponse(res);
-  }
-
-  return (await res.json()) as T;
+  throw new ApiClientError(
+    503,
+    'SERVICE_UNAVAILABLE',
+    'The DocuMind server is waking up. Please try again in a few seconds.',
+  );
 }
 
 export async function getHealth(): Promise<HealthStatus> {
@@ -178,7 +200,7 @@ export async function getMe(): Promise<AuthUser> {
   return requestJson<AuthUser>('/auth/me');
 }
 
-export function uploadDocument(
+function uploadOnce(
   file: File,
   onProgress?: (percent: number) => void,
   onUploadComplete?: () => void,
@@ -213,7 +235,9 @@ export function uploadDocument(
           const detail =
             typeof parsed.detail === 'string'
               ? parsed.detail
-              : `Upload failed (${xhr.status})`;
+              : typeof parsed.error === 'string'
+                ? parsed.error
+                : `Upload failed (${xhr.status})`;
           const errorCode = parsed.error_code || `HTTP_${xhr.status}`;
           reject(new ApiClientError(xhr.status, errorCode, detail));
         }
@@ -242,6 +266,35 @@ export function uploadDocument(
     formData.append('file', file);
     xhr.send(formData);
   });
+}
+
+export async function uploadDocument(
+  file: File,
+  onProgress?: (percent: number) => void,
+  onUploadComplete?: () => void,
+): Promise<DocumentUploadResponse> {
+  for (let attempt = 0; attempt <= COLD_START_RETRY_DELAYS_MS.length; attempt++) {
+    try {
+      return await uploadOnce(file, onProgress, onUploadComplete);
+    } catch (err) {
+      if (
+        err instanceof ApiClientError &&
+        err.status === 503 &&
+        attempt < COLD_START_RETRY_DELAYS_MS.length
+      ) {
+        onProgress?.(0);
+        await sleep(COLD_START_RETRY_DELAYS_MS[attempt]);
+        continue;
+      }
+      throw err;
+    }
+  }
+
+  throw new ApiClientError(
+    503,
+    'SERVICE_UNAVAILABLE',
+    'The DocuMind server is waking up. Please try again in a few seconds.',
+  );
 }
 
 export async function askQuestion(
